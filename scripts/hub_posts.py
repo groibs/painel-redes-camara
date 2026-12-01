@@ -9,7 +9,7 @@ from urllib.parse import quote, urlsplit, urlunsplit
 from urllib.request import Request, urlopen
 
 UTC = dt.timezone.utc
-NETWORKS = ("tiktok", "linkedin", "x")
+NETWORKS = ("tiktok", "linkedin", "x", "kwai")
 MAX_BODY = 6_000_000
 # Verified original already linked by the previous prototype. oEmbed provides
 # its original text/date; it is not claimed to be a recent timeline item.
@@ -224,9 +224,40 @@ def parse_x_timeline(page):
     return list({post["id"]: post for post in result}.values())[:12]
 
 
+def parse_kwai(page):
+    result = []
+    for attrs, data in scripts(page):
+        if "ld+json" not in attrs or not isinstance(data, dict) or data.get("@type") != "ItemList":
+            continue
+        for item in data.get("itemListElement", []):
+            if not isinstance(item, dict) or item.get("@type") != "VideoObject":
+                continue
+            creator = (item.get("creator") or {}).get("mainEntity") or {}
+            author = urlsplit(str(creator.get("url", "")))
+            if author.hostname not in ("kwai.com", "www.kwai.com") or author.path.rstrip("/") != "/@camaradosdeputados":
+                continue
+            original = safe_https(item.get("url"))
+            address = urlsplit(original or "")
+            identifier = re.fullmatch(r"/@camaradosdeputados/video/(\d+)/?", address.path)
+            date = timestamp(item.get("uploadDate"))
+            if address.hostname not in ("kwai.com", "www.kwai.com") or not identifier or not date or not isinstance(item.get("description"), str):
+                continue
+            thumbnails = item.get("thumbnailUrl", [])
+            if isinstance(thumbnails, str): thumbnails = [thumbnails]
+            media = [value for url in thumbnails if (value := safe_https(url))]
+            video = safe_https(item.get("contentUrl"))
+            if video and not (urlsplit(video).hostname or "").endswith(".kwai.net"): video = None
+            result.append({"id": identifier.group(1), "caption": item["description"][:8000],
+                           "permalink": original, "publishedAt": date.isoformat(), "mediaUrl": next(iter(media), None),
+                           "videoUrl": video, "type": "video"})
+    if not result: raise ValueError("kwai_public_posts_unavailable")
+    return sorted(result, key=lambda item: item["publishedAt"], reverse=True)[:12]
+
+
 def collect_network(network, get=get_text):
     if network == "linkedin": return parse_linkedin(get("https://www.linkedin.com/company/camaradosdeputados/")), None
     if network == "tiktok": return parse_tiktok(get("https://www.tiktok.com/embed/@camaradosdeputados")), None
+    if network == "kwai": return parse_kwai(get("https://kwai.com/@camaradosdeputados")), None
     if network != "x": raise ValueError("unsupported_network")
     try:
         return parse_x_timeline(get("https://syndication.twitter.com/srv/timeline-profile/screen-name/camaradeputados")), None
@@ -249,7 +280,7 @@ def enrich_snapshot(snapshot, previous, now=None, fetch=collect_network):
             return network, posts, warning
         except Exception as error:
             return network, None, f"public_posts_unavailable:{type(error).__name__}"
-    with ThreadPoolExecutor(max_workers=3) as pool:
+    with ThreadPoolExecutor(max_workers=4) as pool:
         results = list(pool.map(run, NETWORKS))
     for network, posts, warning in results:
         base = dict(snapshot.get(network) or {})

@@ -3,6 +3,7 @@
   const {normalizeSnapshot,postHref,dateLabel,escapeHTML:e,LABELS,FORMATS,NETWORKS}=await import('./feed-model.mjs');
   const {bestAvailableSnapshot,loadCurrentSnapshot}=await import('./feed-client.mjs');
   const {mediaMarkup,bindMedia}=await import('./media.mjs');
+  const {publicationLinks,publicationBadges}=await import('./social-links.mjs');
   let posts=(window.HUB_POSTS||[]).filter(post=>post.isCollected);
   const grid=document.getElementById('feed-grid'),empty=document.getElementById('feed-empty'),loader=document.getElementById('feed-loader'),end=document.getElementById('feed-end'),counter=document.getElementById('result-count'),query=document.getElementById('query-filter'),status=document.getElementById('collection-status');
   const networks=document.querySelector('.network-filters');
@@ -13,9 +14,9 @@
   function formatCard(post){
     const long=post.description.length>215;
     return `<article class="post-card" data-slug="${e(post.slug)}"><div class="post-card__inner">
-      <div class="post-head"><div class="post-avatar"><img class="account-photo" src="media/foto-perfil-camara.png" alt=""></div><div class="post-identity"><span class="post-identity__name">${e(post.account)}</span><span class="post-identity__date">${e(dateLabel(post))} · ${FORMATS[post.type]}</span></div><span class="source-icon source-icon--${post.source}" title="${LABELS[post.source]}"><img class="source-brand-img" src="media/brands/${post.source}.svg" alt="${LABELS[post.source]}"></span></div>
+      <div class="post-head"><div class="post-avatar"><img class="account-photo" src="media/foto-perfil-camara.png" alt=""></div><div class="post-identity"><span class="post-identity__name">${e(post.account)}</span><span class="post-identity__date">${e(dateLabel(post))} · ${FORMATS[post.type]}</span></div><span class="post-networks">${publicationBadges(post)}</span></div>
       ${mediaMarkup(post,{href:href(post)})}<div class="post-content"><a class="post-body-link" href="${href(post)}" aria-label="Abrir publicação completa: ${e(post.title)}"><p class="post-category">${LABELS[post.source]} · PUBLICAÇÃO ORIGINAL</p><h3 class="post-title">${e(post.title)}</h3><p class="post-desc${long?' is-clamped':''}">${e(post.description)}</p></a>${long?'<button type="button" class="desc-expand" aria-expanded="false">Ler mais</button>':''}</div>
-      <div class="source-indicator"><span class="post-proof post-proof--verified">Publicação original coletada</span><a class="source-icon source-icon--${post.source}" href="${e(post.original)}" target="_blank" rel="noopener noreferrer" title="Ver no ${LABELS[post.source]}"><img class="source-brand-img" src="media/brands/${post.source}.svg" alt="${LABELS[post.source]}"></a></div>
+      <div class="source-indicator"><span class="post-proof post-proof--verified">${post.publications?.length>1?'Disponível em '+post.publications.length+' redes':'Publicação original'}</span><span class="post-social-links">${publicationLinks(post)}</span></div>
       <div class="post-footer"><span class="post-original">Câmara dos Deputados</span><a class="post-link" href="${href(post)}" aria-label="Abrir publicação completa: ${e(post.title)}">Abrir publicação</a></div>
     </div></article>`;
   }
@@ -33,7 +34,7 @@
     loader.hidden=state.shown>=filtered.length;end.hidden=!filtered.length||state.shown<filtered.length;observe();
   }
   function refresh(){
-    const term=clean(state.query.trim());filtered=posts.filter(post=>(state.type==='all'||post.type===state.type)&&(state.source==='all'||post.source===state.source)&&(!term||clean([post.title,post.description,post.account].join(' ')).includes(term)));
+    const term=clean(state.query.trim());filtered=posts.filter(post=>(state.type==='all'||post.type===state.type)&&(state.source==='all'||(post.publications||[{source:post.source}]).some(link=>link.source===state.source))&&(!term||clean([post.title,post.description,post.account].join(' ')).includes(term)));
     grid.replaceChildren();state.shown=0;counter.textContent=`${filtered.length} publicaç${filtered.length===1?'ão':'ões'}`;empty.hidden=filtered.length>0;insertMore();
   }
   function reflectFilters(){
@@ -62,7 +63,7 @@
     status.dataset.state=cached||Object.values(feed.sources).some(value=>Date.now()-Date.parse(value.observedAt)>6*60*60*1000)?'cached':'ok';
     for(const button of networks.querySelectorAll('[data-source]'))if(button.dataset.source!=='all'){const available=feed.sources[button.dataset.source]?.count||0;button.title=LABELS[button.dataset.source]+' · '+(available?`${available} publicações originais`:'Nenhuma publicação disponível nesta coleta');}
     const recent=posts.filter(post=>post.media[0]).slice(0,3);
-    const feature=(post,main)=>`<a href="${href(post)}" class="feature ${main?'feature--main':'feature--small'}"><img class="feature-photo" src="${e(post.media[0])}" alt="" referrerpolicy="no-referrer"><span class="feature__badge">${LABELS[post.source]}</span><div class="feature__bottom"><strong>${e(post.title)}</strong>${main?'<span>Veja a publicação original</span>':''}</div></a>`;
+    const feature=(post,main)=>`<a href="${href(post)}" class="feature ${main?'feature--main':'feature--small'}"><img class="feature-photo" src="${e(post.media[0])}" alt="" referrerpolicy="no-referrer"><span class="feature__badge">${(post.publications||[{source:post.source}]).map(link=>LABELS[link.source]).join(' · ')}</span><div class="feature__bottom"><strong>${e(post.title)}</strong>${main?'<span>Veja a publicação original</span>':''}</div></a>`;
     document.querySelector('.features-grid').innerHTML=recent.length?feature(recent[0],true)+`<div class="features-side">${recent.slice(1).map(post=>feature(post,false)).join('')}</div>`:'';
     document.getElementById('feature-heading').textContent='Publicações originais';
   }
