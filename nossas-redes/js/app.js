@@ -69,7 +69,6 @@
     status.dataset.state=cached||Object.values(feed.sources).some(value=>Date.now()-Date.parse(value.observedAt)>6*60*60*1000)?'cached':'ok';
     for(const button of networks.querySelectorAll('[data-source]'))if(button.dataset.source!=='all'){const available=feed.sources[button.dataset.source]?.count||0;button.title=LABELS[button.dataset.source]+' · '+(available?`${available} publicações originais`:'Nenhuma publicação disponível nesta coleta');}
     document.querySelector('.features-grid').innerHTML=highlightsMarkup(posts,window.HUB_STATIC_SLUGS||[]);
-    document.getElementById('feature-heading').textContent='Publicações originais';
   }
   const available=bestAvailableSnapshot(window.HUB_SNAPSHOT);if(available)applySnapshot(available.snapshot,true);
   async function update(){try{applySnapshot(await loadCurrentSnapshot(window.HUB_SNAPSHOT));}catch{if(!hasSnapshot)status.textContent='A coleta está temporariamente indisponível. Nenhum conteúdo ilustrativo é exibido.';else if(!status.textContent.endsWith(' · Última coleta disponível.'))status.textContent+=' · Última coleta disponível.';status.dataset.state='cached';}}
