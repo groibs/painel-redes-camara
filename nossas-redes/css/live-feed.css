@@ -69,7 +69,7 @@
 .feature--framed .feature-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:right center;opacity:.95;z-index:0}
 .feature--framed:before{display:block;background:linear-gradient(90deg,rgba(2,23,22,.78),rgba(2,23,22,.48) 65%,rgba(2,23,22,.12)),linear-gradient(0deg,rgba(2,23,22,.35),transparent 75%);z-index:1}
 .feature-platforms{position:relative;display:flex;align-self:flex-start;gap:5px;z-index:2}
-.feature-platforms .source-icon{width:29px;height:29px;border-radius:8px;background:rgba(255,255,255,.98);border-color:#dce6e0;box-shadow:0 2px 7px rgba(10,35,31,.07)}
+.feature-platforms .source-icon{display:inline-grid;place-items:center;flex:none;width:29px;height:29px;border-radius:8px;background:rgba(255,255,255,.98)!important;border-color:#dce6e0;box-shadow:0 2px 7px rgba(10,35,31,.07)}
 .feature-platforms .source-brand-img{width:18px;height:18px}
 .feature--framed .feature__bottom{position:relative;z-index:2;gap:6px;background:transparent}
 .feature--main.feature--framed .feature__bottom{max-width:calc(100% - 110px)}
