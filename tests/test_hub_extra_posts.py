@@ -137,6 +137,21 @@ class ExtraOriginalPostsTests(unittest.TestCase):
         result = enrich_snapshot({}, {"pinterest": {"posts": [], "postsObservedAt": old}}, now=now, fetch=fail, seed=seed)
         self.assertEqual(result["pinterest"]["posts"], [])
 
+    def test_pinterest_fallback_only_renews_pins_actually_rechecked(self):
+        now = dt.datetime(2026, 12, 1, 19, tzinfo=dt.timezone.utc)
+        old = (now-dt.timedelta(hours=1)).isoformat()
+        previous = {"pinterest": {"posts": [{"id": "1"}, {"id": "2"}], "postsObservedAt": old, "postsLimited": False}}
+        def fetch(name):
+            return ([{"id": "1"}], "profile_unavailable_original_links_only") if name == "pinterest" else ([], None)
+        result = enrich_snapshot({}, previous, now=now, fetch=fetch)
+        self.assertEqual(result["pinterest"]["postsObservedAt"], old)
+        previous["pinterest"]["posts"] = [{"id": "1"}]
+        result = enrich_snapshot({}, previous, now=now, fetch=fetch)
+        self.assertEqual(result["pinterest"]["postsObservedAt"], now.isoformat())
+        previous["pinterest"]["posts"].append({"id": "2"})
+        result = enrich_snapshot({}, previous, now=now+dt.timedelta(days=8), fetch=fetch)
+        self.assertEqual(result["pinterest"]["posts"], [{"id": "1"}])
+
 
 if __name__ == "__main__":
     unittest.main()

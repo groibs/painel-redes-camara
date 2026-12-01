@@ -305,8 +305,15 @@ def enrich_snapshot(snapshot, previous, now=None, fetch=collect_network, seed=No
             # Do not replace a previously collected timeline by one historical
             # original when the timeline temporarily fails.
             if warning and old.get("posts") and not old.get("postsLimited"):
-                posts = None
-            else:
+                old_stamp = timestamp(old.get("postsObservedAt"))
+                old_is_recent = old_stamp and dt.timedelta(0) <= now-old_stamp <= dt.timedelta(days=7)
+                old_ids = {post.get("id") for post in old["posts"]}
+                new_ids = {post.get("id") for post in posts}
+                # Pinterest may revalidate the complete known selection. A
+                # partial selection must not renew unchecked cached pins.
+                if network != "pinterest" or (old_is_recent and not old_ids <= new_ids):
+                    posts = None
+            if posts is not None:
                 base.update({"posts": posts, "postsObservedAt": stamp, "postsLimited": bool(warning)})
                 if network == "linkedin": base["observedAt"] = stamp
         if posts is None:
