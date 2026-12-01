@@ -6,7 +6,7 @@ from pathlib import Path
 from unittest.mock import patch
 from scripts.hub_extra_posts import (
     BLUESKY_DID, FACEBOOK_ID, parse_facebook, parse_threads,
-    parse_bluesky, pinterest_ids, parse_pinterest_pin,
+    parse_bluesky, pinterest_ids, parse_pinterest_pin, collect_pinterest,
 )
 from scripts.hub_media import attach_fingerprints, fingerprint
 from scripts.hub_posts import enrich_snapshot
@@ -111,6 +111,31 @@ class ExtraOriginalPostsTests(unittest.TestCase):
             second = fingerprint("https://i.pinimg.com/recompressed.jpg")
         self.assertEqual(first["mediaAspect"], second["mediaAspect"])
         self.assertLessEqual((int(first["mediaFingerprint"], 16) ^ int(second["mediaFingerprint"], 16)).bit_count(), 12)
+
+    def test_pinterest_graph_metadata_and_profile_failure_use_verified_pages(self):
+        pin = {"@type": ["SocialMediaPosting"], "author": [{"url": "https://www.pinterest.com/camaradosdeputados/"}],
+               "datePublished": "2026-10-01T22:26:43Z", "headline": "Publicação original", "description": "Texto original.",
+               "image": [{"url": "https://i.pinimg.com/originals/original.jpg"}], "mainEntityOfPage": {"@id": "https://www.pinterest.com/pin/456/"}}
+        def get(url):
+            if "/pin/" not in url:
+                raise ValueError("pinterest_public_profile_unavailable")
+            return page({"@graph": [pin]})
+        posts, warning = collect_pinterest(get, with_status=True)
+        self.assertEqual([post["id"] for post in posts], ["456"])
+        self.assertEqual(warning, "profile_unavailable_original_links_only")
+
+    def test_verified_seed_keeps_its_observation_time_and_expires(self):
+        now = dt.datetime(2026, 12, 1, 19, tzinfo=dt.timezone.utc)
+        old = (now - dt.timedelta(hours=1)).isoformat()
+        seed = {"pinterest": {"posts": [{"id": "123"}], "postsObservedAt": old}}
+        def fail(name):
+            raise ValueError("public_source_unavailable")
+        result = enrich_snapshot({}, {}, now=now, fetch=fail, seed=seed)
+        self.assertEqual(result["pinterest"]["postsObservedAt"], old)
+        result = enrich_snapshot({}, {}, now=now+dt.timedelta(days=8), fetch=fail, seed=seed)
+        self.assertNotIn("posts", result["pinterest"] or {})
+        result = enrich_snapshot({}, {"pinterest": {"posts": [], "postsObservedAt": old}}, now=now, fetch=fail, seed=seed)
+        self.assertEqual(result["pinterest"]["posts"], [])
 
 
 if __name__ == "__main__":
