@@ -17,15 +17,11 @@
       <a href="./" class="brand" aria-label="Nossas Redes — voltar ao início">
         <img class="brand-photo" src="media/foto-perfil-camara.png" alt=""/><span class="brand-text"><strong>Nossas Redes</strong><small>Câmara dos Deputados</small></span>
       </a>
-      <nav class="header-nav" aria-label="Navegação principal">
-        <a class="header-nav__link active" href="#topo">Início</a>
-        <a class="header-nav__link" href="#feed">Publicações</a>
-        <button class="header-nav__search" id="header-search" type="button" aria-label="Ir para a busca"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10.8" cy="10.8" r="6.6"/><path d="m16 16 5 5"/></svg></button>
-      </nav>
+      <!--PRIMARY_NAV-->
     </div>
   </header>
   <main>
-    <section class="network-intro container" aria-label="A Câmara nas redes sociais"><p>A Casa do Povo também no digital, aberta e acessível a todos.</p><nav class="profile-links" aria-label="Perfis oficiais da Câmara dos Deputados"><!--SOCIAL_PROFILES--></nav></section>
+    <section class="network-intro container" aria-label="A Câmara nas redes sociais"><p><span class="intro-first">A Casa do Povo também no digital,</span> <span class="intro-close">aberta e acessível a todos.</span></p><nav class="profile-links" aria-label="Perfis oficiais da Câmara dos Deputados"><!--SOCIAL_PROFILES--></nav></section>
     <section class="feature-section container" aria-labelledby="feature-heading">
       <div class="section-heading feature-heading"><div><h1 id="feature-heading">Publicações originais</h1></div><p class="section-note">Uma seleção rápida do que acontece nas nossas redes.</p></div>
       <div class="features-grid"><!--ORIGINAL_FEATURES--></div>
@@ -33,14 +29,7 @@
     <section id="feed" class="feed-section container" aria-labelledby="feed-heading">
       <div class="feed-heading-row"><div><h2 id="feed-heading">Explore as publicações</h2></div><div class="feed-heading-tools"><span id="result-count" class="result-count" aria-live="polite"></span><label class="search-wrap"><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="1.8" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span class="sr-only">Buscar publicações</span><input id="query-filter" type="search" placeholder="Buscar assunto" autocomplete="off"></label></div></div>
       <div class="feed-toolbar" aria-label="Filtros do feed">
-        <div class="network-filters" role="group" aria-label="Filtrar publicações por rede social">
-          <button class="network-chip is-active" type="button" data-source="all" aria-pressed="true" aria-label="Todas as redes" title="Todas as redes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></button>
-          <button class="network-chip" type="button" data-source="instagram" aria-pressed="false" aria-label="Instagram" title="Instagram"><img src="media/brands/instagram.svg" alt="" aria-hidden="true"></button>
-          <button class="network-chip" type="button" data-source="tiktok" aria-pressed="false" aria-label="TikTok" title="TikTok"><img src="media/brands/tiktok.svg" alt="" aria-hidden="true"></button>
-          <button class="network-chip" type="button" data-source="kwai" aria-pressed="false" aria-label="Kwai" title="Kwai"><img src="media/brands/kwai.svg" alt="" aria-hidden="true"></button>
-          <button class="network-chip" type="button" data-source="linkedin" aria-pressed="false" aria-label="LinkedIn" title="LinkedIn"><img src="media/brands/linkedin.svg" alt="" aria-hidden="true"></button>
-          <button class="network-chip" type="button" data-source="x" aria-pressed="false" aria-label="X" title="X"><img src="media/brands/x.svg" alt="" aria-hidden="true"></button>
-        </div>
+        <div class="network-filters" role="group" aria-label="Filtrar publicações por rede social"><!--NETWORK_FILTERS--></div>
         <div class="format-toolbar"><span class="format-toolbar__label">Formato</span>
         <div class="filter-chips" role="group" aria-label="Filtrar formato">
           <button class="chip is-active" data-filter="all" type="button" aria-pressed="true">Todos</button>
@@ -52,7 +41,7 @@
         </div>
       </div>
       <div id="feed-grid" class="masonry-grid" aria-live="off"></div>
-      <p id="feed-empty" class="feed-empty" hidden>Nenhuma publicação encontrada. Tente outra busca ou altere os filtros.</p>
+      <div id="feed-empty" class="feed-empty" hidden>Nenhuma publicação encontrada. Tente outra busca ou altere os filtros.</div>
       <div id="feed-loader" class="feed-loader"><div class="loading-icon" aria-hidden="true"></div><span>Carregando publicações</span></div>
       <div id="feed-end" class="feed-end" hidden>Você chegou ao fim da seleção de publicações.</div>
     </section>
