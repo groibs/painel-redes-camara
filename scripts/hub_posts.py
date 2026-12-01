@@ -9,7 +9,7 @@ from urllib.parse import quote, urlsplit, urlunsplit
 from urllib.request import Request, urlopen
 
 UTC = dt.timezone.utc
-NETWORKS = ("tiktok", "linkedin", "x", "kwai")
+NETWORKS = ("tiktok", "linkedin", "x", "kwai", "facebook", "threads", "bluesky", "pinterest")
 MAX_BODY = 6_000_000
 # Verified original already linked by the previous prototype. oEmbed provides
 # its original text/date; it is not claimed to be a recent timeline item.
@@ -255,6 +255,9 @@ def parse_kwai(page):
 
 
 def collect_network(network, get=get_text):
+    if network in ("facebook", "threads", "bluesky", "pinterest"):
+        from scripts.hub_extra_posts import collect_extra
+        return collect_extra(network, get), None
     if network == "linkedin": return parse_linkedin(get("https://www.linkedin.com/company/camaradosdeputados/")), None
     if network == "tiktok": return parse_tiktok(get("https://www.tiktok.com/embed/@camaradosdeputados")), None
     if network == "kwai": return parse_kwai(get("https://kwai.com/@camaradosdeputados")), None
@@ -302,4 +305,7 @@ def enrich_snapshot(snapshot, previous, now=None, fetch=collect_network):
         if warning: errors[network] = warning
         snapshot[network] = base or None
     snapshot["postErrors"] = errors
+    from scripts.hub_media import attach_fingerprints
+    if fetch is collect_network:
+        attach_fingerprints(snapshot, previous)
     return snapshot

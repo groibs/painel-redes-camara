@@ -7,7 +7,7 @@ export const SOCIAL_PROFILES = {
   kwai:{label:'Kwai',url:'https://www.kwai.com/@camaradosdeputados'},
   x:{label:'X',url:'https://x.com/camaradeputados'},
   threads:{label:'Threads',url:'https://www.threads.com/@camaradosdeputados'},
-  bluesky:{label:'Bluesky',url:'https://bsky.app/profile/camara.leg.br'},
+  bluesky:{label:'Bluesky',url:'https://bsky.app/profile/camaradosdeputados.bsky.social'},
   linkedin:{label:'LinkedIn',url:'https://www.linkedin.com/company/camaradosdeputados/'},
   pinterest:{label:'Pinterest',url:'https://br.pinterest.com/camaradosdeputados/'},
 };
