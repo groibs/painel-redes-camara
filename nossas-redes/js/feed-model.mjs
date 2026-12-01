@@ -26,7 +26,7 @@ export function originalSource(value) {
 const validDate=(value,now)=>typeof value==='string'&&/(?:Z|[+-]\d{2}:\d{2})$/.test(value)&&Number.isFinite(Date.parse(value))&&Date.parse(value)<=now+300000;
 const observed=value=>value?.postsObservedAt||value?.observedAt;
 
-const captionKey=value=>String(value).normalize('NFKC').toLocaleLowerCase('pt-BR').replace(/https?:\/\/\S+|(?:www\.|cd\.leg\.br\/)\S+|#\S+|@[\w.]+/g,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+const captionKey=value=>String(value).normalize('NFKC').toLocaleLowerCase('pt-BR').replace(/https?:\/\/\S+|(?:www\.|cd\.leg\.br\/)\S+|#\S+|@[\w.]+/g,'').replace(/\b(pln?|pec|plp|mpv?|lei)\s+(\d[\d.]*)\/(?:20)?(\d{2})\b/g,'$1 $2/$3').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
 const postTime=post=>Date.parse(post.publishedAt||post.publishedDate)||0;
 const newsNetworks=new Set(['facebook','threads','bluesky','x']);
 const compatible=(a,b)=>a.type===b.type||(newsNetworks.has(a.source)&&newsNetworks.has(b.source)&&[a.type,b.type].every(type=>['text','image'].includes(type)));

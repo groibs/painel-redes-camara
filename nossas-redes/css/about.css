@@ -36,4 +36,4 @@
 @media(max-width:700px){.about-hero{padding:25px 22px}.about-lead{font-size:16px}.about-purpose{grid-template-columns:1fr;gap:12px;padding:32px 0}.about-purpose h2{max-width:none}.about-networks-grid{grid-template-columns:1fr}.about-network{padding:22px}.about-team{margin-top:35px}.about-main{padding-bottom:45px}.team-grid{gap:12px}.team-card__body{padding:13px}.team-card__body h3{font-size:17px}}
 @media(max-width:380px){.team-grid{grid-template-columns:1fr}}
 
-.about-purpose p,.about-section-heading p,.about-network p,.team-demo-notice{text-wrap:pretty}
+.about-purpose p,.about-section-heading p,.about-network p,.team-demo-notice{text-wrap:balance}

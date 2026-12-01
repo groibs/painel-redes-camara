@@ -62,3 +62,7 @@ test('pequenas adaptações de legenda só agrupam quando a arte original coinci
   raw.threads.posts[0].mediaFingerprint='a'.repeat(64);raw.threads.posts[0].caption=caption.replace('realiza','não realiza');assert.equal(normalizeSnapshot(raw,{now}).posts.length,2);
   raw.threads.posts[0].caption=caption+' Investimento de R$ 100 milhões.';assert.equal(normalizeSnapshot(raw,{now}).posts.length,2);
 });
+test('ano abreviado da mesma proposição é equivalente, mas anos e valores diferentes não são',()=>{
+  const caption='O projeto [PL 5609/2025] prevê a ampliação dos recursos para a segurança pública e a melhoria dos serviços prestados à população. A proposta foi aprovada na Câmara dos Deputados e agora segue para análise do Senado Federal.';
+  const raw=snapshot([]);raw.facebook={postsObservedAt:raw.collectedAt,posts:[{...post,id:'1234',caption,permalink:'https://www.facebook.com/camaradeputados/posts/pfbidOriginal',type:'image'}]};raw.bluesky={postsObservedAt:raw.collectedAt,posts:[{...post,id:'3n3mmpxtc7c27',caption:caption.replace('5609/2025','5609/25'),permalink:'https://bsky.app/profile/did:plc:ndqm4sqxiroxdx5aik2dk2ig/post/3n3mmpxtc7c27',type:'image'}]};assert.equal(normalizeSnapshot(raw,{now}).posts.length,1);raw.bluesky.posts[0].caption=caption.replace('5609/2025','5609/26');assert.equal(normalizeSnapshot(raw,{now}).posts.length,2);
+});
