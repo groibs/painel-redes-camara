@@ -1,9 +1,11 @@
 (async()=>{
   'use strict';
-  const {normalizeSnapshot,postHref,dateLabel,escapeHTML:e,LABELS,FORMATS,NETWORKS}=await import('./feed-model.mjs');
+  const {normalizeSnapshot,postHref,dateLabel,escapeHTML:e,LABELS,FORMATS}=await import('./feed-model.mjs');
   const {bestAvailableSnapshot,loadCurrentSnapshot}=await import('./feed-client.mjs');
   const {mediaMarkup,bindMedia}=await import('./media.mjs');
   const {publicationLinks,publicationBadges}=await import('./social-links.mjs');
+  const {SOCIAL_PROFILES}=await import('./networks.mjs');
+  const {highlightsMarkup}=await import('./highlights.mjs');
   let posts=(window.HUB_POSTS||[]).filter(post=>post.isCollected);
   const grid=document.getElementById('feed-grid'),empty=document.getElementById('feed-empty'),loader=document.getElementById('feed-loader'),end=document.getElementById('feed-end'),counter=document.getElementById('result-count'),query=document.getElementById('query-filter'),status=document.getElementById('collection-status');
   const networks=document.querySelector('.network-filters');
@@ -35,7 +37,10 @@
   }
   function refresh(){
     const term=clean(state.query.trim());filtered=posts.filter(post=>(state.type==='all'||post.type===state.type)&&(state.source==='all'||(post.publications||[{source:post.source}]).some(link=>link.source===state.source))&&(!term||clean([post.title,post.description,post.account].join(' ')).includes(term)));
-    grid.replaceChildren();state.shown=0;counter.textContent=`${filtered.length} publicaç${filtered.length===1?'ão':'ões'}`;empty.hidden=filtered.length>0;insertMore();
+    grid.replaceChildren();state.shown=0;counter.textContent=`${filtered.length} publicaç${filtered.length===1?'ão':'ões'}`;empty.hidden=filtered.length>0;
+    const selected=SOCIAL_PROFILES[state.source],hasSource=posts.some(post=>(post.publications||[{source:post.source}]).some(link=>link.source===state.source));
+    empty.innerHTML=selected&&!hasSource?`<p>Ainda não há publicações do ${selected.label} nesta seleção.</p><a href="${selected.url}" target="_blank" rel="noopener noreferrer">Acompanhar a Câmara no ${selected.label} <span aria-hidden="true">↗</span></a>`:'Nenhuma publicação encontrada. Tente outra busca ou altere os filtros.';
+    insertMore();
   }
   function reflectFilters(){
     networks.querySelectorAll('[data-source]').forEach(button=>{const active=button.dataset.source===state.source;button.classList.toggle('is-active',active);button.setAttribute('aria-pressed',String(active));});
@@ -51,7 +56,7 @@
   });
   bindMedia(grid);
   let saved;try{saved=JSON.parse(sessionStorage.getItem('hubFeedOriginalState')||'null');sessionStorage.removeItem('hubFeedOriginalState');}catch{}
-  if(saved){state={type:Object.hasOwn(FORMATS,saved.type)?saved.type:'all',source:NETWORKS.includes(saved.source)?saved.source:'all',query:String(saved.query||''),shown:0};}
+  if(saved){state={type:Object.hasOwn(FORMATS,saved.type)?saved.type:'all',source:Object.hasOwn(SOCIAL_PROFILES,saved.source)?saved.source:'all',query:String(saved.query||''),shown:0};}
   reflectFilters();refresh();
   const observer=new IntersectionObserver(entries=>{if(entries.some(entry=>entry.isIntersecting)&&!loader.hidden)insertMore();},{rootMargin:'450px'});observer.observe(loader);
   window.addEventListener('resize',()=>requestAnimationFrame(()=>grid.querySelectorAll('.post-card').forEach(layout)));
@@ -62,9 +67,7 @@
     status.textContent='Coletas — '+sourceText.join(' | ')+(cached?' · Última coleta disponível.':'');
     status.dataset.state=cached||Object.values(feed.sources).some(value=>Date.now()-Date.parse(value.observedAt)>6*60*60*1000)?'cached':'ok';
     for(const button of networks.querySelectorAll('[data-source]'))if(button.dataset.source!=='all'){const available=feed.sources[button.dataset.source]?.count||0;button.title=LABELS[button.dataset.source]+' · '+(available?`${available} publicações originais`:'Nenhuma publicação disponível nesta coleta');}
-    const recent=posts.filter(post=>post.media[0]).slice(0,3);
-    const feature=(post,main)=>`<a href="${href(post)}" class="feature ${main?'feature--main':'feature--small'}"><img class="feature-photo" src="${e(post.media[0])}" alt="" referrerpolicy="no-referrer"><span class="feature__badge">${(post.publications||[{source:post.source}]).map(link=>LABELS[link.source]).join(' · ')}</span><div class="feature__bottom"><strong>${e(post.title)}</strong>${main?'<span>Veja a publicação original</span>':''}</div></a>`;
-    document.querySelector('.features-grid').innerHTML=recent.length?feature(recent[0],true)+`<div class="features-side">${recent.slice(1).map(post=>feature(post,false)).join('')}</div>`:'';
+    document.querySelector('.features-grid').innerHTML=highlightsMarkup(posts,window.HUB_STATIC_SLUGS||[]);
     document.getElementById('feature-heading').textContent='Publicações originais';
   }
   const available=bestAvailableSnapshot(window.HUB_SNAPSHOT);if(available)applySnapshot(available.snapshot,true);

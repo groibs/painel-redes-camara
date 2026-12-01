@@ -1,0 +1,9 @@
+{
+  "isFictional": true,
+  "members": [
+    {"name":"Ana Moreira","role":"Coordenação de redes sociais","area":"Estratégia e planejamento editorial","bond":"Servidora","photo":"media/equipe-demo/ana-moreira.png"},
+    {"name":"Pedro Lima","role":"Conteúdo e redação","area":"Pautas, apuração e linguagem simples","bond":"Servidor","photo":"media/equipe-demo/pedro-lima.png"},
+    {"name":"Marina Barros","role":"Design e identidade visual","area":"Criação de peças e narrativas visuais","bond":"Terceirizada","photo":"media/equipe-demo/marina-barros.png"},
+    {"name":"Rafael Costa","role":"Vídeo e edição","area":"Roteiro, captação e produção audiovisual","bond":"Terceirizado","photo":"media/equipe-demo/rafael-costa.png"}
+  ]
+}
