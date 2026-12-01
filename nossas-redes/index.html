@@ -30,25 +30,23 @@
       <div class="features-grid"><!--ORIGINAL_FEATURES--></div>
     </section>
     <section id="feed" class="feed-section container" aria-labelledby="feed-heading">
-      <div class="feed-heading-row"><div><h2 id="feed-heading">Explore as publicações</h2></div><span id="result-count" class="result-count" aria-live="polite"></span></div>
-      <p id="collection-status" class="collection-status" role="status">Consultando as publicações originais da Câmara.</p>
+      <div class="feed-heading-row"><div><h2 id="feed-heading">Explore as publicações</h2></div><div class="feed-heading-tools"><span id="result-count" class="result-count" aria-live="polite"></span><label class="search-wrap"><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="1.8" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span class="sr-only">Buscar publicações</span><input id="query-filter" type="search" placeholder="Buscar assunto" autocomplete="off"></label></div></div>
       <div class="feed-toolbar" aria-label="Filtros do feed">
         <div class="network-filters" role="group" aria-label="Filtrar publicações por rede social">
-          <button class="network-chip is-active" type="button" data-source="all" aria-pressed="true">Todas as redes</button>
-          <button class="network-chip" type="button" data-source="instagram" aria-pressed="false"><img src="media/brands/instagram.svg" alt="" aria-hidden="true">Instagram</button>
-          <button class="network-chip" type="button" data-source="tiktok" aria-pressed="false"><img src="media/brands/tiktok.svg" alt="" aria-hidden="true">TikTok</button>
-          <button class="network-chip" type="button" data-source="linkedin" aria-pressed="false"><img src="media/brands/linkedin.svg" alt="" aria-hidden="true">LinkedIn</button>
-          <button class="network-chip" type="button" data-source="x" aria-pressed="false"><img src="media/brands/x.svg" alt="" aria-hidden="true">X</button>
+          <button class="network-chip is-active" type="button" data-source="all" aria-pressed="true" aria-label="Todas as redes" title="Todas as redes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></button>
+          <button class="network-chip" type="button" data-source="instagram" aria-pressed="false" aria-label="Instagram" title="Instagram"><img src="media/brands/instagram.svg" alt="" aria-hidden="true"></button>
+          <button class="network-chip" type="button" data-source="tiktok" aria-pressed="false" aria-label="TikTok" title="TikTok"><img src="media/brands/tiktok.svg" alt="" aria-hidden="true"></button>
+          <button class="network-chip" type="button" data-source="linkedin" aria-pressed="false" aria-label="LinkedIn" title="LinkedIn"><img src="media/brands/linkedin.svg" alt="" aria-hidden="true"></button>
+          <button class="network-chip" type="button" data-source="x" aria-pressed="false" aria-label="X" title="X"><img src="media/brands/x.svg" alt="" aria-hidden="true"></button>
         </div>
-        <label class="search-wrap"><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="1.8" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span class="sr-only">Buscar publicações</span><input id="query-filter" type="search" placeholder="Buscar assunto" autocomplete="off"></label>
-      </div>
-      <div class="format-toolbar"><span class="format-toolbar__label">Formato</span>
+        <div class="format-toolbar"><span class="format-toolbar__label">Formato</span>
         <div class="filter-chips" role="group" aria-label="Filtrar formato">
           <button class="chip is-active" data-filter="all" type="button" aria-pressed="true">Todos</button>
           <button class="chip" data-filter="video" type="button" aria-pressed="false">Vídeos</button>
           <button class="chip" data-filter="carousel" type="button" aria-pressed="false">Carrosséis</button>
           <button class="chip" data-filter="image" type="button" aria-pressed="false">Imagens</button>
           <button class="chip" data-filter="text" type="button" aria-pressed="false">Textos</button>
+        </div>
         </div>
       </div>
       <div id="feed-grid" class="masonry-grid" aria-live="off"></div>
@@ -57,7 +55,7 @@
       <div id="feed-end" class="feed-end" hidden>Você chegou ao fim da seleção de publicações.</div>
     </section>
   </main>
-  <footer class="site-footer"><div class="container footer-inner"><div class="footer-brand">Nossas Redes <span>/</span> Câmara dos Deputados</div><p>Protótipo de interface e navegação. Não é um canal oficial ou publicação institucional.</p><a href="#topo">Voltar ao topo ↑</a></div></footer>
+  <footer class="site-footer"><div class="container footer-inner"><div class="footer-brand">Nossas Redes <span>/</span> Câmara dos Deputados</div><p>Protótipo de interface e navegação. Não é um canal oficial ou publicação institucional.</p><a href="#topo">Voltar ao topo ↑</a></div><div class="container footer-collection"><p id="collection-status" class="collection-status" role="status">Consultando as publicações originais da Câmara.</p></div></footer>
   <script src="js/content.js" defer></script>
   <script src="js/app.js" defer></script>
 </body>

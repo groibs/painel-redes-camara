@@ -14,7 +14,7 @@
     const long=post.description.length>215;
     return `<article class="post-card" data-slug="${e(post.slug)}"><div class="post-card__inner">
       <div class="post-head"><div class="post-avatar"><img class="account-photo" src="media/foto-perfil-camara.png" alt=""></div><div class="post-identity"><span class="post-identity__name">${e(post.account)}</span><span class="post-identity__date">${e(dateLabel(post))} · ${FORMATS[post.type]}</span></div><span class="source-icon source-icon--${post.source}" title="${LABELS[post.source]}"><img class="source-brand-img" src="media/brands/${post.source}.svg" alt="${LABELS[post.source]}"></span></div>
-      ${mediaMarkup(post)}<div class="post-content"><p class="post-category">${LABELS[post.source]} · PUBLICAÇÃO ORIGINAL</p><h3 class="post-title">${e(post.title)}</h3><p class="post-desc${long?' is-clamped':''}">${e(post.description)}</p>${long?'<button type="button" class="desc-expand" aria-expanded="false">Ler mais</button>':''}</div>
+      ${mediaMarkup(post,{href:href(post)})}<div class="post-content"><a class="post-body-link" href="${href(post)}" aria-label="Abrir publicação completa: ${e(post.title)}"><p class="post-category">${LABELS[post.source]} · PUBLICAÇÃO ORIGINAL</p><h3 class="post-title">${e(post.title)}</h3><p class="post-desc${long?' is-clamped':''}">${e(post.description)}</p></a>${long?'<button type="button" class="desc-expand" aria-expanded="false">Ler mais</button>':''}</div>
       <div class="source-indicator"><span class="post-proof post-proof--verified">Publicação original coletada</span><a class="source-icon source-icon--${post.source}" href="${e(post.original)}" target="_blank" rel="noopener noreferrer" title="Ver no ${LABELS[post.source]}"><img class="source-brand-img" src="media/brands/${post.source}.svg" alt="${LABELS[post.source]}"></a></div>
       <div class="post-footer"><span class="post-original">Câmara dos Deputados</span><a class="post-link" href="${href(post)}" aria-label="Abrir publicação completa: ${e(post.title)}">Abrir publicação</a></div>
     </div></article>`;
@@ -46,7 +46,7 @@
   document.getElementById('header-search').addEventListener('click',()=>{document.getElementById('feed').scrollIntoView({behavior:'smooth'});query.focus({preventScroll:true});});
   grid.addEventListener('click',event=>{
     const button=event.target.closest('.desc-expand');if(button){const card=button.closest('.post-card');const expanded=card.querySelector('.post-desc').classList.toggle('expanded');button.textContent=expanded?'Mostrar menos':'Ler mais';button.setAttribute('aria-expanded',String(expanded));requestAnimationFrame(()=>layout(card));}
-    if(event.target.closest('.post-link'))try{sessionStorage.setItem('hubFeedOriginalState',JSON.stringify({...state,scrollY:window.scrollY}));}catch{}
+    if(event.target.closest('.post-link,.post-body-link,.post-media-link'))try{sessionStorage.setItem('hubFeedOriginalState',JSON.stringify({...state,scrollY:window.scrollY}));}catch{}
   });
   bindMedia(grid);
   let saved;try{saved=JSON.parse(sessionStorage.getItem('hubFeedOriginalState')||'null');sessionStorage.removeItem('hubFeedOriginalState');}catch{}
@@ -60,7 +60,7 @@
     const sourceText=Object.entries(feed.sources).map(([network,value])=>`${LABELS[network]}: ${value.count} · ${new Date(value.observedAt).toLocaleString('pt-BR',{timeZone:'America/Sao_Paulo',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})}${value.limited?' (seleção verificada; linha do tempo indisponível)':''}`);
     status.textContent='Coletas — '+sourceText.join(' | ')+(cached?' · Última coleta disponível.':'');
     status.dataset.state=cached||Object.values(feed.sources).some(value=>Date.now()-Date.parse(value.observedAt)>6*60*60*1000)?'cached':'ok';
-    for(const button of networks.querySelectorAll('[data-source]'))if(button.dataset.source!=='all'){const available=feed.sources[button.dataset.source]?.count||0;button.title=available?`${available} publicações originais`:'Nenhuma publicação disponível nesta coleta';}
+    for(const button of networks.querySelectorAll('[data-source]'))if(button.dataset.source!=='all'){const available=feed.sources[button.dataset.source]?.count||0;button.title=LABELS[button.dataset.source]+' · '+(available?`${available} publicações originais`:'Nenhuma publicação disponível nesta coleta');}
     const recent=posts.filter(post=>post.media[0]).slice(0,3);
     const feature=(post,main)=>`<a href="${href(post)}" class="feature ${main?'feature--main':'feature--small'}"><img class="feature-photo" src="${e(post.media[0])}" alt="" referrerpolicy="no-referrer"><span class="feature__badge">${LABELS[post.source]}</span><div class="feature__bottom"><strong>${e(post.title)}</strong>${main?'<span>Veja a publicação original</span>':''}</div></a>`;
     document.querySelector('.features-grid').innerHTML=recent.length?feature(recent[0],true)+`<div class="features-side">${recent.slice(1).map(post=>feature(post,false)).join('')}</div>`:'';
