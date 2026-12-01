@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+# Protótipo: indexação desativada até domínio oficial

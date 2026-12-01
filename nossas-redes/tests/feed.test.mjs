@@ -1,0 +1,30 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {normalizeSnapshot,mergePosts,mergeSnapshots,originalSource,postHref,dateLabel} from '../js/feed-model.mjs';
+import {articleDocument} from '../js/article-template.mjs';
+import {mediaMarkup} from '../js/media.mjs';
+const now=Date.parse('2026-12-01T19:00:00Z');
+const post={id:'123',caption:'Publicação original.\nLegenda completa.',type:'video',publishedAt:'2026-12-01T11:00:00Z',permalink:'https://www.instagram.com/p/AbCd123/',mediaUrl:'https://scontent.cdninstagram.com/preview.jpg'};
+const snapshot=posts=>({collectedAt:'2026-12-01T18:30:00Z',instagram:{observedAt:'2026-12-01T18:30:00Z',posts}});
+
+test('importa originais, remove duplicatas e ordena pela data publicada',()=>{
+  const older={...post,id:'122',permalink:'https://www.instagram.com/p/Older/',publishedAt:'2026-11-29T15:00:00Z'};
+  const feed=normalizeSnapshot(snapshot([older,post,post]),{now});assert.deepEqual(feed.posts.map(p=>p.id),['123','122']);assert.equal(feed.posts[0].description,post.caption);
+});
+test('nenhuma seleção antiga ou Telegram é reintroduzida no feed',()=>{
+  const raw=snapshot([post]);raw.telegram={observedAt:raw.collectedAt,posts:[{...post,permalink:'https://t.me/CamaradosDeputados/321'}]};
+  const feed=normalizeSnapshot(raw,{now});assert.equal(feed.posts.length,1);assert.equal(mergePosts(feed.posts,[{verified:true,media:['preview.svg']}]).length,1);assert.equal(originalSource('https://t.me/CamaradosDeputados/321'),null);
+});
+test('TikTok e LinkedIn têm autor/rede corretos e data desconhecida não é inventada',()=>{
+  const raw=snapshot([post]);raw.tiktok={observedAt:raw.collectedAt,posts:[{...post,id:'7714362059076521222',publishedAt:null,permalink:'https://www.tiktok.com/@camaradosdeputados/video/7714362059076521222'}]};raw.linkedin={observedAt:raw.collectedAt,posts:[{...post,id:'7533502829479649283',permalink:'https://pt.linkedin.com/posts/camaradosdeputados_texto-activity-7533502829479649283-abc',videoUrl:'https://dms.licdn.com/original.mp4'}]};
+  const feed=normalizeSnapshot(raw,{now}),tt=feed.posts.find(p=>p.source==='tiktok'),li=feed.posts.find(p=>p.source==='linkedin');assert.equal(tt.publishedAt,null);assert.equal(tt.date,null);assert.match(dateLabel(tt),/rede original/);assert.match(tt.embed,/player\/v1\//);assert.equal(li.account,'Câmara dos Deputados');assert.match(articleDocument(li),/<video/);
+});
+test('coleta velha/futura é recusada e lista vazia válida remove os posts',()=>{
+  const raw=snapshot([post]);raw.instagram.observedAt='2026-11-01T12:00:00Z';assert.throws(()=>normalizeSnapshot(raw,{now}));raw.instagram.observedAt='2026-12-02T00:00:00Z';assert.throws(()=>normalizeSnapshot(raw,{now}));assert.equal(normalizeSnapshot(snapshot([]),{now}).posts.length,0);
+});
+test('URLs maliciosas e conteúdo executável não viram links ou HTML',()=>{
+  const raw=snapshot([{...post,permalink:'javascript:alert(1)'},{...post,id:'125',mediaUrl:'javascript:alert(1)',caption:'<script>alert(1)</script>\nLegenda & contexto.'}]);const feed=normalizeSnapshot(raw,{now});assert.equal(feed.posts.length,1);assert.deepEqual(feed.posts[0].media,[]);const html=articleDocument(feed.posts[0]);assert.ok(html.includes('&lt;script&gt;alert(1)&lt;/script&gt;'));assert.ok(!html.includes('<script>alert(1)'));
+});
+test('posts novos continuam navegáveis sem exigir novo deploy',()=>{const {posts}=normalizeSnapshot(snapshot([post]),{now});assert.match(postHref(posts[0]),/^publicacao\/\?id=coleta-instagram-123/);assert.equal(postHref(posts[0],[posts[0].slug]),'conteudos/coleta-instagram-123/');});
+test('carrossel só tem navegação quando há imagens originais adicionais',()=>{const {posts}=normalizeSnapshot(snapshot([{...post,type:'carousel'}]),{now});assert.ok(!mediaMarkup(posts[0]).includes('gallery-nav'));posts[0].media.push('https://scontent.cdninstagram.com/segunda.jpg');assert.ok(mediaMarkup(posts[0]).includes('gallery-nav'));});
+test('consulta antiga de seguidores não substitui publicações observadas mais recentemente',()=>{const stamp=new Date(Date.now()-60000).toISOString(),oldStamp=new Date(Date.now()-3600000).toISOString();const old={collectedAt:stamp,instagram:{observedAt:oldStamp,posts:[post]}},fresh={collectedAt:stamp,instagram:{observedAt:oldStamp,postsObservedAt:stamp,posts:[{...post,id:'999'}]}};const merged=mergeSnapshots(fresh,old);assert.equal(merged.instagram.posts[0].id,'999');});
