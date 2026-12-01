@@ -6,6 +6,7 @@
   const {publicationLinks,publicationBadges}=await import('./social-links.mjs');
   const {SOCIAL_PROFILES}=await import('./networks.mjs');
   const {highlightsMarkup}=await import('./highlights.mjs');
+  const {arrowIcon}=await import('./site-shell.mjs');
   let posts=(window.HUB_POSTS||[]).filter(post=>post.isCollected);
   const grid=document.getElementById('feed-grid'),empty=document.getElementById('feed-empty'),loader=document.getElementById('feed-loader'),end=document.getElementById('feed-end'),counter=document.getElementById('result-count'),query=document.getElementById('query-filter'),status=document.getElementById('collection-status');
   const networks=document.querySelector('.network-filters');
@@ -39,7 +40,7 @@
     const term=clean(state.query.trim());filtered=posts.filter(post=>(state.type==='all'||post.type===state.type)&&(state.source==='all'||(post.publications||[{source:post.source}]).some(link=>link.source===state.source))&&(!term||clean([post.title,post.description,post.account].join(' ')).includes(term)));
     grid.replaceChildren();state.shown=0;counter.textContent=`${filtered.length} publicaç${filtered.length===1?'ão':'ões'}`;empty.hidden=filtered.length>0;
     const selected=SOCIAL_PROFILES[state.source],hasSource=posts.some(post=>(post.publications||[{source:post.source}]).some(link=>link.source===state.source));
-    empty.innerHTML=selected&&!hasSource?`<p>Ainda não há publicações do ${selected.label} nesta seleção.</p><a href="${selected.url}" target="_blank" rel="noopener noreferrer">Acompanhar a Câmara no ${selected.label} <span aria-hidden="true">↗</span></a>`:'Nenhuma publicação encontrada. Tente outra busca ou altere os filtros.';
+    empty.innerHTML=selected&&!hasSource?`<p>Ainda não há publicações do ${selected.label} nesta seleção.</p><a href="${selected.url}" target="_blank" rel="noopener noreferrer">Acompanhar a Câmara no ${selected.label} ${arrowIcon}</a>`:'Nenhuma publicação encontrada. Tente outra busca ou altere os filtros.';
     insertMore();
   }
   function reflectFilters(){

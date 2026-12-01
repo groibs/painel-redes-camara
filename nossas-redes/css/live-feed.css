@@ -59,7 +59,8 @@
 .post-card .original-carousel-count{pointer-events:none}
 @media(max-width:700px){.feature--main .feature__bottom strong{font-size:1.25rem}.feature--small .feature__bottom strong{font-size:.875rem}.feature__badge{font-size:.625rem}.feed-heading-tools{width:100%;justify-content:space-between;margin:0}.feed-heading-tools .search-wrap{width:min(205px,65%);min-width:0;flex:0 1 205px}.feed-toolbar{gap:12px;align-items:center}.format-toolbar{flex:1 1 280px}.format-toolbar__label{display:none}.format-toolbar .chip{font-size:10px;padding:7px 9px}.footer-collection{padding-bottom:20px}}
 .network-intro>p{text-wrap:balance}
-.intro-close{white-space:nowrap}
+.intro-first,.intro-close{white-space:nowrap}
+.ui-arrow{display:inline-block;vertical-align:-2px;flex-shrink:0;width:14px;height:14px}
 .network-filters{flex:0 1 auto;flex-wrap:wrap}
 .features-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));height:auto;gap:16px;align-items:stretch}
 .feature--original{display:flex;flex-direction:column;justify-content:flex-start;min-height:0;padding:0;border:1px solid var(--border);border-radius:12px;background:#fff;color:var(--ink)}

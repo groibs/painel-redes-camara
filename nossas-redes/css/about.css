@@ -19,7 +19,7 @@
 .about-network h3{margin:0;font-size:19px;letter-spacing:-.025em}
 .about-network p{font-size:14px;line-height:1.7;color:#5e7168;margin:0 0 15px}
 .about-network .about-network__tagline{color:#274c3d;font-weight:750;line-height:1.4;margin:0 0 9px}
-.about-network>a{margin-top:auto;color:var(--green);font-size:12px;font-weight:750}
+.about-network>a{display:inline-flex;align-items:center;gap:6px;margin-top:auto;color:var(--green);font-size:12px;font-weight:750}
 .about-network>a:hover{text-decoration:underline;text-underline-offset:3px}
 .about-team{margin-top:55px;scroll-margin-top:25px}
 .team-demo-notice{margin:22px 0;padding:14px 17px;border:1px solid #e7d7b1;border-radius:10px;background:#fff9eb;color:#795e2c;font-size:13px;line-height:1.65}
