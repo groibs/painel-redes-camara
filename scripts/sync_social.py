@@ -287,6 +287,11 @@ def main(argv=None):
     history = read_json(args.history, {})
     merged, fresh_names = merge_collection(fresh, previous)
     updated_history, rows = update_history(history, merged, fresh_names)
+    if not args.fixture:
+        # Post collection shares the scheduled snapshot, but never changes
+        # follower observations or their history. Each network fails separately.
+        from scripts.hub_posts import enrich_snapshot
+        merged = enrich_snapshot(merged, previous)
     write_json(args.output, merged)
     write_json(args.history_output, updated_history)
     # Do not log media URLs or credentials.
