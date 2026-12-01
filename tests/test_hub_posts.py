@@ -1,9 +1,23 @@
 import datetime as dt
 import json
 import unittest
-from scripts.hub_posts import parse_linkedin,parse_tiktok,parse_x_oembed,enrich_snapshot
+from scripts.hub_posts import parse_linkedin,parse_tiktok,parse_x_oembed,parse_kwai,enrich_snapshot
 
 class OriginalHubPostsTests(unittest.TestCase):
+    def test_kwai_requires_official_author_and_keeps_original_video(self):
+        row={'@type':'VideoObject','creator':{'mainEntity':{'url':'https://www.kwai.com/@camaradosdeputados'}},'url':'https://www.kwai.com/@camaradosdeputados/video/5257539724771863600','uploadDate':'2026-12-01T16:06:40Z','description':'Legenda original do vídeo.','thumbnailUrl':['https://p16-kimg.kwai.net/capa.webp'],'contentUrl':'https://aws-br-cdn.kwai.net/original.mp4'}
+        def page():return '<script type="application/ld+json">'+json.dumps({'@type':'ItemList','itemListElement':[row]})+'</script>'
+        post=parse_kwai(page())[0]
+        self.assertEqual(post['caption'],row['description'])
+        self.assertEqual(post['videoUrl'],row['contentUrl'])
+        self.assertEqual(post['publishedAt'],'2026-12-01T16:06:40+00:00')
+        row['creator']['mainEntity']['url']='https://www.kwai.com/@outroperfil'
+        with self.assertRaises(ValueError):parse_kwai(page())
+
+    def test_kwai_rejects_foreign_posts_even_inside_an_official_profile(self):
+        row={'@type':'VideoObject','creator':{'mainEntity':{'url':'https://www.kwai.com/@camaradosdeputados'}},'url':'https://www.kwai.com/@outroperfil/video/123456789','uploadDate':'2026-12-01T16:06:40Z','description':'Texto.'}
+        with self.assertRaises(ValueError):parse_kwai('<script type="application/ld+json">'+json.dumps({'@type':'ItemList','itemListElement':[row]})+'</script>')
+
     def test_linkedin_requires_official_author_and_keeps_original_media(self):
         row={'@type':'SocialMediaPosting','author':{'url':'https://br.linkedin.com/company/camaradosdeputados'},'url':'https://pt.linkedin.com/posts/camaradosdeputados_texto-activity-7533502829479649283-abc','datePublished':'2026-12-01T12:10:40Z','text':'Legenda original.'}
         page='<script type="application/ld+json">'+json.dumps({'@graph':[row]})+'</script><article data-activity-urn="urn:li:activity:7533502829479649283"><img data-delayed-url="https://media.licdn.com/feedshare-original.jpg"><img src="https://media.licdn.com/company-logo.jpg"></article>'

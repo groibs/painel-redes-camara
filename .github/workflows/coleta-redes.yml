@@ -12,9 +12,11 @@ on:
     paths:
       - ".github/workflows/coleta-redes.yml"
       - "scripts/sync_social.py"
+      - "scripts/hub_posts.py"
       - "api/social_public.py"
       - "collector/collector.py"
       - "tests/test_sync_social.py"
+      - "tests/test_hub_posts.py"
       - "tests/test_social_embed.py"
       - "tests/test_x_profile.py"
       - "scripts/check_social_freshness.py"
