@@ -4,8 +4,8 @@ import {fileURLToPath} from 'node:url';
 import {SNAPSHOT_URL,normalizeSnapshot,mergeSnapshots,LABELS} from '../js/feed-model.mjs';
 import {articleDocument} from '../js/article-template.mjs';
 import {SOCIAL_PROFILES} from '../js/networks.mjs';
-import {profileLinks,networkFilterButtons} from '../js/social-links.mjs';
-import {navigationMarkup} from '../js/site-shell.mjs';
+import {networkFilterButtons} from '../js/social-links.mjs';
+import {navigationMarkup,footerMarkup} from '../js/site-shell.mjs';
 import {highlightsMarkup} from '../js/highlights.mjs';
 import {aboutDocument} from '../js/about-page.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..'),dist=path.join(root,'dist');
@@ -22,7 +22,7 @@ let snapshot=JSON.parse(await fs.readFile(path.join(root,'data/snapshot.json'),'
 try{const response=await fetch(SNAPSHOT_URL,{signal:AbortSignal.timeout(12000)});if(!response.ok)throw new Error('HTTP '+response.status);snapshot=mergeSnapshots(snapshot,await response.json());}catch(error){console.warn('Usando a última coleta original disponível:',error.message);}
 const feed=normalizeSnapshot(snapshot),posts=feed.posts,slugs=posts.flatMap(post=>post.aliases||[post.slug]),js=value=>JSON.stringify(value).replaceAll('<','\\u003c');
 await fs.writeFile(path.join(dist,'js/content.js'),`window.HUB_POSTS=${js(posts)};\nwindow.HUB_SNAPSHOT=${js(snapshot)};\nwindow.HUB_STATIC_SLUGS=${js(slugs)};\n`);
-let index=await fs.readFile(path.join(root,'index.html'),'utf8');index=index.replace('<!--ORIGINAL_FEATURES-->',highlightsMarkup(posts,slugs)).replace('<!--SOCIAL_PROFILES-->',profileLinks()).replace('<!--PRIMARY_NAV-->',navigationMarkup('','home',true)).replace('<!--NETWORK_FILTERS-->',networkFilterButtons()).replace('<link rel="stylesheet" href="css/styles.css">','<link rel="stylesheet" href="css/styles.css"><link rel="stylesheet" href="css/live-feed.css">');
+let index=await fs.readFile(path.join(root,'index.html'),'utf8');index=index.replace('<!--ORIGINAL_FEATURES-->',highlightsMarkup(posts,slugs)).replace('<!--SITE_FOOTER-->',footerMarkup('',true)).replace('<!--PRIMARY_NAV-->',navigationMarkup('','home',true)).replace('<!--NETWORK_FILTERS-->',networkFilterButtons()).replace('<link rel="stylesheet" href="css/styles.css">','<link rel="stylesheet" href="css/styles.css"><link rel="stylesheet" href="css/live-feed.css">');
 await fs.writeFile(path.join(dist,'index.html'),index);await fs.mkdir(path.join(dist,'data'));await fs.writeFile(path.join(dist,'data/snapshot.json'),JSON.stringify(snapshot));
 for(const post of posts)for(const slug of post.aliases||[post.slug]){const directory=path.join(dist,'conteudos',slug);await fs.mkdir(directory,{recursive:true});await fs.writeFile(path.join(directory,'index.html'),articleDocument(post));}
 // Retired prototype URLs lead back to the original-only feed, with no sample art.

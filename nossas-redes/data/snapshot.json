@@ -1,25 +1,43 @@
 {
-  "collectedAt": "2026-12-01T18:17:25.389059+00:00",
-  "errors": {},
+  "collectedAt": "2026-12-01T19:38:16.038025+00:00",
+  "errors": {
+    "x": "x:404,404,404"
+  },
   "facebook": {
     "change24h": null,
-    "followers": 666332,
+    "followers": 666330,
     "handle": "@camaradeputados",
-    "observedAt": "2026-12-01T17:43:29.135481+00:00"
+    "observedAt": "2026-12-01T18:29:51.811285+00:00",
+    "posts": [
+      {
+        "id": "1612188364277950",
+        "caption": "Emendas parlamentares somam R$ 572,3 milhões e elevam para R$ 2,8 bilhões o orçamento de 2027 do Ministério do Turismo. Aprovado em relatório setorial, com relatoria de Renilce Nicodemos (MDB-PA), o texto será analisado pela Comissão Mista de Orçamento [PLN 24/2026]. Saiba mais: https://cd.leg.br/SeKIWgYKAU",
+        "permalink": "https://www.facebook.com/camaradeputados/posts/pfbid0qhwkhVZXX44AxyQPURpkGw6UuMpQLZ1AbKJoihnLCyymckr4snWq617zPYBxPAK4l",
+        "publishedAt": "2026-12-01T16:04:02+00:00",
+        "mediaUrl": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.99422-6/930384121_1567008825234313_4054031666095441857_n.png?stp=dst-jpg_tt6&cstp=mx768x473&ctp=s768x473&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=HWHIZr6GhlkQ7kNvwGwc6Pk&_nc_oc=Adq_1xlHgiswv-id3-NmzCFKO_X5cAjhM_O76Bmtxi3-9ksJkE7ra0ULd51JeRPG7voVJbjgmH9jP2jMN5IhmDUe&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=FAego8so8USH3DIYZ6NuqQ&_nc_ss=7b30f&oh=00_AQWFB_96Ah44vlHKKvMyvSV8QdVK_BA-VfTBSP93OHMtsw&oe=6B150160",
+        "mediaUrls": [
+          "https://scontent-ord5-2.xx.fbcdn.net/v/t39.99422-6/930384121_1567008825234313_4054031666095441857_n.png?stp=dst-jpg_tt6&cstp=mx768x473&ctp=s768x473&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=HWHIZr6GhlkQ7kNvwGwc6Pk&_nc_oc=Adq_1xlHgiswv-id3-NmzCFKO_X5cAjhM_O76Bmtxi3-9ksJkE7ra0ULd51JeRPG7voVJbjgmH9jP2jMN5IhmDUe&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=FAego8so8USH3DIYZ6NuqQ&_nc_ss=7b30f&oh=00_AQWFB_96Ah44vlHKKvMyvSV8QdVK_BA-VfTBSP93OHMtsw&oe=6B150160"
+        ],
+        "videoUrl": null,
+        "type": "image"
+      }
+    ],
+    "postsObservedAt": "2026-12-01T19:27:05.214920+00:00",
+    "postsLimited": false
   },
   "instagram": {
     "change24h": null,
     "followers": 404218,
-    "followersObservedAt": "2026-12-01T17:43:29.135481+00:00",
+    "followersObservedAt": "2026-12-01T18:29:51.811285+00:00",
     "handle": "@camaradosdeputados",
-    "observedAt": "2026-12-01T17:43:29.135481+00:00",
+    "observedAt": "2026-12-01T18:29:51.811285+00:00",
     "posts": [
       {
         "caption": "O Brasil é considerado modelo mundial de tratamento e prevenção ao HIV e à Aids. Um cenário muito diferente do que se viu quando a doença surgiu, na década de 1980.\n\nNaquela época, as pessoas com o vírus enfrentavam não apenas a falta de tratamentos eficazes, mas o estigma e a condenação moral.\n\nGrupos se levantaram contra essa marginalização. Exigiram respostas civilizatórias e sanitárias. Ao mesmo tempo, ficou claro que o vírus ignorava preconceitos.\n\nAs respostas mais contundentes começaram na década seguinte. Em 1996, foi aprovada uma lei determinando fornecimento gratuito de medicamentos pelo SUS.\n\nA distribuição de preservativos, campanhas de esclarecimento e testagem da população se intensificaram. Na sequência, veio a quebra de patentes de medicamentos antivirais.\n\nA mudança também foi social. A partir de 2014, discriminar pessoas com Aids se tornou crime.\n\nO estigma diminuiu, a Aids não tem a mesma taxa de mortalidade, mas a prevenção continua  sendo fundamental.\n\nAcompanhe as redes da Câmara!\n\n#aids #prevencao #camaradosdeputados",
         "comments": 9,
         "id": "4042471945016719515",
-        "likes": 238,
-        "mediaUrl": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/935065121_18360847624174424_4074293700967509628_n.webp?_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MjQ3MTk0NTAxNjcxOTUxNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMTA4MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=8VFB26qR7H8Q7kNvwGHDXLI&_nc_oc=AdoW-fLdDSJ6KFeiUGvoXy8p48XZ36jJIqH-sPLVkWKQUJiLDXT7UPt1QUL_FYzTvxE&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=A4cdRuLALfuE4numhRe28A&_nc_ss=7b70f&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQUXShVt6T9WAgUsAHX4NZhsoD76mnwFuqe537idQo8TLQ&oe=6B14E728",
+        "likes": 245,
+        "mediaUrl": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/935065121_18360847624174424_4074293700967509628_n.webp?_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MjQ3MTk0NTAxNjcxOTUxNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMTA4MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=8VFB26qR7H8Q7kNvwErmfde&_nc_oc=AdqAefcExh8vDxy6IZYoeYFw4Iewq2OBjLQyQMa0StfW2eImvNnn-oAzLzgdyE1Y5Fw&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=RwRH7jGqJ7Ejm8Utqg8_JQ&_nc_ss=7b70f&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQWUYWVKd6X4bPuMP2oOcCY0Ww3Z7kf96c5SDchi-5hMuw&oe=6B14E728",
         "permalink": "https://www.instagram.com/p/DgZvtDpNDib/",
         "publishedAt": "2026-12-01T11:00:57+00:00",
         "type": "image"
@@ -29,17 +47,17 @@
         "comments": 9,
         "id": "4042119104910794473",
         "likes": 83,
-        "mediaUrl": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/938690156_18360804475174424_3171915944039626519_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MjExOTEwNDkxMDc5NDQ3MzE4MzYwODA0NDcyMTc0NDI0.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjYwMC5zZHIudmlkZW9fZGVmYXVsdF9jb3Zlcl9mcmFtZS5DMyJ9&_nc_ohc=4vsbGFrzchUQ7kNvwFw8y7u&_nc_oc=Adq9Tk0v0bgLJyvSBsRbrRUBpuGqFYz-UdS0zpsorkUudNDRcfmPfafPYM1-9YTvwIY&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=A4cdRuLALfuE4numhRe28A&_nc_ss=7b70f&_nc_ct=RQosPBUIFQQlBAAAAA&oh=00_AQWhuCGY96VLwxMbhD-mKawq5Jpz2S21oXzSwVkDw2v-jA&oe=6B14D576",
+        "mediaUrl": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/938690156_18360804475174424_3171915944039626519_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MjExOTEwNDkxMDc5NDQ3MzE4MzYwODA0NDcyMTc0NDI0.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjYwMC5zZHIudmlkZW9fZGVmYXVsdF9jb3Zlcl9mcmFtZS5DMyJ9&_nc_ohc=4vsbGFrzchUQ7kNvwFuYpxq&_nc_oc=Adp2f9RehAzfrS5Fxkb4Ne9mPb04VEbeGrBT0H4FRL8PJYsu9IlwbwKxnx8h0eolwiw&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=RwRH7jGqJ7Ejm8Utqg8_JQ&_nc_ss=7b70f&_nc_ct=RQosPBUIFQQlBAAAAA&oh=00_AQWZ_fEG9tgruJyYnAOV-eh45w7P0ATwuHTvJwW2n9FNyQ&oe=6B14D576",
         "permalink": "https://www.instagram.com/p/DgYfejsBx7p/",
         "publishedAt": "2026-11-30T22:40:26+00:00",
         "type": "video"
       },
       {
         "caption": "O velório do deputado Eunício Oliveira (MDB-CE) será aberto ao público, na terça-feira (1/12), das 10h às 13h. A cerimônia será no Salão Negro do Congresso Nacional.\n\nEunício Oliveira (MDB-CE) morreu neste domingo (29), em Brasília, aos 74 anos. Nos últimos meses, ele fazia um tratamento contra leucemia e mielodisplasia. No próprio domingo, os presidentes da Câmara, deputado @hugomottapb, e do Senado, @davialcolumbre, decretaram luto oficial de três dias.\n\nEunício foi eleito deputado federal pela primeira vez em 1998 e reconduzido em 2002. Assumiu o Ministério das Comunicações entre 2004 e 2005. Reeleito deputado federal em 2006, foi eleito senador em 2010, com a mais expressiva votação até então registrada na história do Ceará. Entre fev/2017 e fev/2019, presidiu o Senado Federal e o Congresso Nacional. Em 2023, retornou à Câmara para o quarto mandato de deputado federal.\n\nEm suas redes sociais, Motta afirmou que recebeu a notícia com profundo pesar. \"Eunício foi um dos grandes nomes da política brasileira. Na Câmara dos Deputados, representou o Ceará por quatro mandatos e se destacou pela capacidade de diálogo e pela habilidade de construir acordos\", disse.\n\nSiga as nossas redes e acompanhe os assuntos mais importantes sobre a Câmara dos Deputados.\n\n#lutoOficial #CâmaraDosDeputados #EunícioOliveira",
-        "comments": 31,
+        "comments": 33,
         "id": "4042060341533068857",
-        "likes": 952,
-        "mediaUrl": "https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/919949967_18360798478174424_2671730498732024993_n.webp?_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MjA2MDM0MTUzMzA2ODg1Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMTA4MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=fIcI9ijyaroQ7kNvwHYdPMA&_nc_oc=AdqEKTAEESM8MZJZHtxlIpGR10EOgUngaJulSHqck852oKH_jlgflSzyGynXW98NFkQ&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=A4cdRuLALfuE4numhRe28A&_nc_ss=7b70f&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQWBhJB7kdtvZa762RK9CHPTyHnSFGwZgL_xt5dWCF2Jbw&oe=6B14C872",
+        "likes": 967,
+        "mediaUrl": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/919949967_18360798478174424_2671730498732024993_n.webp?_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MjA2MDM0MTUzMzA2ODg1Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMTA4MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=fIcI9ijyaroQ7kNvwGUgpnP&_nc_oc=AdpZQyh-etCqqsHJ_zpVL4spfk_2tH8W9Se3jXVOATBz_L3RXXe2wp_a_ol7-jeIT_o&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=RwRH7jGqJ7Ejm8Utqg8_JQ&_nc_ss=7b70f&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQV_V-vBfmZqytD9pc9oFxQ4D4EqPjGJf_Nh1xzkNL22jA&oe=6B1500B2",
         "permalink": "https://www.instagram.com/p/DgYSHcBxc45/",
         "publishedAt": "2026-11-30T20:39:26+00:00",
         "type": "image"
@@ -49,7 +67,7 @@
         "comments": 6,
         "id": "4042052171178998377",
         "likes": 438,
-        "mediaUrl": "https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/939297801_18360797395174424_8717490212974723843_n.webp?_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MjA1MjE3MTE3ODk5ODM3Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMTA4MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=aQFhQ0zPsSIQ7kNvwE9Sba6&_nc_oc=AdqrdIqccIbYi5byAAFfYDdV8YPOIhJ7EqkZ1ardTOQ1ciASYoAyofiuUMXQoAItORs&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=A4cdRuLALfuE4numhRe28A&_nc_ss=7b70f&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQWIDDZZJdxTOoJNPVDPDMK8b61p1qj_b3ubupkpqX6Iow&oe=6B14EDAC",
+        "mediaUrl": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/939297801_18360797395174424_8717490212974723843_n.webp?_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MjA1MjE3MTE3ODk5ODM3Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMTA4MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=aQFhQ0zPsSIQ7kNvwGp1qn5&_nc_oc=AdqFI-jPhwHm7SGxSaGuWtHFAumPA_dPDE2uJ1AjBBJYEreV_MOX6KOOfUg9gIitrtU&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=RwRH7jGqJ7Ejm8Utqg8_JQ&_nc_ss=7b70f&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQUyAaTf5o1y1kqtsrgt44uIcXWhgFgkNkgg8N5QvcJQcg&oe=6B14EDAC",
         "permalink": "https://www.instagram.com/p/DgYQQiyuHpp/",
         "publishedAt": "2026-11-30T20:23:11+00:00",
         "type": "image"
@@ -58,8 +76,8 @@
         "caption": "📘 Lançamento | Pejotização: trabalho, proteção social e desafios institucionais\n\nContratar um profissional como pessoa jurídica (PJ) em vez de registrá-lo pela CLT: a prática existe desde os anos 1990, mas se intensificou após a reforma trabalhista de 2017. Com ela, cresceram também as ações judiciais que buscam o reconhecimento do vínculo de emprego.\n\nO novo estudo do Cedes, relatado pelo deputado Márcio Jerry, reúne evidências sobre o fenômeno, analisa os impactos para os grupos mais expostos à precarização e aponta caminhos para aprimorar o marco legal, com segurança jurídica, combate a fraudes e proteção social.\n\n🗓 9 de dezembro, quarta-feira, às 10h\n\n📍 Salão Nobre da Câmara dos Deputados\n\n▶️ Ao vivo no YouTube da Câmara: cd.leg.br/youtube\n\n📥 Download gratuito em cd.leg.br/cedes a partir de 9/12\nPágina do evento: bit.ly/cedespejotizacao\n\nArraste para o lado 👉\n\n@camaradosdeputados @cedescamara\n#Pejotização #DireitoDoTrabalho #ProteçãoSocial #CLT #Trabalho #Cedes #EstudosEstratégicos #camaradosdeputados",
         "comments": 3,
         "id": "4041889902180474628",
-        "likes": 13,
-        "mediaUrl": "https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/933561380_18139445731640268_7916533418006586600_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTg4OTkwMjE4MDQ3NDYyODE4MTM5NDQ1NzI1NjQwMjY4.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMifQ%3D%3D&_nc_ohc=ouzdFod0V88Q7kNvwFXCE1F&_nc_oc=AdrulYqgKBu8Jj0_DHfmiwGsxvHYiQbPtPOpBGegHLPhD7VRcaM3K1Ss0xZ4ICw56VI&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=A4cdRuLALfuE4numhRe28A&_nc_ss=7b70f&_nc_ct=RQosPBUIFQQlBAAAAA&oh=00_AQWwfTIjHiekZfHbhZaOvHl1q2YC3PTpHjxz5JVZm0od2A&oe=6B14CCE5",
+        "likes": 15,
+        "mediaUrl": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/933561380_18139445731640268_7916533418006586600_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTg4OTkwMjE4MDQ3NDYyODE4MTM5NDQ1NzI1NjQwMjY4.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMifQ%3D%3D&_nc_ohc=ouzdFod0V88Q7kNvwE4ffb8&_nc_oc=AdoWEmgrUcVow12gNKDPvjUkMmIZnzVJElqlWg3pc-U9Da4c5p9Tf-BWxW-Gd58ma0A&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=RwRH7jGqJ7Ejm8Utqg8_JQ&_nc_ss=7b70f&_nc_ct=RQosPBUIFQQlBAAAAA&oh=00_AQXTqHTjoeg_sV2FUQQK5aKFn9moFBcPdTpMyepOvdKltg&oe=6B14CCE5",
         "permalink": "https://www.instagram.com/p/DgXrXOAtJ8E/",
         "publishedAt": "2026-11-30T15:00:05+00:00",
         "type": "video"
@@ -69,19 +87,79 @@
         "comments": 3,
         "id": "4041881676611876669",
         "likes": 33,
-        "mediaUrl": "https://scontent-atl3-2.cdninstagram.com/v/t39.30808-6/931977971_1610995027730617_3647931990909301602_n.jpg?stp=c0.45.1080.1350a_dst-jpg_e35_sh2.08_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTg4MTY3NjYxMTg3NjY2OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMTA4MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=9HAruPtwszQQ7kNvwFKY7NW&_nc_oc=Adq7UyDnncEdR3KVV4sKrb2sHH49hR89U_DzNw0qZ6iwMEic1cQNeBotLDUHoB4tD88&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=A4cdRuLALfuE4numhRe28A&_nc_ss=7b70f&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQWyw2E1ymAqm4Z4TqSeEVTYEAg1SXhLGAL0Cu3wtMaw0g&oe=6B14C7F5",
+        "mediaUrl": "https://scontent-ord5-1.cdninstagram.com/v/t39.30808-6/931977971_1610995027730617_3647931990909301602_n.jpg?stp=c0.45.1080.1350a_dst-jpg_e35_sh2.08_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTg4MTY3NjYxMTg3NjY2OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMTA4MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=9HAruPtwszQQ7kNvwGd_7m0&_nc_oc=AdpYKN7dq0OiRW77mSMXnS--daCFjZjhgRN-RRSaj1a_yNhUAil6zI5EOppX4uc1GwU&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=RwRH7jGqJ7Ejm8Utqg8_JQ&_nc_ss=7b70f&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQUNEs7tCPtMO4l6eMQyESrpN8TvYCBR9Lg0PVbmewwozw&oe=6B150035",
         "permalink": "https://www.instagram.com/p/DgXpfhWnHc9/",
         "publishedAt": "2026-11-30T14:44:25+00:00",
         "type": "image"
       }
     ],
-    "publicCheckedAt": "2026-12-01T17:43:29.135481+00:00",
+    "publicCheckedAt": "2026-12-01T18:29:51.811285+00:00",
     "publicCountChangedAt": "2026-12-01T17:43:29.135481+00:00",
     "publicFollowers": 404218,
     "source": "embed_observed"
   },
+  "kwai": {
+    "posts": [
+      {
+        "caption": "Reduzir a maioridade penal pode diminuir a violência no Brasil? O atual sistema socioeducativo funciona? Como responsabilizar adolescentes que cometem crimes graves e garantir justiça às vítimas e seus familiares? 🎧Essas são algumas das questões que discutimos em mais um episódio do Me Conta+! #camaradosdeputados #maioridadepenal #segurancapublica #videocast #mecontamais",
+        "id": "5257539724771863600",
+        "mediaUrl": "https://p1-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzAxLzIzL0JNakF5TmpFeU1ERXlNelE0TlRKZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGMwTkRrME1URTBNRjh5WHpNPV9vdXVfQjY2N2MzNzg3MWYwNTQ0MWEyNjBhOTVjNGVmOTkwOTYwLndlYnA.webp",
+        "permalink": "https://www.kwai.com/@camaradosdeputados/video/5257539724771863600",
+        "publishedAt": "2026-12-01T16:06:40+00:00",
+        "type": "video",
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/01/23/BMjAyNjEyMDEyMzQ4NTJfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc0NDk0MTE0MF8yXzM=_b_B46e3f46ddafda81d756b283ed4d3dce5.mp4?tag=1-1796149798-s-0-ovqk4pex2a-be25c9085dc5ea07"
+      },
+      {
+        "caption": "O medo, o isolamento e a dificuldade de estabelecer relações sociais estão entre as consequências que o bullying pode provocar na vida de crianças e adolescentes. O programa \"Participação Popular\", da Tv Camara, conversou com jovens e especialistas sobre o assunto. Confira! #camaradosdeputados #bullying #saúdemental",
+        "id": "5232488452766420646",
+        "mediaUrl": "https://p1-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzAxLzA0L0JNakF5TmpFeU1ERXdOREl5TkROZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGMwTVRVMU1UZzFOVjh5WHpNPV9vdXVfQjM3ZDliOWNiMDA1YTY2YjI4MDUxN2NlNWY3M2I1YmJlLndlYnA.webp",
+        "permalink": "https://www.kwai.com/@camaradosdeputados/video/5232488452766420646",
+        "publishedAt": "2026-11-30T20:33:52+00:00",
+        "type": "video",
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/01/04/BMjAyNjEyMDEwNDIyNDNfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc0MTU1MTg1NV8yXzM=_b_B85ed70f613be5cb33f3b4d279a01d651.mp4?tag=1-1796149798-s-0-oodezfczi4-3c9a1eea42066aeb"
+      },
+      {
+        "caption": "Sabia que aqui tem marcenaria, oficina, funilaria, vidraçaria, tapeçaria e por aí vai? É, aqui não é só lei não hein. Vem conhecer esse bastidor aqui que duvido que você conhece. #camaradosdeputados #marcenaria #diy #oficina",
+        "id": "5247688100651257969",
+        "mediaUrl": "https://p15-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzExLzI4LzAzL0JNakF5TmpFeE1qZ3dNekUzTUROZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGN5T0RNM01qUXdNRjh5WHpNPV9vdXVfQjc4MDlhODc3YzQ2M2M1NzZjYzY4NzI1OTkxNDI0OGI2LndlYnA.webp",
+        "permalink": "https://www.kwai.com/@camaradosdeputados/video/5247688100651257969",
+        "publishedAt": "2026-11-27T19:29:20+00:00",
+        "type": "video",
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/11/28/03/BMjAyNjExMjgwMzE3MDNfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTcyODM3MjQwMF8yXzM=_b_Bf52bdfa97cebd96e4c3a5308e26300d5.mp4?tag=1-1796149798-s-0-abbyr6cyzb-8f030d890fa03edb"
+      },
+      {
+        "caption": "Todo mundo falando um monte de coisa de ajuste fiscal e você ainda sem entender, né? Então vem que a gente tá explicando as principais dúvidas nesse vídeo. #camaradosdeputados #ajustefiscal #sus #saúde #educação",
+        "id": "5207437182286605969",
+        "mediaUrl": "https://p15-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzExLzI3LzA1L0JNakF5TmpFeE1qY3dOVFEzTVRSZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGN5TkRRNU5UVTNNMTh5WHpNPV9vdXVfQjk4ZDkwOTNmYmM4Y2Y4YmE1Y2M1NDA4ZTM0ODYwZDVkLndlYnA.webp",
+        "permalink": "https://www.kwai.com/@camaradosdeputados/video/5207437182286605969",
+        "publishedAt": "2026-11-26T21:52:56+00:00",
+        "type": "video",
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/11/27/05/BMjAyNjExMjcwNTQ3MTRfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTcyNDQ5NTU3M18yXzM=_b_B8055cbf57ce6177f95183b3544ccb77e.mp4?tag=1-1796149798-s-0-lv8oh3kv57-71eeba180708f23a"
+      },
+      {
+        "caption": "🫵🏻A gente sabe que você já pensou isso, viu?! Mas a verdade é que aqui é a Casa do Povo e todas as pessoas podem vir pra cá. Hoje recebemos os alunos da Fundação Bradesco para uma sessão solene em homenagem ao seu criador. #camaradosdeputados #pov #stopthewedding #trend",
+        "id": "5202370632899104517",
+        "mediaUrl": "https://aws-br-pic.kwai.net/upic/2026/11/26/02/BMjAyNjExMjYwMjA1MDBfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTcxOTI3NDk2MF8yXzM=_oscn2_Bf62d133adfd9374dee3b20b89b2f3dc2.webp",
+        "permalink": "https://www.kwai.com/@camaradosdeputados/video/5202370632899104517",
+        "publishedAt": "2026-11-25T18:11:03+00:00",
+        "type": "video",
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/11/26/02/BMjAyNjExMjYwMjA1MDBfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTcxOTI3NDk2MF8yXzM=_b_B838304c2e69cace3b767f6d042d8e87f.mp4?tag=1-1796149798-s-0-8vqlgrfxwp-f9e4f8d5606ca8c9"
+      },
+      {
+        "caption": "O líder da Minoria na Câmara, deputado Gustavo Gayer (PL-GO), disse que o ajuste é uma tentativa de transferir para a população a conta do colapso provocado pelo atual governo. #camaradosdeputados #ajustefiscal #orçamento",
+        "id": "5246280725096239770",
+        "mediaUrl": "https://p15-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzExLzI0LzIyL0JNakF5TmpFeE1qUXlNalEwTXpWZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGN4TkRBM016ZzFORjh5WHpNPV9vdXVfQjM4MmVmNDE1MmQ0NTY0ZWU2NGMyNTJmZWZiNDg0ZTlkLndlYnA.webp",
+        "permalink": "https://www.kwai.com/@camaradosdeputados/video/5246280725096239770",
+        "publishedAt": "2026-11-24T14:48:32+00:00",
+        "type": "video",
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/11/24/22/BMjAyNjExMjQyMjQ0MzVfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTcxNDA3Mzg1NF8yXzM=_b_Bef3f7d1723a266a3ad9eb0c90039dc30.mp4?tag=1-1796149798-s-0-r63wgdjrvp-40c5edf1203d56c7"
+      }
+    ],
+    "postsLimited": false,
+    "postsObservedAt": "2026-12-01T18:29:57.231819+00:00"
+  },
   "linkedin": {
-    "observedAt": "2026-12-01T17:43:31.665538+00:00",
+    "observedAt": "2026-12-01T18:29:57.231819+00:00",
     "posts": [
       {
         "caption": "Em mais uma iniciativa de promoção da cooperação entre as casas legislativas brasileiras, a Câmara dos Deputados realiza, nesta quarta e quinta-feira, o Encontro de Ouvidorias e Órgãos de Transparência do Poder Legislativo.\n\nCom o tema “Conectando vozes, fortalecendo a transparência”, a iniciativa tem como objetivo promover o intercâmbio de experiências, debates sobre controle social, democracia digital, proteção de dados e o fortalecimento da escuta cidadã nas instituições públicas.\n\nConfira a programação completa e inscreva-se em https://lnkd.in/dgr_c9PF",
@@ -197,20 +275,22 @@
       }
     ],
     "postsLimited": false,
-    "postsObservedAt": "2026-12-01T17:43:31.665538+00:00"
+    "postsObservedAt": "2026-12-01T18:29:57.231819+00:00"
   },
-  "postErrors": {},
+  "postErrors": {
+    "x": "timeline_unavailable_original_links_only"
+  },
   "telegram": null,
   "tiktok": {
     "change24h": null,
     "followers": 150200,
     "handle": "@camaradosdeputados",
-    "observedAt": "2026-12-01T17:43:29.135481+00:00",
+    "observedAt": "2026-12-01T18:29:51.811285+00:00",
     "posts": [
       {
         "caption": "Reduzir a maioridade penal pode diminuir a violência no Brasil? O atual sistema socioeducativo funciona? Como responsabilizar adolescentes que cometem crimes graves e garantir justiça às vítimas e seus familiares? 🎧Essas são algumas das questões que discutimos em mais um episódio do Me Conta+! #camaradosdeputados #maioridadepenal #segurancapublica #videocast #mecontamais",
         "id": "7714362059076521222",
-        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o40IRZYBlia4BJi5qXAQNI376A1VXWPyYAOCw~tplv-tiktokx-origin.image?dr=9636&x-expires=1796317200&x-signature=D615d0JwvaGFq0i%2F9JlyKhYlECQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o40IRZYBlia4BJi5qXAQNI376A1VXWPyYAOCw~tplv-tiktokx-origin.image?dr=9636&x-expires=1796320800&x-signature=jEywcCo1MmbwpTmsAPUi8A2zI6A%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7714362059076521222",
         "publishedAt": null,
         "type": "video"
@@ -218,7 +298,7 @@
       {
         "caption": "Reduzir a maioridade penal pode tornar o Brasil mais seguro? No Me Conta+, Rodrigo Pimentel e Renato Roseno debatem os argumentos favoráveis e contrários à medida, a responsabilização dos adolescentes e os caminhos para prevenir a violência. Confira! #maioridadepenal ",
         "id": "7714106935733275924",
-        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oM6GoAf74GQACBjoIhAgQIFEseGlcWctDDDfCZ~tplv-tiktokx-origin.image?dr=9636&x-expires=1796317200&x-signature=xfHG7dOKKJbvDrWJBJzPLfc7rcM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oM6GoAf74GQACBjoIhAgQIFEseGlcWctDDDfCZ~tplv-tiktokx-origin.image?dr=9636&x-expires=1796320800&x-signature=pffODxAdXbR3QZTcbGEfzCrjpSc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7714106935733275924",
         "publishedAt": null,
         "type": "video"
@@ -226,7 +306,7 @@
       {
         "caption": "O medo, o isolamento e a dificuldade de estabelecer relações sociais estão entre as consequências que o bullying pode provocar na vida de crianças e adolescentes. O programa \"Participação Popular\", da @tvcamaradeputados, conversou com jovens e especialistas sobre o assunto. Confira! #camaradosdeputados #bullying #saúdemental",
         "id": "7714061426142285077",
-        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/owiygri1hAQMgUlAi3xuEK2A0lNfIMOlBWzwIB~tplv-tiktokx-origin.image?dr=9636&x-expires=1796317200&x-signature=p4ko8878Gs1Oi6eR1N7dMafzUpo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/owiygri1hAQMgUlAi3xuEK2A0lNfIMOlBWzwIB~tplv-tiktokx-origin.image?dr=9636&x-expires=1796320800&x-signature=2WR%2FW0ZTlk1q0bCV%2FDgrtTUaZsY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7714061426142285077",
         "publishedAt": null,
         "type": "video"
@@ -234,7 +314,7 @@
       {
         "caption": "O deputado Eunício Oliveira (MDB-CE) morreu neste domingo (29), em Brasília, aos 74 anos. Nos últimos meses, ele fazia um tratamento contra leucemia e mielodisplasia. Eunício foi presidente do Senado e do Congresso Nacional de 2017 a 2019 e será velado no Salão Negro do Congresso. Em sua homenagem, os presidentes da Câmara, deputado Hugo Motta (Republicanos-PB), e do Senado, Davi Alcolumbre (União-AP), decretaram luto oficial de três dias. #camaradosdeputados #lutooficial#EunícioOliveira",
         "id": "7714053266614570260",
-        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-i-photomode-sg/27d62e7266bb4c2d94a32fa4bc1f8481~tplv-photomode-image.jpeg?dr=9616&x-expires=1796317200&x-signature=tYu1In4WOT3eIU6eiiCy9wnoM04%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-i-photomode-sg/27d62e7266bb4c2d94a32fa4bc1f8481~tplv-photomode-image.jpeg?dr=9616&x-expires=1796320800&x-signature=J5qIMyr30p%2BpMoFkNlMZcQPiiGY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7714053266614570260",
         "publishedAt": null,
         "type": "video"
@@ -242,7 +322,7 @@
       {
         "caption": "Sabia que aqui tem marcenaria, oficina, funilaria, vidraçaria, tapeçaria e por aí vai? É, aqui não é só lei não hein. Vem conhecer esse bastidor aqui que duvido que você conhece. #camaradosdeputados #marcenaria #diy #oficina ",
         "id": "7712932234897919252",
-        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o4TQ7FCj4DW4EdI3rAsaAeh1Qf3eAqDERxQv6B~tplv-tiktokx-origin.image?dr=9636&x-expires=1796317200&x-signature=Z36FBLWbWp5ARhIrPglXn9zAsMw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o4TQ7FCj4DW4EdI3rAsaAeh1Qf3eAqDERxQv6B~tplv-tiktokx-origin.image?dr=9636&x-expires=1796320800&x-signature=f3OKTWPVLNQuzK36nenWCsTvji0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7712932234897919252",
         "publishedAt": null,
         "type": "video"
@@ -250,7 +330,7 @@
       {
         "caption": "Todo mundo falando um monte de coisa de ajuste fiscal e você ainda sem entender, né? Então vem que a gente tá explicando as principais dúvidas nesse vídeo. #camaradosdeputados #ajustefiscal #sus #saúde #educação",
         "id": "7712599755024518420",
-        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/owwIUIqbgAhgBkwSRFfzKrDBU3CBAEEfMCdiAI~tplv-tiktokx-origin.image?dr=9636&x-expires=1796317200&x-signature=IQ0IXqeCQq%2F%2Ba9EitDiurw3eN7c%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/owwIUIqbgAhgBkwSRFfzKrDBU3CBAEEfMCdiAI~tplv-tiktokx-origin.image?dr=9636&x-expires=1796320800&x-signature=rS4qCpAmJCBaHz4h8RYJGdj6XY0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7712599755024518420",
         "publishedAt": null,
         "type": "video"
@@ -258,7 +338,7 @@
       {
         "caption": "O que é ajuste fiscal e como ele pode afetar o seu dia a dia? No Me Conta+, o deputado Mauro Benevides Filho (União-CE), relator do ajuste fiscal na Câmara, explica as medidas aprovadas pelo Congresso e a relação entre as contas públicas, os programas sociais e o seu bolso. Confira!",
         "id": "7712599014566350101",
-        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oEdDiAAiQIN5UKAwbKBhgGIFwaqEBfwAuAu1LI~tplv-tiktokx-origin.image?dr=9636&x-expires=1796317200&x-signature=ILc2T7cYUE0RlUIACGJlNhdLrwU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oEdDiAAiQIN5UKAwbKBhgGIFwaqEBfwAuAu1LI~tplv-tiktokx-origin.image?dr=9636&x-expires=1796320800&x-signature=mXFCNHMxgh8F63pANhwv6bZym28%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7712599014566350101",
         "publishedAt": null,
         "type": "video"
@@ -266,7 +346,7 @@
       {
         "caption": "A galera do Estágio-Visita contou pra gente como foi a experiência de viver uma imersão no Legislativo essa semana. Vem curtir esse bate-bola! #camaradosdeputados #estagiovisita #batebola #estudante #vidadeestudante ",
         "id": "7712586778015747329",
-        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/owgRgEDfjOrEAnGWXLIcetfrciOI5IBAo2TdCn~tplv-tiktokx-origin.image?dr=9636&x-expires=1796317200&x-signature=F%2Bg3pncie3ZsjydxdQBmT3B0HEM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/owgRgEDfjOrEAnGWXLIcetfrciOI5IBAo2TdCn~tplv-tiktokx-origin.image?dr=9636&x-expires=1796320800&x-signature=xAMcdFcJ1BThkSAcA1OVVQ7yJCc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7712586778015747329",
         "publishedAt": null,
         "type": "video"
@@ -274,7 +354,7 @@
       {
         "caption": "🫵🏻A gente sabe que você já pensou isso, viu?! Mas a verdade é que aqui é a Casa do Povo e todas as pessoas podem vir pra cá. Hoje recebemos os alunos da Fundação Bradesco para uma sessão solene em homenagem ao seu criador. #camaradosdeputados #pov #stopthewedding #trend ",
         "id": "7712171474320100628",
-        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/okkORr9kBQ9EERvBBAQOjmMfTSeg4FQDDyUB2y~tplv-tiktokx-origin.image?dr=9636&x-expires=1796317200&x-signature=gsC2rJMgBPvPNjqpffsSRaHmvaI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/okkORr9kBQ9EERvBBAQOjmMfTSeg4FQDDyUB2y~tplv-tiktokx-origin.image?dr=9636&x-expires=1796320800&x-signature=bwvOxLfZgPyGhtOBpTWEDikU8Ic%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7712171474320100628",
         "publishedAt": null,
         "type": "video"
@@ -282,14 +362,14 @@
       {
         "caption": "O líder da Minoria na Câmara, deputado Gustavo Gayer (PL-GO), disse que o ajuste é uma tentativa de transferir para a população a conta do colapso provocado pelo atual governo. #camaradosdeputados #ajustefiscal #orçamento ",
         "id": "7711743910749424948",
-        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oEItF1QC7As5TwIV8FIAEiiA8nBBkgAixfydkq~tplv-tiktokx-origin.image?dr=9636&x-expires=1796317200&x-signature=GR56EXWdgYwryHQqxiwFcftuFdY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oEItF1QC7As5TwIV8FIAEiiA8nBBkgAixfydkq~tplv-tiktokx-origin.image?dr=9636&x-expires=1796320800&x-signature=iyU1FkNHooJ3DA9skMpstnEMt70%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7711743910749424948",
         "publishedAt": null,
         "type": "video"
       }
     ],
     "postsLimited": false,
-    "postsObservedAt": "2026-12-01T17:43:31.665538+00:00"
+    "postsObservedAt": "2026-12-01T18:29:57.231819+00:00"
   },
   "x": {
     "change24h": null,
@@ -425,66 +505,314 @@
     "change24h": null,
     "followers": 1500000,
     "handle": "@camaradosdeputadosoficial",
-    "observedAt": "2026-12-01T17:43:29.135481+00:00"
+    "observedAt": "2026-12-01T18:29:51.811285+00:00"
   },
-  "kwai": {
+  "threads": {
     "posts": [
       {
-        "id": "5257539724771863600",
-        "caption": "Reduzir a maioridade penal pode diminuir a violência no Brasil? O atual sistema socioeducativo funciona? Como responsabilizar adolescentes que cometem crimes graves e garantir justiça às vítimas e seus familiares? 🎧Essas são algumas das questões que discutimos em mais um episódio do Me Conta+! #camaradosdeputados #maioridadepenal #segurancapublica #videocast #mecontamais",
-        "permalink": "https://www.kwai.com/@camaradosdeputados/video/5257539724771863600",
-        "publishedAt": "2026-12-01T16:06:40+00:00",
-        "mediaUrl": "https://p16-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzAxLzIzL0JNakF5TmpFeU1ERXlNelE0TlRKZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGMwTkRrME1URTBNRjh5WHpNPV9vdXVfQjY2N2MzNzg3MWYwNTQ0MWEyNjBhOTVjNGVmOTkwOTYwLndlYnA.webp",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/01/23/BMjAyNjEyMDEyMzQ4NTJfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc0NDk0MTE0MF8yXzM=_b_B46e3f46ddafda81d756b283ed4d3dce5.mp4?tag=1-1796149041-s-0-s9epgde3j2-b6119820d1dde596",
+        "id": "4042646554846620970",
+        "caption": "Emendas parlamentares somam R$ 572,3 milhões e elevam para R$ 2,8 bilhões o orçamento de 2027 do Ministério do Turismo. Aprovado em relatório setorial, com relatoria de @renilcenicodemoss (MDB-PA), o texto será analisado pela Comissão Mista de Orçamento [PLN 24/2026]. Saiba mais: https://cd.leg.br/Nfz4OX0-qK",
+        "permalink": "https://www.threads.com/@camaradosdeputados/post/DgaXZ9uFu0q",
+        "publishedAt": "2026-12-01T16:04:05+00:00",
+        "mediaUrl": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/940430090_17995853934119126_6898113804105234502_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MjY0NjU1NDg0NjYyMDk3MA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuNzY4LnNkci5yZWd1bGFyX3Bob3RvLkMzIn0%3D&_nc_ohc=me--0UHVKyYQ7kNvwHpoAju&_nc_oc=Adp2Sj7vX4qPrjMFhLVnPsFyZFJMTyUjfvm5wISCputA9ixzUB4MLyLqgES_xfyQ1bJKiqNviNBdqDAysIB0KNUW&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=witycNJeih8_J3xNfFR7eQ&_nc_ss=7a30f&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQWo8Y_yhuGxr4f8CZtx--aTnq5q38Cd-kqesN-U5M1Y5A&oe=6B14F07D",
+        "mediaUrls": [
+          "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/940430090_17995853934119126_6898113804105234502_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MjY0NjU1NDg0NjYyMDk3MA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuNzY4LnNkci5yZWd1bGFyX3Bob3RvLkMzIn0%3D&_nc_ohc=me--0UHVKyYQ7kNvwHpoAju&_nc_oc=Adp2Sj7vX4qPrjMFhLVnPsFyZFJMTyUjfvm5wISCputA9ixzUB4MLyLqgES_xfyQ1bJKiqNviNBdqDAysIB0KNUW&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=witycNJeih8_J3xNfFR7eQ&_nc_ss=7a30f&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQWo8Y_yhuGxr4f8CZtx--aTnq5q38Cd-kqesN-U5M1Y5A&oe=6B14F07D"
+        ],
+        "videoUrl": null,
+        "type": "image"
+      },
+      {
+        "id": "4042643604959042919",
+        "caption": "Fundo Nacional de Segurança Pública receberá recursos equivalentes sempre que houver aumento de investimentos em programas sociais e de transferência de renda do governo federal [PL 5609/2025]. Aprovado na Câmara, com relatoria de Cabo Gilberto Silva (PL-PB), o texto segue para o Senado. Confira: https://cd.leg.br/C4feOWHYCe",
+        "permalink": "https://www.threads.com/@camaradosdeputados/post/DgaWvCbFp1n",
+        "publishedAt": "2026-12-01T15:58:13+00:00",
+        "mediaUrl": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/941958641_17995853169119126_4443999392953212610_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MjY0MzYwNDk1OTA0MjkxOQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuNzY4LnNkci5yZWd1bGFyX3Bob3RvLkMzIn0%3D&_nc_ohc=KQQjuJfABnkQ7kNvwG247m9&_nc_oc=Adrb7o01sPVqMnpaKCtcNZaocwl2GGebCpQRZmNDpQPdlS8hOn09POHD9pRo55GUuhi6JzPn5Grs5YHV0gmgnvnF&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=witycNJeih8_J3xNfFR7eQ&_nc_ss=7a30f&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQXYDf9C1wmEsA_PdrkoK9D2z3aV4DAi7LkTg-Kf6QPCDA&oe=6B15097E",
+        "mediaUrls": [
+          "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/941958641_17995853169119126_4443999392953212610_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MjY0MzYwNDk1OTA0MjkxOQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuNzY4LnNkci5yZWd1bGFyX3Bob3RvLkMzIn0%3D&_nc_ohc=KQQjuJfABnkQ7kNvwG247m9&_nc_oc=Adrb7o01sPVqMnpaKCtcNZaocwl2GGebCpQRZmNDpQPdlS8hOn09POHD9pRo55GUuhi6JzPn5Grs5YHV0gmgnvnF&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=witycNJeih8_J3xNfFR7eQ&_nc_ss=7a30f&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQXYDf9C1wmEsA_PdrkoK9D2z3aV4DAi7LkTg-Kf6QPCDA&oe=6B15097E"
+        ],
+        "videoUrl": null,
+        "type": "image"
+      },
+      {
+        "id": "4042164517471689505",
+        "caption": "Reduzir a maioridade penal pode tornar o Brasil mais seguro? No Me Conta+, Rodrigo Pimentel e @renatoroseno debatem os argumentos favoráveis e contrários à medida, a responsabilização dos adolescentes e os caminhos para prevenir a violência. Confira: https://www.youtube.com/watch?v=5rbOwq2yZ60",
+        "permalink": "https://www.threads.com/@camaradosdeputados/post/DgYpzZblpsh",
+        "publishedAt": "2026-12-01T00:06:22+00:00",
+        "mediaUrl": null,
+        "mediaUrls": [],
+        "videoUrl": null,
+        "type": "text"
+      },
+      {
+        "id": "4042071566275987818",
+        "caption": "O velório do deputado Eunício Oliveira (MDB-CE) será aberto ao público, na terça-feira (1/12), das 10h às 13h. A cerimônia será no Salão Negro do Congresso Nacional. O parlamentar morreu neste domingo (29), em Brasília, aos 74 anos.",
+        "permalink": "https://www.threads.com/@camaradosdeputados/post/DgYUqx4lklq",
+        "publishedAt": "2026-11-30T21:01:41+00:00",
+        "mediaUrl": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/936114328_17995761450119126_8478206984425176069_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MjA3MTU2NjI3NTk4NzgxOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMTA4MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=ykf7W6ALTn0Q7kNvwGo9ztt&_nc_oc=Adpo6YqtCXQ-WUalQjXi4EDt5c8Wx4-8VptYTuU9GtFqbL2GnD6bz1pexNxKEgt6pRgFIA_H8b7ovrf_kfIp7qmf&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=witycNJeih8_J3xNfFR7eQ&_nc_ss=7a30f&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQUf1vjL10UNR2DH0xYW6gw2otsVpl4N81IcWpsTkfGl5A&oe=6B14FD81",
+        "mediaUrls": [
+          "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/936114328_17995761450119126_8478206984425176069_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MjA3MTU2NjI3NTk4NzgxOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMTA4MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=ykf7W6ALTn0Q7kNvwGo9ztt&_nc_oc=Adpo6YqtCXQ-WUalQjXi4EDt5c8Wx4-8VptYTuU9GtFqbL2GnD6bz1pexNxKEgt6pRgFIA_H8b7ovrf_kfIp7qmf&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=witycNJeih8_J3xNfFR7eQ&_nc_ss=7a30f&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQUf1vjL10UNR2DH0xYW6gw2otsVpl4N81IcWpsTkfGl5A&oe=6B14FD81"
+        ],
+        "videoUrl": null,
+        "type": "image"
+      }
+    ],
+    "postsObservedAt": "2026-12-01T19:27:06.442021+00:00",
+    "postsLimited": false
+  },
+  "bluesky": {
+    "posts": [
+      {
+        "id": "3n3mmpxtc7c27",
+        "caption": "Emendas parlamentares somam R$ 572,3 milhões e elevam para R$ 2,8 bilhões o orçamento de 2027 do Ministério do Turismo. Aprovado em relatório setorial, com relatoria de Renilce Nicodemos (MDB-PA), o texto será analisado pela Comissão Mista de Orçamento [PLN 24/2026]. Saiba mais: cd.leg.br/th0T5sFBmS",
+        "permalink": "https://bsky.app/profile/did:plc:ndqm4sqxiroxdx5aik2dk2ig/post/3n3mmpxtc7c27",
+        "publishedAt": "2026-12-01T16:03:46.680000+00:00",
+        "mediaUrl": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:ndqm4sqxiroxdx5aik2dk2ig/bafkreihsdtdj75b45naftiuiqaxgszweh5jhf3j3il5qqohyfem6m36j7u",
+        "mediaUrls": [
+          "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:ndqm4sqxiroxdx5aik2dk2ig/bafkreihsdtdj75b45naftiuiqaxgszweh5jhf3j3il5qqohyfem6m36j7u"
+        ],
+        "type": "image"
+      },
+      {
+        "id": "3n3mmdkwdk22k",
+        "caption": "Fundo de Segurança Pública receberá recursos equivalentes sempre que houver aumento de investimentos em programas sociais e de transferência de renda do governo federal [PL 5609/25]. Aprovado na Câmara, com relatoria de Cabo Gilberto Silva (PL-PB), o texto segue para o Senado. cd.leg.br/hx7WgoTx4D",
+        "permalink": "https://bsky.app/profile/did:plc:ndqm4sqxiroxdx5aik2dk2ig/post/3n3mmdkwdk22k",
+        "publishedAt": "2026-12-01T15:56:50.496000+00:00",
+        "mediaUrl": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:ndqm4sqxiroxdx5aik2dk2ig/bafkreicxs6a55lib3xazttg5psf4mqde3ww7pmoemc4tmqu2axw53tzv4a",
+        "mediaUrls": [
+          "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:ndqm4sqxiroxdx5aik2dk2ig/bafkreicxs6a55lib3xazttg5psf4mqde3ww7pmoemc4tmqu2axw53tzv4a"
+        ],
+        "type": "image"
+      },
+      {
+        "id": "3n3kxc4oolk2x",
+        "caption": "Reduzir a maioridade penal pode tornar o Brasil mais seguro? No Me Conta+, Rodrigo Pimentel e @renatoroseno.bsky.social debatem os argumentos favoráveis e contrários à medida, a responsabilização dos adolescentes e os caminhos para prevenir a violência. Confira: www.youtube.com/watch?v=5rbO...",
+        "permalink": "https://bsky.app/profile/did:plc:ndqm4sqxiroxdx5aik2dk2ig/post/3n3kxc4oolk2x",
+        "publishedAt": "2026-12-01T00:07:33.694000+00:00",
+        "mediaUrl": null,
+        "mediaUrls": [],
+        "type": "text"
+      },
+      {
+        "id": "3n3kwnoh44c2x",
+        "caption": "Campanha Setembro em Flor vai conscientizar sobre a prevenção e o diagnóstico precoce dos cânceres ginecológicos. Criada pela Lei 15.557/2026, iniciativa divulgará informações sobre riscos, sinais e sintomas. Saiba mais: cd.leg.br/Ve5ZBzums3",
+        "permalink": "https://bsky.app/profile/did:plc:ndqm4sqxiroxdx5aik2dk2ig/post/3n3kwnoh44c2x",
+        "publishedAt": "2026-11-30T23:56:07.676000+00:00",
+        "mediaUrl": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:ndqm4sqxiroxdx5aik2dk2ig/bafkreihmbwiiv3ecrgmwecjtmzkmpipaeyke7onadcgs3ltpilmbz6dn4u",
+        "mediaUrls": [
+          "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:ndqm4sqxiroxdx5aik2dk2ig/bafkreihmbwiiv3ecrgmwecjtmzkmpipaeyke7onadcgs3ltpilmbz6dn4u"
+        ],
+        "type": "image"
+      },
+      {
+        "id": "3n3kqfgr4gk2r",
+        "caption": "Relatório setorial do Orçamento de 2027 prevê R$ 2,8 bilhões para o Ministério do Esporte, aumento de 65% em relação à previsão inicial do governo. O valor inclui recursos de emendas parlamentares. Confira: cd.leg.br/-4bWO5KDjx",
+        "permalink": "https://bsky.app/profile/did:plc:ndqm4sqxiroxdx5aik2dk2ig/post/3n3kqfgr4gk2r",
+        "publishedAt": "2026-11-30T22:04:08.729000+00:00",
+        "mediaUrl": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:ndqm4sqxiroxdx5aik2dk2ig/bafkreid6n5ypltktggerk5eawetiqvwvvwlhz3thzcp55fiitpsqaqmezi",
+        "mediaUrls": [
+          "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:ndqm4sqxiroxdx5aik2dk2ig/bafkreid6n5ypltktggerk5eawetiqvwvvwlhz3thzcp55fiitpsqaqmezi"
+        ],
+        "type": "image"
+      },
+      {
+        "id": "3n3ko4zjoq22c",
+        "caption": "Nova lei garante educação básica gratuita e obrigatória dos 4 aos 17 anos. Norma, que atualiza o Estatuto da Criança e do Adolescente (ECA), também prevê o acompanhamento da frequência escolar pelo poder público [Lei 15.555/26]: cd.leg.br/1e-VbL_5Mj",
+        "permalink": "https://bsky.app/profile/did:plc:ndqm4sqxiroxdx5aik2dk2ig/post/3n3ko4zjoq22c",
+        "publishedAt": "2026-11-30T21:23:38.936000+00:00",
+        "mediaUrl": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:ndqm4sqxiroxdx5aik2dk2ig/bafkreibwpqu5kztgwqplzzbvcgxc5dbi5xiab22qlblwsksrucpqqpqldq",
+        "mediaUrls": [
+          "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:ndqm4sqxiroxdx5aik2dk2ig/bafkreibwpqu5kztgwqplzzbvcgxc5dbi5xiab22qlblwsksrucpqqpqldq"
+        ],
+        "type": "image"
+      },
+      {
+        "id": "3n3kngfulf22c",
+        "caption": "Campanha permanente para prevenção de engasgos agora é lei! Restaurantes, bares e lanchonetes terão de afixar cartazes com orientações sobre manobras de desengasgo (Lei 15.556/2026). As medidas entram em vigor em 180 dias. Confira: cd.leg.br/b580_WYXZF",
+        "permalink": "https://bsky.app/profile/did:plc:ndqm4sqxiroxdx5aik2dk2ig/post/3n3kngfulf22c",
+        "publishedAt": "2026-11-30T21:11:00.124000+00:00",
+        "mediaUrl": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:ndqm4sqxiroxdx5aik2dk2ig/bafkreidye2w2hfvp53vpsvyfbzt3ggksnqb66x654biwoh6fgxtqf76pwm",
+        "mediaUrls": [
+          "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:ndqm4sqxiroxdx5aik2dk2ig/bafkreidye2w2hfvp53vpsvyfbzt3ggksnqb66x654biwoh6fgxtqf76pwm"
+        ],
+        "type": "image"
+      },
+      {
+        "id": "3n3kmw3qk5s2c",
+        "caption": "O velório do deputado Eunício Oliveira (MDB-CE) será aberto ao público, na terça-feira (1/12), das 10h às 13h. A cerimônia será no Salão Negro do Congresso Nacional. Eunício Oliveira (MDB-CE) morreu neste domingo (29), em Brasília, aos 74 anos.",
+        "permalink": "https://bsky.app/profile/did:plc:ndqm4sqxiroxdx5aik2dk2ig/post/3n3kmw3qk5s2c",
+        "publishedAt": "2026-11-30T21:01:52.633000+00:00",
+        "mediaUrl": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:ndqm4sqxiroxdx5aik2dk2ig/bafkreidvbgzsbriq7cgis2s5ibwttvumt2sxraibdryfvsythnojgrar7u",
+        "mediaUrls": [
+          "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:ndqm4sqxiroxdx5aik2dk2ig/bafkreidvbgzsbriq7cgis2s5ibwttvumt2sxraibdryfvsythnojgrar7u"
+        ],
+        "type": "image"
+      },
+      {
+        "id": "3n3klchaaac2c",
+        "caption": "Foram suspensas as atividades legislativas da Câmara hoje (30/12) e amanhã (1/12), em homenagem ao deputado e ex-presidente do Congresso Nacional, Eunício Oliveira (MDB-CE), que morreu neste domingo (29), em Brasília, aos 74 anos. O Congresso está em luto oficial.",
+        "permalink": "https://bsky.app/profile/did:plc:ndqm4sqxiroxdx5aik2dk2ig/post/3n3klchaaac2c",
+        "publishedAt": "2026-11-30T20:32:59.849000+00:00",
+        "mediaUrl": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:ndqm4sqxiroxdx5aik2dk2ig/bafkreidybf4s5idvx2ozywnmqkktfuwys7t2gppne2jhopr6atmhdbh4ny",
+        "mediaUrls": [
+          "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:ndqm4sqxiroxdx5aik2dk2ig/bafkreidybf4s5idvx2ozywnmqkktfuwys7t2gppne2jhopr6atmhdbh4ny"
+        ],
+        "type": "image"
+      },
+      {
+        "id": "3n3jvv4nzvc2i",
+        "caption": "O presidente Lula lamentou a morte do deputado Eunício Oliveira, que foi ministro das Comunicações do seu governo entre 2004 e 2005: “Manifesto minha solidariedade aos seus familiares, amigos, aos colegas do Congresso Nacional e ao povo cearense”. cd.leg.br/horZdjqOTM",
+        "permalink": "https://bsky.app/profile/did:plc:ndqm4sqxiroxdx5aik2dk2ig/post/3n3jvv4nzvc2i",
+        "publishedAt": "2026-11-30T14:09:43.985000+00:00",
+        "mediaUrl": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:ndqm4sqxiroxdx5aik2dk2ig/bafkreigm47olnmlssucica7pqeih7zu22n4oai2gezkhpdg6qq7pxhcg3i",
+        "mediaUrls": [
+          "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:ndqm4sqxiroxdx5aik2dk2ig/bafkreigm47olnmlssucica7pqeih7zu22n4oai2gezkhpdg6qq7pxhcg3i"
+        ],
+        "type": "image"
+      },
+      {
+        "id": "3n3jqijkqo22i",
+        "caption": "O presidente da Câmara, Hugo Motta (Republicanos-PB), lamentou a morte do deputado federal Eunício Oliveira, aos 74 anos. O parlamentar representou o Ceará por quatro mandatos, foi senador e presidente do Congresso Nacional. Câmara e Senado decretaram luto oficial de três dias. cd.leg.br/PqKg-zQ5B6",
+        "permalink": "https://bsky.app/profile/did:plc:ndqm4sqxiroxdx5aik2dk2ig/post/3n3jqijkqo22i",
+        "publishedAt": "2026-11-30T12:33:12.592000+00:00",
+        "mediaUrl": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:ndqm4sqxiroxdx5aik2dk2ig/bafkreiceqrxjxatceq7gqqqez72rtjnt6bjrwjeynl6l5672nnx5x6gzd4",
+        "mediaUrls": [
+          "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:ndqm4sqxiroxdx5aik2dk2ig/bafkreiceqrxjxatceq7gqqqez72rtjnt6bjrwjeynl6l5672nnx5x6gzd4"
+        ],
+        "type": "image"
+      },
+      {
+        "id": "3n3cxgu7qhc25",
+        "caption": "A influência do crime organizado nas eleições do Rio de Janeiro foi tema de debate na Câmara. Especialista comparou o resultado das votações dentro e fora das áreas controladas por facções e milícias. Confira: youtu.be/CyRewxMmyPY",
+        "permalink": "https://bsky.app/profile/did:plc:ndqm4sqxiroxdx5aik2dk2ig/post/3n3cxgu7qhc25",
+        "publishedAt": "2026-11-27T19:48:54.681000+00:00",
+        "mediaUrl": null,
+        "mediaUrls": [],
+        "type": "text"
+      },
+      {
+        "id": "3n3cwctnrsc25",
+        "caption": "Depois de sete anos de \"apagão\", IBGE volta a divulgar pesquisa de orçamentos familiares. O estudo reuniu informações sobre rendimentos e consumo anual de mais de 100 mil famílias em mais de 2 mil municípios. Veja os resultados: youtu.be/ux-IKZ5-dow",
+        "permalink": "https://bsky.app/profile/did:plc:ndqm4sqxiroxdx5aik2dk2ig/post/3n3cwctnrsc25",
+        "publishedAt": "2026-11-27T19:28:46.133000+00:00",
+        "mediaUrl": null,
+        "mediaUrls": [],
+        "type": "text"
+      },
+      {
+        "id": "3n3cw2zkt3225",
+        "caption": "A prevenção e o cuidado para evitar o agravamento de doenças cardiovasculares foram debatidos na Câmara. Infarto, AVC, hipertensão arterial, insuficiência e arritmia cardíacas estão entre as causas de 28% das mortes no país. Veja: youtu.be/ivaK04ORCi8",
+        "permalink": "https://bsky.app/profile/did:plc:ndqm4sqxiroxdx5aik2dk2ig/post/3n3cw2zkt3225",
+        "publishedAt": "2026-11-27T19:24:23.893000+00:00",
+        "mediaUrl": null,
+        "mediaUrls": [],
+        "type": "text"
+      },
+      {
+        "id": "3n3cswaojt225",
+        "caption": "A Medalha do Mérito Legislativo é uma homenagem a personalidades, autoridades, instituições e entidades, nacionais ou estrangeiras, que contribuem de forma significativa para o Poder Legislativo ou para o Brasil. Conheça os agraciados de 2026: cd.leg.br/SAD8Hq98Hd",
+        "permalink": "https://bsky.app/profile/did:plc:ndqm4sqxiroxdx5aik2dk2ig/post/3n3cswaojt225",
+        "publishedAt": "2026-11-27T18:28:02.354000+00:00",
+        "mediaUrl": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:ndqm4sqxiroxdx5aik2dk2ig/bafkreiccwnvjdb4fesaha2r4jg4fs7qjjkrshkgeewsrcvjj6gxmfgz4cq",
+        "mediaUrls": [
+          "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:ndqm4sqxiroxdx5aik2dk2ig/bafkreiccwnvjdb4fesaha2r4jg4fs7qjjkrshkgeewsrcvjj6gxmfgz4cq"
+        ],
+        "type": "image"
+      },
+      {
+        "id": "3n3cidfhuj22m",
+        "caption": "A ampliação do sinal de celular na área rural passa a ser uma diretriz da política de telecomunicações. Aprovado em comissão, com relatoria de Cezinha de Madureira (PL-SP), projeto segue em análise [PL 9039/2017]. Saiba mais: cd.leg.br/0duYunFHyV",
+        "permalink": "https://bsky.app/profile/did:plc:ndqm4sqxiroxdx5aik2dk2ig/post/3n3cidfhuj22m",
+        "publishedAt": "2026-11-27T15:18:32.429000+00:00",
+        "mediaUrl": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:ndqm4sqxiroxdx5aik2dk2ig/bafkreibsweggoky44mklgipgyhqvk72viimhqa6343jbm4zzafcexcr5f4",
+        "mediaUrls": [
+          "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:ndqm4sqxiroxdx5aik2dk2ig/bafkreibsweggoky44mklgipgyhqvk72viimhqa6343jbm4zzafcexcr5f4"
+        ],
+        "type": "image"
+      },
+      {
+        "id": "3n3cia4b74c2m",
+        "caption": "Pessoas com deficiência terão mais facilidade para alugar carros adaptados, com comandos manuais de freio e acelerador. Aprovado em comissão, com relatoria de Jonas Donizette (PSB-SP), projeto segue em análise na Câmara [PL 4396/2019]. Saiba mais: cd.leg.br/BzjrWXfzQc",
+        "permalink": "https://bsky.app/profile/did:plc:ndqm4sqxiroxdx5aik2dk2ig/post/3n3cia4b74c2m",
+        "publishedAt": "2026-11-27T15:16:42.109000+00:00",
+        "mediaUrl": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:ndqm4sqxiroxdx5aik2dk2ig/bafkreibaqg55gqx7piwgafethoeqbtk2pwfzyyd3pu3pycbchmqzkqinni",
+        "mediaUrls": [
+          "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:ndqm4sqxiroxdx5aik2dk2ig/bafkreibaqg55gqx7piwgafethoeqbtk2pwfzyyd3pu3pycbchmqzkqinni"
+        ],
+        "type": "image"
+      },
+      {
+        "id": "3n3chx6sdok2l",
+        "caption": "Doações de pessoas e empresas para entidades de assistência social poderão ser deduzidas do Imposto de Renda. Aprovada em comissão, com relatoria de Rogéria Santos (Republicanos-BA), proposta segue em análise [PL 3631/2025]. Saiba mais: cd.leg.br/S4tVROVFUG",
+        "permalink": "https://bsky.app/profile/did:plc:ndqm4sqxiroxdx5aik2dk2ig/post/3n3chx6sdok2l",
+        "publishedAt": "2026-11-27T15:11:42.778000+00:00",
+        "mediaUrl": "https://video.bsky.app/watch/did%3Aplc%3Andqm4sqxiroxdx5aik2dk2ig/bafkreih2w2vykytqjhrzwtems2cqeuhagr6lecdqui72hmwfi4kryx2egq/thumbnail.jpg",
+        "mediaUrls": [
+          "https://video.bsky.app/watch/did%3Aplc%3Andqm4sqxiroxdx5aik2dk2ig/bafkreih2w2vykytqjhrzwtems2cqeuhagr6lecdqui72hmwfi4kryx2egq/thumbnail.jpg"
+        ],
         "type": "video"
       },
       {
-        "id": "5232488452766420646",
-        "caption": "O medo, o isolamento e a dificuldade de estabelecer relações sociais estão entre as consequências que o bullying pode provocar na vida de crianças e adolescentes. O programa \"Participação Popular\", da Tv Camara, conversou com jovens e especialistas sobre o assunto. Confira! #camaradosdeputados #bullying #saúdemental",
-        "permalink": "https://www.kwai.com/@camaradosdeputados/video/5232488452766420646",
-        "publishedAt": "2026-11-30T20:33:52+00:00",
-        "mediaUrl": "https://p1-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzAxLzA0L0JNakF5TmpFeU1ERXdOREl5TkROZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGMwTVRVMU1UZzFOVjh5WHpNPV9vdXVfQjM3ZDliOWNiMDA1YTY2YjI4MDUxN2NlNWY3M2I1YmJlLndlYnA.webp",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/01/04/BMjAyNjEyMDEwNDIyNDNfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc0MTU1MTg1NV8yXzM=_b_B85ed70f613be5cb33f3b4d279a01d651.mp4?tag=1-1796149041-s-0-zin57ypveo-94e06be4fe473b26",
+        "id": "3n3chiukpe22l",
+        "caption": "Projeto cria diretrizes para acompanhar preços, garantir estoque e melhorar o acesso a remédios essenciais e de uso contínuo, especialmente para doenças crônicas e câncer. Aprovado em comissão, com relatoria de Flávia Morais (MDB-GO), texto continua em análise [PL 108/2011]. cd.leg.br/w1ctKUNYba",
+        "permalink": "https://bsky.app/profile/did:plc:ndqm4sqxiroxdx5aik2dk2ig/post/3n3chiukpe22l",
+        "publishedAt": "2026-11-27T15:03:42.280000+00:00",
+        "mediaUrl": "https://video.bsky.app/watch/did%3Aplc%3Andqm4sqxiroxdx5aik2dk2ig/bafkreigt7zwvwoa5f2tvuy3gqccsmt7b5ntjfpwki7h3af7wel6mq5usoy/thumbnail.jpg",
+        "mediaUrls": [
+          "https://video.bsky.app/watch/did%3Aplc%3Andqm4sqxiroxdx5aik2dk2ig/bafkreigt7zwvwoa5f2tvuy3gqccsmt7b5ntjfpwki7h3af7wel6mq5usoy/thumbnail.jpg"
+        ],
         "type": "video"
       },
       {
-        "id": "5247688100651257969",
-        "caption": "Sabia que aqui tem marcenaria, oficina, funilaria, vidraçaria, tapeçaria e por aí vai? É, aqui não é só lei não hein. Vem conhecer esse bastidor aqui que duvido que você conhece. #camaradosdeputados #marcenaria #diy #oficina",
-        "permalink": "https://www.kwai.com/@camaradosdeputados/video/5247688100651257969",
-        "publishedAt": "2026-11-27T19:29:20+00:00",
-        "mediaUrl": "https://p16-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzExLzI4LzAzL0JNakF5TmpFeE1qZ3dNekUzTUROZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGN5T0RNM01qUXdNRjh5WHpNPV9vdXVfQjc4MDlhODc3YzQ2M2M1NzZjYzY4NzI1OTkxNDI0OGI2LndlYnA.webp",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/11/28/03/BMjAyNjExMjgwMzE3MDNfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTcyODM3MjQwMF8yXzM=_b_Bf52bdfa97cebd96e4c3a5308e26300d5.mp4?tag=1-1796149041-s-0-trypx01kyz-476417948397ac17",
-        "type": "video"
-      },
-      {
-        "id": "5207437182286605969",
-        "caption": "Todo mundo falando um monte de coisa de ajuste fiscal e você ainda sem entender, né? Então vem que a gente tá explicando as principais dúvidas nesse vídeo. #camaradosdeputados #ajustefiscal #sus #saúde #educação",
-        "permalink": "https://www.kwai.com/@camaradosdeputados/video/5207437182286605969",
-        "publishedAt": "2026-11-26T21:52:56+00:00",
-        "mediaUrl": "https://p15-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzExLzI3LzA1L0JNakF5TmpFeE1qY3dOVFEzTVRSZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGN5TkRRNU5UVTNNMTh5WHpNPV9vdXVfQjk4ZDkwOTNmYmM4Y2Y4YmE1Y2M1NDA4ZTM0ODYwZDVkLndlYnA.webp",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/11/27/05/BMjAyNjExMjcwNTQ3MTRfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTcyNDQ5NTU3M18yXzM=_b_B8055cbf57ce6177f95183b3544ccb77e.mp4?tag=1-1796149041-s-0-c1sleh2ehg-58f9202e86c58a29",
-        "type": "video"
-      },
-      {
-        "id": "5202370632899104517",
-        "caption": "🫵🏻A gente sabe que você já pensou isso, viu?! Mas a verdade é que aqui é a Casa do Povo e todas as pessoas podem vir pra cá. Hoje recebemos os alunos da Fundação Bradesco para uma sessão solene em homenagem ao seu criador. #camaradosdeputados #pov #stopthewedding #trend",
-        "permalink": "https://www.kwai.com/@camaradosdeputados/video/5202370632899104517",
-        "publishedAt": "2026-11-25T18:11:03+00:00",
-        "mediaUrl": "https://aws-br-pic.kwai.net/upic/2026/11/26/02/BMjAyNjExMjYwMjA1MDBfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTcxOTI3NDk2MF8yXzM=_oscn2_Bf62d133adfd9374dee3b20b89b2f3dc2.webp",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/11/26/02/BMjAyNjExMjYwMjA1MDBfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTcxOTI3NDk2MF8yXzM=_b_B838304c2e69cace3b767f6d042d8e87f.mp4?tag=1-1796149041-s-0-gcgcbt97bk-fae5e256b8a78e30",
-        "type": "video"
-      },
-      {
-        "id": "5246280725096239770",
-        "caption": "O líder da Minoria na Câmara, deputado Gustavo Gayer (PL-GO), disse que o ajuste é uma tentativa de transferir para a população a conta do colapso provocado pelo atual governo. #camaradosdeputados #ajustefiscal #orçamento",
-        "permalink": "https://www.kwai.com/@camaradosdeputados/video/5246280725096239770",
-        "publishedAt": "2026-11-24T14:48:32+00:00",
-        "mediaUrl": "https://p16-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzExLzI0LzIyL0JNakF5TmpFeE1qUXlNalEwTXpWZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGN4TkRBM016ZzFORjh5WHpNPV9vdXVfQjM4MmVmNDE1MmQ0NTY0ZWU2NGMyNTJmZWZiNDg0ZTlkLndlYnA.webp",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/11/24/22/BMjAyNjExMjQyMjQ0MzVfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTcxNDA3Mzg1NF8yXzM=_b_Bef3f7d1723a266a3ad9eb0c90039dc30.mp4?tag=1-1796149041-s-0-ij75uxzaqi-cfc3c8cfa34497af",
+        "id": "3n3ch2mdkis2l",
+        "caption": "Monitoramento bancário em tempo real poderá ser usado em\ninvestigações de organizações criminosas, mediante autorização judicial. Aprovado em comissão, com relatoria de Aluisio Mendes (Republicanos-MA), texto continua em análise [PL 220/2026]. Saiba mais: cd.leg.br/X5YeYBwhQP",
+        "permalink": "https://bsky.app/profile/did:plc:ndqm4sqxiroxdx5aik2dk2ig/post/3n3ch2mdkis2l",
+        "publishedAt": "2026-11-27T14:55:43.895000+00:00",
+        "mediaUrl": "https://video.bsky.app/watch/did%3Aplc%3Andqm4sqxiroxdx5aik2dk2ig/bafkreibvhvqtnxcfoksote253jt7gwx7qjvso43dadzrxmw6k2ekfvvzcq/thumbnail.jpg",
+        "mediaUrls": [
+          "https://video.bsky.app/watch/did%3Aplc%3Andqm4sqxiroxdx5aik2dk2ig/bafkreibvhvqtnxcfoksote253jt7gwx7qjvso43dadzrxmw6k2ekfvvzcq/thumbnail.jpg"
+        ],
         "type": "video"
       }
     ],
-    "postsObservedAt": "2026-12-01T18:17:25.389059+00:00",
+    "postsObservedAt": "2026-12-01T19:28:55.088405+00:00",
+    "postsLimited": false
+  },
+  "pinterest": {
+    "posts": [
+      {
+        "id": "969962838520623141",
+        "caption": "O que faz um(a) vereador(a)?\n\nVem conhecer as principais atribuições desse cargo!",
+        "permalink": "https://www.pinterest.com/pin/969962838520623141/",
+        "publishedAt": "2026-10-01T22:26:43+00:00",
+        "mediaUrl": "https://i.pinimg.com/originals/a8/7e/3d/a87e3db77f1dfc7a9cdba2a493e19526.png",
+        "type": "image"
+      },
+      {
+        "id": "1024920827735413174",
+        "caption": "O que faz o(a) prefeito(a)?\n\nVem conhecer as principais atribuições desse cargo! | O que faz",
+        "permalink": "https://www.pinterest.com/pin/1024920827735413174/",
+        "publishedAt": "2026-10-01T22:26:11+00:00",
+        "mediaUrl": "https://i.pinimg.com/originals/bc/3c/f0/bc3cf07f968c0106f8284b6044b49916.png",
+        "type": "image"
+      },
+      {
+        "id": "1024920827735413165",
+        "caption": "O que faz um(a) deputado(a) estadual ou distrital?\n\nVem conhecer as principais atribuições desse cargo! | Estadual",
+        "permalink": "https://www.pinterest.com/pin/1024920827735413165/",
+        "publishedAt": "2026-10-01T22:25:37+00:00",
+        "mediaUrl": "https://i.pinimg.com/originals/1b/9f/bb/1b9fbb902e0e0c6fffcd75547d99a4bb.png",
+        "type": "image"
+      },
+      {
+        "id": "1024920827735413141",
+        "caption": "O que faz o(a) governador(a)?\n\nVem conhecer as principais atribuições desse cargo! | Sobre",
+        "permalink": "https://www.pinterest.com/pin/1024920827735413141/",
+        "publishedAt": "2026-10-01T22:24:20+00:00",
+        "mediaUrl": "https://i.pinimg.com/originals/e9/83/92/e983924b86a2d912a4fe60d8167dc3c2.png",
+        "type": "image"
+      }
+    ],
+    "postsObservedAt": "2026-12-01T19:38:16.038025+00:00",
     "postsLimited": false
   }
 }

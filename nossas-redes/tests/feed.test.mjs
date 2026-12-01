@@ -44,3 +44,21 @@ test('posts distintos da mesma rede e correspondências ambíguas permanecem sep
   const caption='A Câmara dos Deputados promove o debate público sobre os projetos em análise, apresenta os canais de participação e informa a população sobre as decisões tomadas pelos representantes eleitos.';
   const raw=snapshot([{...post,caption},{...post,caption,id:'124',permalink:'https://www.instagram.com/p/OutroPost/'}]);raw.kwai={postsObservedAt:raw.collectedAt,posts:[{...post,caption,id:'5257539724771863600',permalink:'https://www.kwai.com/@camaradosdeputados/video/5257539724771863600'}]};assert.equal(normalizeSnapshot(raw,{now}).posts.length,3);
 });
+test('novas redes aceitam apenas rotas de publicação e mantêm contas corretas',()=>{
+  const raw=snapshot([]),urls={facebook:'https://www.facebook.com/camaradeputados/posts/pfbidOriginal',threads:'https://www.threads.com/@camaradosdeputados/post/DOriginal123',bluesky:'https://bsky.app/profile/did:plc:ndqm4sqxiroxdx5aik2dk2ig/post/3n3mmpxtc7c27',pinterest:'https://www.pinterest.com/pin/123456789/'};
+  for(const [source,permalink] of Object.entries(urls)){raw[source]={postsObservedAt:raw.collectedAt,posts:[{...post,id:'original-'+source,caption:'Conteúdo exclusivo do '+source,permalink,type:'image'}]};assert.equal(originalSource(permalink),source);}
+  const feed=normalizeSnapshot(raw,{now});assert.equal(feed.posts.length,4);assert.equal(feed.posts.find(post=>post.source==='facebook').account,'@camaradeputados');assert.equal(feed.posts.find(post=>post.source==='bluesky').account,'@camaradosdeputados.bsky.social');
+  for(const url of ['https://facebook.com/outro/posts/pfbidOriginal','https://threads.com/@outro/post/DOriginal123','https://bsky.app/profile/outro.bsky.social/post/3n3mmpxtc7c27','https://pinterest.com/camaradosdeputados/'])assert.equal(originalSource(url),null);
+});
+test('links curtos diferentes não duplicam a mesma notícia no X e no Bluesky',()=>{
+  const caption='A Câmara dos Deputados debateu a ampliação dos serviços públicos e as formas de participação popular nas decisões legislativas. Os participantes apresentaram propostas para melhorar o atendimento à população. Saiba mais: ';
+  const raw=snapshot([]);raw.x={postsObservedAt:raw.collectedAt,posts:[{...post,id:'1234',caption:caption+'https://t.co/link',permalink:'https://x.com/camaradeputados/status/1234',type:'text'}]};raw.bluesky={postsObservedAt:raw.collectedAt,posts:[{...post,id:'3n3mmpxtc7c27',caption:caption+'cd.leg.br/outrolink',permalink:'https://bsky.app/profile/did:plc:ndqm4sqxiroxdx5aik2dk2ig/post/3n3mmpxtc7c27',type:'image'}]};
+  const feed=normalizeSnapshot(raw,{now});assert.equal(feed.posts.length,1);assert.deepEqual(feed.posts[0].publications.map(link=>link.source),['x','bluesky']);
+});
+test('pequenas adaptações de legenda só agrupam quando a arte original coincide',()=>{
+  const caption='A Câmara dos Deputados realiza um encontro para debater os desafios da comunicação pública, as formas de participação da sociedade e o acesso a informações sobre o trabalho legislativo. Acompanhe os debates e conheça as propostas apresentadas pelos participantes.';
+  const raw=snapshot([]);raw.facebook={postsObservedAt:raw.collectedAt,posts:[{...post,id:'1234',caption,permalink:'https://www.facebook.com/camaradeputados/posts/pfbidOriginal',type:'image',mediaFingerprint:'a'.repeat(64),mediaAspect:1600}]};raw.threads={postsObservedAt:raw.collectedAt,posts:[{...post,id:'1235',caption:caption.replace('um encontro','um evento'),permalink:'https://www.threads.com/@camaradosdeputados/post/DOriginal123',type:'image',mediaFingerprint:'a'.repeat(63)+'b',mediaAspect:1600}]};
+  assert.equal(normalizeSnapshot(raw,{now}).posts.length,1);raw.threads.posts[0].mediaFingerprint='5'.repeat(64);assert.equal(normalizeSnapshot(raw,{now}).posts.length,2);
+  raw.threads.posts[0].mediaFingerprint='a'.repeat(64);raw.threads.posts[0].caption=caption.replace('realiza','não realiza');assert.equal(normalizeSnapshot(raw,{now}).posts.length,2);
+  raw.threads.posts[0].caption=caption+' Investimento de R$ 100 milhões.';assert.equal(normalizeSnapshot(raw,{now}).posts.length,2);
+});
