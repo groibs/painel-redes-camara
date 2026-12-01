@@ -25,6 +25,8 @@ Em 01/12/2026, a execução automática `46706437191` concluiu com sucesso após
 
 ## Mídia
 
+No feed, a capa, o título e o texto abrem a página completa da publicação; as setas dos carrosséis e o botão de expandir texto continuam independentes. As capas de vídeo levam ao player da página completa. Os filtros de redes usam apenas ícones, com nomes acessíveis e indicação de seleção; os formatos ficam compactos à direita. Os horários e quantidades de coleta aparecem discretamente no rodapé.
+
 São usadas apenas capas e arquivos efetivamente publicados pelas contas oficiais. Carrosséis só mostram setas quando há mais de uma imagem original disponível; quando há apenas a capa, o usuário consulta o restante na rede. Vídeos de Instagram/TikTok abrem o player oficial após clique. Vídeos públicos do LinkedIn usam o arquivo original com controles nativos, sem autoplay. Imagens/players podem expirar ou ser bloqueados pela plataforma; há link de origem e não se gera arte substituta.
 
 ## Verificação e build
