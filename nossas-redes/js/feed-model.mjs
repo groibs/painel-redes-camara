@@ -35,7 +35,8 @@ export function normalizeSnapshot(snapshot, {now = Date.now()} = {}) {
     if (originalSource(original) !== source || seen.has(original)) return [];
     if (!['image', 'video', 'carousel'].includes(item.type)) return [];
     seen.add(original);
-    const title = item.caption.trim().split(/\n|(?<=[.!?])\s/)[0].slice(0, 130) || 'Publicação da Câmara dos Deputados';
+    const firstLine = item.caption.trim().split(/\n|(?<=[.!?])\s/)[0];
+    const title = (firstLine.length > 130 ? firstLine.slice(0,127).replace(/\s+\S*$/, '') + '…' : firstLine) || 'Publicação da Câmara dos Deputados';
     const media = safeHttps(item.mediaUrl);
     const url = new URL(original);
     return [{
