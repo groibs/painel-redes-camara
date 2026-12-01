@@ -205,4 +205,4 @@ O diretório `collector/` contém a implementação em Python, testes e configur
 
 ## Nossas Redes
 
-O hub em https://nossas-redes.onrender.com/ está em `nossas-redes/` e publica somente conteúdos originais de Instagram, TikTok, LinkedIn e X. `scripts/hub_posts.py`, chamado pelo coletor agendado existente, acrescenta os posts ao mesmo snapshot público sem modificar as observações de seguidores. Datas e limitações por rede ficam explícitas. Consulte `nossas-redes/README.md` para build, testes, fontes e a limitação atual da linha do tempo do X.
+O hub em https://nossas-redes.onrender.com/ está em `nossas-redes/` e publica somente conteúdos originais de Instagram, TikTok, LinkedIn e X. `scripts/hub_posts.py`, chamado pelo coletor agendado existente, acrescenta os posts ao mesmo snapshot público sem modificar as observações de seguidores. Datas e limitações por rede ficam explícitas. Consulte `nossas-redes/README.md` para build, testes, fontes e as alternativas para falhas das fontes.
