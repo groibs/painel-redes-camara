@@ -11,6 +11,9 @@ FACEBOOK_ID = "100064604055220"
 # Resolved from the institution's camara.leg.br handle and checked against
 # the verified Câmara account. The current handle is camaradosdeputados.bsky.social.
 BLUESKY_DID = "did:plc:ndqm4sqxiroxdx5aik2dk2ig"
+# IDs actually read from the public institutional profile on 2026-12-01.
+# Used only to discover pages to re-read, never as newly observed post data.
+PINTEREST_ORIGINALS = ("1024920827735413187", "1024920827735413174", "1024920827735413165", "1024920827735413141")
 
 
 def objects(value):
@@ -158,35 +161,56 @@ def pinterest_ids(page):
 
 
 def parse_pinterest_pin(page, requested_id):
-    for attrs, item in scripts(page):
-        if "ld+json" not in attrs or not isinstance(item, dict) or item.get("@type") != "SocialMediaPosting":
+    for attrs, data in scripts(page):
+        if "ld+json" not in attrs:
             continue
-        author = urlsplit(str(path(item, "author", "url") or ""))
-        if author.hostname not in ("www.pinterest.com", "br.pinterest.com", "pinterest.com") or author.path.rstrip("/") != "/camaradosdeputados":
-            continue
-        date = timestamp(item.get("datePublished"))
-        title, body = item.get("headline"), item.get("articleBody")
-        image = safe_https(item.get("image"))
-        original = safe_https(path(item, "mainEntityOfPage", "@id")) or f"https://www.pinterest.com/pin/{requested_id}/"
-        address = urlsplit(original)
-        match = re.fullmatch(r"/pin/(\d+)/?", address.path)
-        if not date or not isinstance(title, str) or not isinstance(body, str) or not image or not (urlsplit(image).hostname or "").endswith(".pinimg.com") or address.hostname not in ("www.pinterest.com", "br.pinterest.com", "pinterest.com") or not match:
-            continue
-        body = re.sub(r"^\d{1,2} de .{2,12} de \d{4} — ", "", body)
-        return {"id": match.group(1), "caption": (title + "\n\n" + body)[:8000], "permalink": original,
-                "publishedAt": date.isoformat(), "mediaUrl": image, "type": "image"}
+        for item in objects(data):
+            types = item.get("@type")
+            if "SocialMediaPosting" not in (types if isinstance(types, list) else [types]):
+                continue
+            authors = item.get("author") or []
+            authors = authors if isinstance(authors, list) else [authors]
+            def official(author):
+                address = urlsplit(str(author.get("url") or "")) if isinstance(author, dict) else urlsplit("")
+                return address.hostname in ("www.pinterest.com", "br.pinterest.com", "pinterest.com") and address.path.rstrip("/") == "/camaradosdeputados"
+            if not any(official(author) for author in authors):
+                continue
+            date = timestamp(item.get("datePublished"))
+            title, body = item.get("headline") or item.get("name"), item.get("articleBody") or item.get("description")
+            image = item.get("image")
+            image = next(iter(image), None) if isinstance(image, list) else image
+            image = image.get("url") or image.get("contentUrl") if isinstance(image, dict) else image
+            image = safe_https(image)
+            original = safe_https(path(item, "mainEntityOfPage", "@id")) or f"https://www.pinterest.com/pin/{requested_id}/"
+            address = urlsplit(original)
+            match = re.fullmatch(r"/pin/(\d+)/?", address.path)
+            if not date or not isinstance(title, str) or not isinstance(body, str) or not image or not (urlsplit(image).hostname or "").endswith(".pinimg.com") or address.hostname not in ("www.pinterest.com", "br.pinterest.com", "pinterest.com") or not match:
+                continue
+            body = re.sub(r"^\d{1,2} de .{2,12} de \d{4} — ", "", body)
+            return {"id": match.group(1), "caption": (title + "\n\n" + body)[:8000], "permalink": original,
+                    "publishedAt": date.isoformat(), "mediaUrl": image, "type": "image"}
     raise ValueError("pinterest_original_author_unavailable")
 
 
-def collect_pinterest(get=get_text):
-    identifiers = pinterest_ids(get("https://br.pinterest.com/camaradosdeputados/"))
+def collect_pinterest(get=get_text, with_status=False):
+    warning = None
+    try:
+        identifiers = pinterest_ids(get("https://www.pinterest.com/camaradosdeputados/"))
+        if not identifiers:
+            raise ValueError("pinterest_public_profile_unavailable")
+    except Exception:
+        identifiers = PINTEREST_ORIGINALS
+        warning = "profile_unavailable_original_links_only"
     def read(identifier):
-        try:
-            return parse_pinterest_pin(get(f"https://br.pinterest.com/pin/{identifier}/"), identifier)
-        except Exception:
-            return None
+        for host in ("www.pinterest.com", "br.pinterest.com"):
+            try:
+                return parse_pinterest_pin(get(f"https://{host}/pin/{identifier}/"), identifier)
+            except Exception:
+                continue
+        return None
     with ThreadPoolExecutor(max_workers=4) as pool:
-        return unique_posts([post for post in pool.map(read, identifiers) if post], "pinterest")
+        posts = unique_posts([post for post in pool.map(read, identifiers) if post], "pinterest")
+    return (posts, warning) if with_status else posts
 
 
 def collect_extra(network, get=get_text):

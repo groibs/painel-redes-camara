@@ -4,6 +4,7 @@ import html
 from html.parser import HTMLParser
 import json
 import re
+from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import quote, urlsplit, urlunsplit
 from urllib.request import Request, urlopen
@@ -255,6 +256,9 @@ def parse_kwai(page):
 
 
 def collect_network(network, get=get_text):
+    if network == "pinterest":
+        from scripts.hub_extra_posts import collect_pinterest
+        return collect_pinterest(get, with_status=True)
     if network in ("facebook", "threads", "bluesky", "pinterest"):
         from scripts.hub_extra_posts import collect_extra
         return collect_extra(network, get), None
@@ -272,28 +276,44 @@ def collect_network(network, get=get_text):
         return posts, "timeline_unavailable_original_links_only"
 
 
-def enrich_snapshot(snapshot, previous, now=None, fetch=collect_network):
+def enrich_snapshot(snapshot, previous, now=None, fetch=collect_network, seed=None):
     """Attach post fields without changing follower observations/history."""
     now = now or dt.datetime.now(UTC)
     stamp = now.isoformat()
     errors = {}
+    if seed is None and fetch is collect_network:
+        try:
+            seed = json.loads((Path(__file__).resolve().parents[1] / "nossas-redes/data/snapshot.json").read_text())
+        except (OSError, ValueError):
+            seed = {}
+    seed = seed or {}
     def run(network):
         try:
             posts, warning = fetch(network)
             return network, posts, warning
         except Exception as error:
-            return network, None, f"public_posts_unavailable:{type(error).__name__}"
+            reason = str(error) if isinstance(error, ValueError) and re.fullmatch(r"[a-z_]{1,100}", str(error)) else type(error).__name__
+            return network, None, f"public_posts_unavailable:{reason}"
     with ThreadPoolExecutor(max_workers=4) as pool:
         results = list(pool.map(run, NETWORKS))
     for network, posts, warning in results:
         base = dict(snapshot.get(network) or {})
         old = previous.get(network) or {}
+        if not isinstance(old.get("posts"), list):
+            old = seed.get(network) or old
         if posts is not None:
             # Do not replace a previously collected timeline by one historical
             # original when the timeline temporarily fails.
             if warning and old.get("posts") and not old.get("postsLimited"):
-                posts = None
-            else:
+                old_stamp = timestamp(old.get("postsObservedAt"))
+                old_is_recent = old_stamp and dt.timedelta(0) <= now-old_stamp <= dt.timedelta(days=7)
+                old_ids = {post.get("id") for post in old["posts"]}
+                new_ids = {post.get("id") for post in posts}
+                # Pinterest may revalidate the complete known selection. A
+                # partial selection must not renew unchecked cached pins.
+                if network != "pinterest" or (old_is_recent and not old_ids <= new_ids):
+                    posts = None
+            if posts is not None:
                 base.update({"posts": posts, "postsObservedAt": stamp, "postsLimited": bool(warning)})
                 if network == "linkedin": base["observedAt"] = stamp
         if posts is None:
