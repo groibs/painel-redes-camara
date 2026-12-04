@@ -2,6 +2,50 @@
   "bluesky": {
     "posts": [
       {
+        "caption": "Quantos livros de escritoras negras você já leu? Debate na Câmara sobre reconhecimento e produção dessas autoras fez parte da celebração do Novembro Negro e contou com a presença de Conceição Evaristo, Eliana Alves Cruz e admiradores:  youtu.be/bSZEJ5BrpSY",
+        "id": "3n3sdywacok2i",
+        "mediaUrl": null,
+        "mediaUrls": [],
+        "permalink": "https://bsky.app/profile/did:plc:ndqm4sqxiroxdx5aik2dk2ig/post/3n3sdywacok2i",
+        "publishedAt": "2026-12-03T22:43:41.754000+00:00",
+        "type": "text"
+      },
+      {
+        "caption": "Garantia de consultas remotas para mulheres grávidas de localidades de difícil acesso é aprovada em comissão. Proposta que pretende eliminar barreiras ao acompanhamento médico e reduzir riscos segue em análise [PL 2099/2024]. Veja: youtu.be/xGm-ZKpCZnU",
+        "id": "3n3sdhm7r7c2i",
+        "mediaUrl": null,
+        "mediaUrls": [],
+        "permalink": "https://bsky.app/profile/did:plc:ndqm4sqxiroxdx5aik2dk2ig/post/3n3sdhm7r7c2i",
+        "publishedAt": "2026-12-03T22:34:00.825000+00:00",
+        "type": "text"
+      },
+      {
+        "caption": "Congresso analisa 11ª proposta de abertura de crédito extraordinário para minimizar os impactos da guerra no Oriente Médio nos preços dos combustíveis [MP 1403/2026]. Medidas já somam R$ 46,7 bilhões. Saiba mais: cd.leg.br/O6xhpZ5R2p",
+        "id": "3n3sd47lz222i",
+        "mediaAspect": 1333,
+        "mediaFingerprint": "13ff0bfe0bf90de60a460a5d12f993639172b0ebb4732943396f327323582954",
+        "mediaUrl": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:ndqm4sqxiroxdx5aik2dk2ig/bafkreid4qhhszbgoz2skp4z7pg4dd5ryr2olgsqulnlda236a2h6kujbye",
+        "mediaUrls": [
+          "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:ndqm4sqxiroxdx5aik2dk2ig/bafkreid4qhhszbgoz2skp4z7pg4dd5ryr2olgsqulnlda236a2h6kujbye"
+        ],
+        "permalink": "https://bsky.app/profile/did:plc:ndqm4sqxiroxdx5aik2dk2ig/post/3n3sd47lz222i",
+        "publishedAt": "2026-12-03T22:27:38.496000+00:00",
+        "type": "image"
+      },
+      {
+        "caption": "Proposta prevê R$ 24,6 milhões para enfrentar eventos climáticos extremos com distribuição de alimentos, proteção de unidades e territórios indígenas. A [MP 1402/2026] já está em vigor, mas depende da aprovação da Câmara e do Senado para virar lei: cd.leg.br/Et2iGAwPKj",
+        "id": "3n3s7obrxtc2i",
+        "mediaAspect": 1333,
+        "mediaFingerprint": "011f009f100f240f040f001f10fb3253e45bf074ac5b2dda2dd7ad0dcc8c8ce8",
+        "mediaUrl": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:ndqm4sqxiroxdx5aik2dk2ig/bafkreihrrxe43am3yjm4qkabwsutrvfv2qb26crhdtefolfvu6i373roqy",
+        "mediaUrls": [
+          "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:ndqm4sqxiroxdx5aik2dk2ig/bafkreihrrxe43am3yjm4qkabwsutrvfv2qb26crhdtefolfvu6i373roqy"
+        ],
+        "permalink": "https://bsky.app/profile/did:plc:ndqm4sqxiroxdx5aik2dk2ig/post/3n3s7obrxtc2i",
+        "publishedAt": "2026-12-03T21:26:09.801000+00:00",
+        "type": "image"
+      },
+      {
         "caption": "Analisar o acesso e a presença das mulheres em cargos de liderança do sistema de Justiça são temas em debate na Câmara. Assista ao vivo: youtube.com/live/ReMs-Mm...",
         "id": "3n3rv2mtsxc2i",
         "mediaUrl": null,
@@ -168,102 +212,100 @@
         "permalink": "https://bsky.app/profile/did:plc:ndqm4sqxiroxdx5aik2dk2ig/post/3n3pjcrnpwc2i",
         "publishedAt": "2026-12-02T19:40:41.989000+00:00",
         "type": "text"
-      },
-      {
-        "caption": "Interferência das plataformas digitais e das ferramentas de inteligência artificial nas eleições 2026 foram debatidas na Câmara. Estudo identificou irregularidades como o pagamento de anúncios do exterior. Mais de 1,6 mil conteúdos foram analisados. Veja: youtu.be/98xZ1mXu46o",
-        "id": "3n3pipauqjs2a",
-        "mediaUrl": null,
-        "mediaUrls": [],
-        "permalink": "https://bsky.app/profile/did:plc:ndqm4sqxiroxdx5aik2dk2ig/post/3n3pipauqjs2a",
-        "publishedAt": "2026-12-02T19:29:46.859000+00:00",
-        "type": "text"
-      },
-      {
-        "caption": "Acompanhe o manifesto cultural com o tema Samba, Voz da Cultura Negra. Evento é realizado na Câmara em comemoração ao Dia Nacional do Samba, celebrado anualmente em 2 de dezembro. Assista ao vivo: www.youtube.com/watch?v=bm2S...",
-        "id": "3n3phm2dxyc2a",
-        "mediaUrl": null,
-        "mediaUrls": [],
-        "permalink": "https://bsky.app/profile/did:plc:ndqm4sqxiroxdx5aik2dk2ig/post/3n3phm2dxyc2a",
-        "publishedAt": "2026-12-02T19:10:05.614000+00:00",
-        "type": "text"
-      },
-      {
-        "caption": "Começou a sessão do Plenário desta quarta-feira (02/12). Deputados iniciam com seus discursos: www.youtube.com/watch?v=O2aF...",
-        "id": "3n3pdv6dfjs2a",
-        "mediaUrl": null,
-        "mediaUrls": [],
-        "permalink": "https://bsky.app/profile/did:plc:ndqm4sqxiroxdx5aik2dk2ig/post/3n3pdv6dfjs2a",
-        "publishedAt": "2026-12-02T18:03:36.812000+00:00",
-        "type": "text"
-      },
-      {
-        "caption": "A redução da maioridade penal está sendo debatida neste momento na Comissão Especial [PEC 32/2015]. Assista ao vivo: www.youtube.com/watch?v=a_BZ...",
-        "id": "3n3pcqge7c22r",
-        "mediaUrl": null,
-        "mediaUrls": [],
-        "permalink": "https://bsky.app/profile/did:plc:ndqm4sqxiroxdx5aik2dk2ig/post/3n3pcqge7c22r",
-        "publishedAt": "2026-12-02T17:43:03.713000+00:00",
-        "type": "text"
       }
     ],
     "postsLimited": false,
-    "postsObservedAt": "2026-12-03T18:19:27.811935+00:00"
+    "postsObservedAt": "2026-12-04T09:50:17.584444+00:00"
   },
-  "collectedAt": "2026-12-03T18:19:24.253003+00:00",
-  "errors": {
-    "facebook": "ValueError"
-  },
+  "collectedAt": "2026-12-04T09:50:16.155372+00:00",
+  "errors": {},
   "facebook": {
     "change24h": null,
-    "followers": 666319,
+    "followers": 666323,
     "handle": "@camaradeputados",
-    "observedAt": "2026-12-03T12:35:39.520341+00:00",
+    "observedAt": "2026-12-04T09:50:16.155372+00:00",
     "posts": [
       {
-        "caption": "No Brasil, há 14,4 milhões de pessoas com deficiência. São 7,3% da população com 2 anos ou mais, segundo o Censo 2022 do IBGE. \n\nAcessibilidade é o que transforma essa presença em participação: \nrampa, elevador, piso tátil, legenda, Libras, audiodescrição, transporte, informação, trabalho e oportunidade. \n\nGarantir isso é dever do poder público e passa por leis, como o Estatuto da Pessoa com Deficiência (Lei 13.146/2015), aprovado pela Câmara dos Deputados.  \n\nQuando uma barreira é removida, mais pessoas conseguem circular, aprender, trabalhar, se informar e estar presentes. \n\nNeste 3 de dezembro, Dia Internacional da Pessoa com Deficiência, vale parar e pensar: o que ainda precisa ficar mais acessível? 💬 \n\nConte nos comentários. 👇 \n\n#DiaInternacionalDaPessoaComDeficiência #Acessibilidade #Inclusão #PessoasComDeficiência #CâmaraDosDeputados",
-        "id": "1614220434074743",
+        "caption": "Filhos que tenham sofrido abandono afetivo grave, violência doméstica, abuso ou exploração sexual poderão pedir na Justiça a extinção do vínculo de filiação com o pai, a mãe ou outro ascendente responsável pela conduta. É isso que prevê um projeto aprovado na Câmara e que agora segue para o Senado [PL 4909/2026].\n\nDe acordo com o texto, se a sentença for favorável, o filho não terá o dever de pagar pensão caso o pai ou a mãe necessite. Também poderá solicitar a retirada do sobrenome do agressor da certidão de nascimento.\n\nA proposta estabelece que, mesmo com a extinção do vínculo de filiação, os filhos preservarão direitos como o de receber herança, a não ser que abram mão deles.\n\nSiga as nossas redes pra saber mais sobre projetos que mudam o seu dia a dia!\n\nAutora: dep. Soraya Santos (PL-RJ) Soraya Santos\nRelatora: Amanda Gentil (PP-MA) Amanda Gentil\n\n#perdadopoderfamiliar #violênciadomestica #CâmaradosDeputados",
+        "id": "1614842054012581",
         "mediaAspect": 750,
-        "mediaFingerprint": "2400d164d9a7f7a4d308f0c084a40c943f98fbcf68ce7060b0dab1c8d8e1dd61",
-        "mediaUrl": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.99422-6/928444642_992295620193294_154699475139378384_n.png?stp=dst-jpg_tt6&cstp=mx1080x1440&ctp=p526x296&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=2rTmA6ttcVQQ7kNvwEx8AjV&_nc_oc=AdoCfYgurvciYPga4Nx2JH3JQH2RmrlGGWSTdbibq2jjzngQz40UWHu-gWUpfNYQXyA&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=v2l7cbU2F3lxGex06DTBqQ&_nc_ss=7b30f&oh=00_AQVjKBYfEf_8aP1jK_AXj-YrmGHVD142xoNJEUOkBTPYQw&oe=6B173B0A",
+        "mediaFingerprint": "017f3de71df7c5eca79ce39ab119a409ab1492121002991f1357059e01981004",
+        "mediaUrl": "https://scontent-ord5-2.xx.fbcdn.net/v/t51.71878-15/943144449_1730498561757627_539231193177826061_n.png?stp=dst-jpg_tt6&cstp=mx1080x1440&ctp=p526x296&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=3540gG2eZt4Q7kNvwHe3Nta&_nc_oc=AdqdFu2Mg91IrhrV8YcpwpGERuSFZkhKAK8M2W2fvmBHVYeCFa5yUsAq4EAmGkmfh-Q&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=Pb-OQo_aRFsM5vzOVGyBDg&_nc_ss=7b30f&oh=00_AQVGBY6vwQmzptDQjSYFBK5OeilbC-0_LaBYl90q5WWPUw&oe=6B187157",
         "mediaUrls": [
-          "https://scontent-ord5-1.xx.fbcdn.net/v/t39.99422-6/928444642_992295620193294_154699475139378384_n.png?stp=dst-jpg_tt6&cstp=mx1080x1440&ctp=p526x296&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=2rTmA6ttcVQQ7kNvwEx8AjV&_nc_oc=AdoCfYgurvciYPga4Nx2JH3JQH2RmrlGGWSTdbibq2jjzngQz40UWHu-gWUpfNYQXyA&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=v2l7cbU2F3lxGex06DTBqQ&_nc_ss=7b30f&oh=00_AQVjKBYfEf_8aP1jK_AXj-YrmGHVD142xoNJEUOkBTPYQw&oe=6B173B0A"
+          "https://scontent-ord5-2.xx.fbcdn.net/v/t51.71878-15/943144449_1730498561757627_539231193177826061_n.png?stp=dst-jpg_tt6&cstp=mx1080x1440&ctp=p526x296&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=3540gG2eZt4Q7kNvwHe3Nta&_nc_oc=AdqdFu2Mg91IrhrV8YcpwpGERuSFZkhKAK8M2W2fvmBHVYeCFa5yUsAq4EAmGkmfh-Q&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=Pb-OQo_aRFsM5vzOVGyBDg&_nc_ss=7b30f&oh=00_AQVGBY6vwQmzptDQjSYFBK5OeilbC-0_LaBYl90q5WWPUw&oe=6B187157"
         ],
-        "permalink": "https://www.facebook.com/camaradeputados/posts/pfbid02T8qrRMw7QBEhK4ZUsov2GAuGB9HPpXSUv8TVTu8HGFvT53G4FD24J9GxweC2YRovl",
-        "publishedAt": "2026-12-03T11:27:44+00:00",
+        "permalink": "https://www.facebook.com/camaradeputados/posts/pfbid024w39pjjouXLGwFAc3MdbnV2SQ7ubmFRZ2GbAtqcgagkoCsgdNVtzmkrQHmwdWbjHl",
+        "publishedAt": "2026-12-04T00:11:56+00:00",
         "type": "image",
         "videoUrl": null
       }
     ],
     "postsLimited": false,
-    "postsObservedAt": "2026-12-03T12:35:41.411886+00:00"
+    "postsObservedAt": "2026-12-04T09:50:17.584444+00:00"
   },
   "instagram": {
     "change24h": null,
     "followers": 404635,
-    "followersObservedAt": "2026-12-03T18:19:24.253003+00:00",
+    "followersObservedAt": "2026-12-04T09:50:16.155372+00:00",
     "handle": "@camaradosdeputados",
-    "observedAt": "2026-12-03T18:19:24.253003+00:00",
+    "observedAt": "2026-12-04T09:50:16.155372+00:00",
     "posts": [
       {
+        "caption": "Filhos que tenham sofrido abandono afetivo grave, violência doméstica, abuso ou exploração sexual poderão pedir na Justiça a extinção do vínculo de filiação com o pai, a mãe ou outro ascendente responsável pela conduta. É isso que prevê um projeto aprovado na Câmara e que agora segue para o Senado [PL 4909/2026].\n\nDe acordo com o texto, se a sentença for favorável, o filho não terá o dever de pagar pensão caso o pai ou a mãe necessite. Também poderá solicitar a retirada do sobrenome do agressor da certidão de nascimento.\n\nA proposta estabelece que, mesmo com a extinção do vínculo de filiação, os filhos preservarão direitos como o de receber herança, a não ser que abram mão deles.\n\nSiga as nossas redes pra saber mais sobre projetos que mudam o seu dia a dia!\n\nAutora: dep. Soraya Santos (PL-RJ) @dep.sorayasantos\nRelatora: Amanda Gentil (PP-MA) @amandagentill\n\n#perdadopoderfamiliar #violênciadomestica #CâmaradosDeputados",
+        "comments": 27,
+        "id": "4044341569688891449",
+        "likes": 364,
+        "mediaAspect": 750,
+        "mediaFingerprint": "00ff3de71df7c4eca79ce39ab119a409ab1492121002991f1357059e01581004",
+        "mediaUrl": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/941121033_18361055551174424_3545846721321051362_n.webp?_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NDM0MTU2OTY4ODg5MTQ0OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5CUiJ9&_nc_ohc=22bvpQPv7t0Q7kNvwFly2dD&_nc_oc=AdoKdyR2VX-FQC9qbpRu94zF-fH8FcQsunx4At2coVUgDpFQpwQDvcT5yjqF6mpN1K4&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=gwDJzwInomYjfAeQizivZw&_nc_ss=7b70f&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQVpApMyHL7miPO_l1oYMMPDIkzy1tNmMtNmKK7ak7ZyAQ&oe=6B186E37",
+        "permalink": "https://www.instagram.com/p/DggYzrTpvA5/",
+        "publishedAt": "2026-12-04T00:11:50+00:00",
+        "type": "image"
+      },
+      {
+        "caption": "A Câmara dos Deputados aprovou a proposta que cria mecanismos de garantia de concorrência no mercado digital [PL 4657/2025]. Uma superintendência a ser criada no Conselho Administrativo de Defesa Econômica (Cade) vai fiscalizar as grandes plataformas e avaliar a necessidade de novas obrigações. \n\nArraste para o lado e veja diferentes opiniões de deputados durante o debate no Plenário. \n\n#CâmaradosDeputados #BigTechs #Tecnologia #Concorrência #DireitosDoConsumidor",
+        "comments": 8,
+        "id": "4044311791941998693",
+        "likes": 68,
+        "mediaAspect": 750,
+        "mediaFingerprint": "cc0035d037c8053a35fe04c024df2b2f14c329cd030c940fc03939cc3914060b",
+        "mediaUrl": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/941156094_18361052506174424_7064991366084163012_n.webp?_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NDMxMDI1MDMwMDY2MzY4Mg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5CZyJ9&_nc_ohc=1us9f56CcVkQ7kNvwF43cNW&_nc_oc=Adp-2RR6vi8A07O5VObl-KkwwpozGxNTELPnKtgmdu43-8n56v4aeXESJU4dlGP_Wxw&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=gwDJzwInomYjfAeQizivZw&_nc_ss=7b70f&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQV2-XELn8SAUCe1grmQkgEuOyedHTvesGDhklmMzjIUCQ&oe=6B186620",
+        "permalink": "https://www.instagram.com/p/DggSCWnoFhl/",
+        "publishedAt": "2026-12-03T23:12:37+00:00",
+        "type": "carousel"
+      },
+      {
+        "caption": "Você escolhe o que vê na internet ou escolhem por você? \n\nJá pesquisou um produto na internet e se perguntou por que algumas lojas aparecem primeiro? Ou percebeu que determinados aplicativos e serviços parecem ter sempre mais destaque do que outros?\n\nNem sempre isso acontece apenas porque são as melhores opções. Grandes plataformas digitais também podem ter interesses comerciais próprios.\n\nE é justamente aí que entra o projeto aprovado pela Câmara que trata de mercados digitais [PL 4675/2025]!\n\nA proposta cria mecanismos para aumentar a concorrência e evitar abusos de poder econômico no ambiente digital.\n\n🔎 Na prática, o que pode mudar?\n\n🛒 Nas compras on-line: medidas devem impedir que uma plataforma favoreça injustamente seus próprios produtos em relação aos de lojas concorrentes.\n\n🏪 Para quem empreende: pequenos negócios poderão contar com condições mais justas para competir dentro das grandes plataformas digitais.\n\n⚖️ Confira, no carrossel, outras medidas aprovadas.\n\nCaberá ao Cade (Conselho Administrativo de Defesa Econômica) avaliar as plataformas e estabelecer obrigações específicas para proteger a concorrência.\n\nA ideia é simples: mais concorrência, menos barreiras e mais liberdade de escolha para você.\n\nO projeto segue agora para análise do Senado.\n\nAcompanhe as redes da Câmara!\n\nAutor: Poder Executivo\nRelator: dep. Aliel Machado (PV-PR) @alielmachado\n\n#CâmaraDosDeputados #BigTechs #Tecnologia #Concorrência #DireitosDoConsumidor",
+        "comments": 7,
+        "id": "4044265533145744694",
+        "likes": 146,
+        "mediaAspect": 750,
+        "mediaFingerprint": "0041223c4c5cf2a4cf04cc70ccf012dc23d82b582ac6ca5b2959ccc33e63377b",
+        "mediaUrl": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/943763314_18361048843174424_8201115359684052811_n.webp?_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NDI2MjY2NTQyNDc5MjM2NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5CZyJ9&_nc_ohc=kuuJ8c7CRAQQ7kNvwETYK_V&_nc_oc=AdrXEqXepc84-2vZJSk-sz7tCVecjcEWSNEmQcJy3jRpB9tOKibjs4voRH_LXxOwbiY&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=gwDJzwInomYjfAeQizivZw&_nc_ss=7b70f&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQUK15I7jRV_yywJdmVmmGawqAxa6hwH6I3Z0SWbgg37eA&oe=6B185822",
+        "permalink": "https://www.instagram.com/p/DggHhMwggU2/",
+        "publishedAt": "2026-12-03T21:40:42+00:00",
+        "type": "carousel"
+      },
+      {
         "caption": "PEC da Segurança Pública em vigor! \n\nO Congresso Nacional promulgou a Emenda Constitucional [EC 142/2026] que estabelece novas regras para a segurança pública no Brasil, fortalecendo a integração entre as forças policiais e o combate ao crime organizado. \n\nA cerimônia reuniu representantes dos Três Poderes, com a presença do presidente da Câmara, Hugo Motta (Republicanos-PB), do presidente do Senado, Davi Alcolumbre (União-AP), do presidente da República, Luiz Inácio Lula da Silva, do vice-presidente da República, Geraldo Alckmin (PSB), e do presidente do Supremo Tribunal Federal, Edson Fachin. \n\nNa ocasião, o presidente Lula assinou a criação do Ministério da Segurança Pública. \n\nConfira os principais trechos dos discursos. \n\nJá com as novas regras valendo, a Pec da Segurança Pública traz mudanças importantes. Entre elas: \n\nPunições mais rigorosas: endurecimento das regras penais para integrantes e líderes de facções criminosas e milícias. \n\nPresídios de segurança máxima: previsão de cumprimento obrigatório de pena nesses estabelecimentos, conforme os critérios legais. \n\nCombate ao patrimônio do crime: possibilidade de confisco de bens ligados às atividades criminosas. \n\nIntegração das polícias: inclusão do Sistema Único de Segurança Pública (Susp) na Constituição, ampliando a atuação conjunta e o compartilhamento de informações. \n\n#CâmaraDosDeputados #SegurançaPública #CongressoNacional",
-        "comments": 9,
+        "comments": 27,
         "id": "4044122701258821606",
-        "likes": 226,
+        "likes": 494,
         "mediaAspect": 750,
         "mediaFingerprint": "15b4399b30db26af26a39b66f326f371ea61ca4c15482dd62cf60d1c3a4b3a6b",
-        "mediaUrl": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/943968406_18361034593174424_5076304175830087238_n.webp?_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NDEyMTcwMzA5MDI4NDg1NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5CZyJ9&_nc_ohc=nfS0D4ixVgwQ7kNvwEpXYxW&_nc_oc=Ado_xMISVHAkB4PC84XrZAh68Ktx-4_4G_n_YeY2i6pSNmeAXmPLZFvfSFXt6zz2ISc&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=R0usOwpV0h5PzFCIf-w6Nw&_nc_ss=7b70f&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQWNZW_dRJrfCBANr44TcZQWxuXuSVFZ6VPMSeYntKX7gA&oe=6B1774CB",
+        "mediaUrl": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/943968406_18361034593174424_5076304175830087238_n.webp?_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NDEyMTcwMzA5MDI4NDg1NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5CZyJ9&_nc_ohc=nfS0D4ixVgwQ7kNvwHcZvQ0&_nc_oc=Adq_Eage7TXOCqZWyKGNm9l81yH9hOzVlno_f74BYLMVd5sN-q1qXwAdDDpQtXf9LCQ&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=gwDJzwInomYjfAeQizivZw&_nc_ss=7b70f&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQXwpluBYcjBI_GA5qNKUL91JmwFx5D727B_HpW5FEqK_w&oe=6B1855CB",
         "permalink": "https://www.instagram.com/p/DgfnCuMoA_m/",
         "publishedAt": "2026-12-03T16:56:55+00:00",
         "type": "carousel"
       },
       {
         "caption": "🚔💙 SEGURANÇA PÚBLICA GANHA NOVAS FERRAMENTAS NA CONSTITUIÇÃO!\n\nA PEC 18/2025 foi promulgada e traz mudanças importantes para o combate ao crime organizado no Brasil. \n\n🔹 Integra União, estados e municípios; \n🔹 Fortalece o Sistema Único de Segurança Pública (Susp); \n🔹 Amplia a atuação da Polícia Federal; \n🔹 Expande as atribuições da PRF para ferrovias e hidrovias; \n🔹 Permite a criação de polícias municipais; \n🔹 Endurece as regras para chefes de facções; 🔹 Protege recursos dos fundos de segurança; 🔹 Destina recursos do Fundo Social do Pré-Sal para a área. \n\n✅ Mais coordenação, mais integração,mais instrumentos para enfrentar a criminalidade. \n\n#PECdaSegurança #SegurançaPública #CombateAoCrime #PolíciaFederal #PRF",
-        "comments": 24,
+        "comments": 36,
         "id": "4044054539826227394",
-        "likes": 466,
+        "likes": 686,
         "mediaAspect": 750,
         "mediaFingerprint": "24822d682b57292fe59ffa310d6dd8633a210704cc230df03adac9ad1b0b3823",
-        "mediaUrl": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/939853595_18361025566174424_5370618614368985130_n.webp?_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NDA1NDA4NzI4MzU0MzAyMw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5CZyJ9&_nc_ohc=PcU8CUMUgsQQ7kNvwHLaFub&_nc_oc=AdrJeejdE-xpFz7Z_N-TRUc2wmGOEVbc6bYvf3HxARIS9EsuhoiUDo8ZDFhOOKc0djE&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=R0usOwpV0h5PzFCIf-w6Nw&_nc_ss=7b70f&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQUnMrW-EbDgtR8V75VKMIJynUTyP5FSVPMbzOG8mFHveg&oe=6B176953",
+        "mediaUrl": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/939853595_18361025566174424_5370618614368985130_n.webp?_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NDA1NDA4NzI4MzU0MzAyMw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5CZyJ9&_nc_ohc=PcU8CUMUgsQQ7kNvwHuvAnS&_nc_oc=AdrAQdXSYrYINSge7nMsMLM6kWks5LgfXC99cL8TfzbmFnEIenTJghagkjMONxQYUJY&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=gwDJzwInomYjfAeQizivZw&_nc_ss=7b70f&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQU23NzH4WF-a94kgyM2zHYpKGJbNOzOiDkaCVfMfHUcAg&oe=6B184A53",
         "permalink": "https://www.instagram.com/p/DgfXi16pejC/",
         "publishedAt": "2026-12-03T14:41:30+00:00",
         "type": "carousel"
@@ -272,58 +314,44 @@
         "caption": "No Brasil, há 14,4 milhões de pessoas com deficiência. São 7,3% da população com 2 anos ou mais, segundo o Censo 2022 do IBGE. \n\nAcessibilidade é o que transforma essa presença em participação: \nrampa, elevador, piso tátil, legenda, Libras, audiodescrição, transporte, informação, trabalho e oportunidade. \n\nGarantir isso é dever do poder público e passa por leis, como o Estatuto da Pessoa com Deficiência (Lei 13.146/2015), aprovado pela Câmara dos Deputados. \n\nQuando uma barreira é removida, mais pessoas conseguem circular, aprender, trabalhar, se informar e estar presentes. \n\nNeste 3 de dezembro, Dia Internacional da Pessoa com Deficiência, vale parar e pensar: o que ainda precisa ficar mais acessível? 💬 \n\nConte nos comentários. 👇 \n\n#DiaInternacionalDaPessoaComDeficiência #Acessibilidade #Inclusão #PessoasComDeficiência #CâmaraDosDeputados",
         "comments": 35,
         "id": "4043957026342847260",
-        "likes": 393,
+        "likes": 440,
         "mediaAspect": 800,
         "mediaFingerprint": "1440d964c1a5d7a4d148f0c184a40c947d98bbcf68ce7860f0d2b1ca58a1d841",
-        "mediaUrl": "https://scontent-iad3-1.cdninstagram.com/v/t39.30808-6/932398181_1614219537408166_2062288770042973559_n.jpg?stp=c0.45.1080.1350a_dst-jpg_e35_sh2.08_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA0Mzk1NzAyNjM0Mjg0NzI2MA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5IaiJ9&_nc_ohc=K2f9KT7CC_EQ7kNvwETM8vq&_nc_oc=AdoI9tMhoj9d-JUYNHraXy3cQwy3g7Vl4_2ALI0cGicAKAhiMCJ8Z4_twRP-LNfVQno&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=R0usOwpV0h5PzFCIf-w6Nw&_nc_ss=7b70f&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQUoBVlu4fPzYOebYSU_7lXGaAMXcG5zUTnrJmVW3-RZLQ&oe=6B17995C",
+        "mediaUrl": "https://scontent-ord5-1.cdninstagram.com/v/t39.30808-6/932398181_1614219537408166_2062288770042973559_n.jpg?stp=c0.45.1080.1350a_dst-jpg_e35_sh2.08_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA0Mzk1NzAyNjM0Mjg0NzI2MA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5IaiJ9&_nc_ohc=K2f9KT7CC_EQ7kNvwFAMRjf&_nc_oc=AdrkCYyI41xZ6ivL0crB66rnxaBcHrDUQtUXBJ1wO2Z8jyNEZUFnkPrNwGjXfPqCFMM&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=gwDJzwInomYjfAeQizivZw&_nc_ss=7b70f&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQWbFl_f97dnabnKmJxFX9ncY1R5XVHN9saTuinEztZNFA&oe=6B187A5C",
         "permalink": "https://www.instagram.com/p/DgfBX1aHEMc/",
         "publishedAt": "2026-12-03T11:27:46+00:00",
         "type": "image"
-      },
-      {
-        "caption": "Durante todo o mês de novembro, a TV Câmara abriu espaço para conversas importantes sobre consciência negra em diversos programas.\n\nDireitos da população negra na era digital, proteção às vítimas de preconceito, racismo e desigualdade enfrentados por mulheres negras, mercado de trabalho e combate à desigualdade racial foram alguns dos temas em pauta na nossa programação.\n\nArraste para o lado e confira trechos dessa programação especial.\n\n#TVCâmara #ConsciênciaNegra",
-        "comments": 3,
-        "id": "4043580595074336648",
-        "likes": 28,
-        "mediaAspect": 750,
-        "mediaFingerprint": "de04189339cb0e760e17337f333832ad102d935c9b019b4ed8611a51b18a38b3",
-        "mediaUrl": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/936506998_17996985723065500_4903247512231535495_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MzU3OTEzNjEzNTM0MDk2MQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5CMSJ9&_nc_ohc=gsPmpYvTd-gQ7kNvwGZenG6&_nc_oc=AdqaNnl8gfGjmf1S6xHot_mFm-bjJTSaKu-8QZvucbIuAkMPobKBgajtu1VywcRsvZc&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=R0usOwpV0h5PzFCIf-w6Nw&_nc_ss=7b70f&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQX40jSE7AkkWZj3_8sw83KgzmsVfT9Zbe1_7oJAGvi8Xw&oe=6B17855A",
-        "permalink": "https://www.instagram.com/p/DgdryCeEYeI/",
-        "publishedAt": "2026-12-02T22:59:51+00:00",
-        "type": "carousel"
-      },
-      {
-        "caption": "Comprovante de inscrição na mão = transporte de graça.\n\nEsta é a equação que a Câmara quer nos dias de prova do ENEM. Por isso, aprovou que estudantes que forem fazer o exame devem ter transporte público de graça em todo o país.\n\nPara ter direito ao benefício do \"Passe Enem\", não precisa fazer cadastro prévio. Basta mostrar o comprovante de inscrição. A gratuidade vale para quem pagou a taxa de inscrição e quem teve isenção.\n\nA intenção é garantir o acesso de todos os candidatos aos locais de prova, não interessa a classe social.\n\nO projeto [PL 5072/2026] segue para o Senado. Curtiu a ideia?\n\nAutora: Jandira Feghali (PCdoB/RJ) @jandira_feghali\nRelatora:  Lídice da Mata (PSB/BA) @lidicedamata\n\n#enem #transporte #estudante",
-        "comments": 10,
-        "id": "4043572164144958052",
-        "likes": 236,
-        "mediaAspect": 750,
-        "mediaFingerprint": "40161d523ca229522d322552395215a215d2c6b2fce3fcdaec9bd19db32c92ce",
-        "mediaUrl": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/936664284_18360973600174424_592961472612126362_n.webp?_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MzU3MjE2NDE0NDk1ODA1Mg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMTA4MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=wm3RaosJPuQQ7kNvwHrrJAp&_nc_oc=AdrXqk5cSKvHAlyya28s1QMeNqf4DWz5qN_ZaP_ElMvUSOV-RiYOAqrXgRlWWkG2-t8&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=R0usOwpV0h5PzFCIf-w6Nw&_nc_ss=7b70f&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQWyVBtcLIEylntH3bbmr1ftBgnBZUwWAvW7HY3VGDB1gQ&oe=6B1772E7",
-        "permalink": "https://www.instagram.com/p/Dgdp3WjhIpk/",
-        "publishedAt": "2026-12-02T22:43:09+00:00",
-        "type": "image"
-      },
-      {
-        "caption": "A proposta de redução da maioridade penal para 16 anos está pronta para ser votada na comissão especial sobre o tema. O texto foi apresentado nesta quarta-feira (02/12).\n\nSão várias as mudanças propostas.\n\nPessoas com 16 e 17 anos deixam de ser submetidas ao Estatuto da Criança e do Adolescente (ECA). Passam a ser enquadradas nas regras do Código Penal e cumprem penas que hoje são destinadas a adultos.\n\nAs penas serão as mesmas, mas em cadeias diferentes. O motivo é evitar que engrossem as fileiras das facções criminosas. Para isso, um sistema penitenciário será criado somente para quem tem 16 ou 17 anos.\n\nA proposta também prevê mudanças nos antecedentes criminais. Atualmente, por estar enquadrado no ECA, o adolescente que é internado para cumprir medida socioeducativa sai com a ficha limpa. Com a nova regra, perderia o réu primário.\n\nO texto altera a Constituição [PEC 32/2015]. A previsão é votar a proposta na próxima semana na Comissão. Em seguida, vai para o Plenário, para ser avaliada pelos 513 deputados.\n\nO debate vai ser acirrado. Você pode acompanhar tudo pelos veículos de comunicação da Câmara e comentar aqui pra gente:\n\nVocê é contra ou a favor da redução da maioridade penal?\n\n#eca #adolescente #reducaomaioridade #camaradosdeputados",
-        "comments": 537,
-        "id": "4043561035877344991",
-        "likes": 2439,
-        "mediaAspect": 750,
-        "mediaFingerprint": "d8d32aef226629ce193e2b7f0377d93e2727044f009f009e2b3e323e3a6e3b4e",
-        "mediaUrl": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/942270869_18360972130174424_4456689575298268148_n.webp?_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MzU2MDY0MTUzMTE1OTgwOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5CZyJ9&_nc_ohc=GVr0clY9jPQQ7kNvwHR5F38&_nc_oc=AdogX3-o4ZMFwgBpRMb47FZYR67vWKajfoPMan57QbMkDAumEgQpcJESZh46sUd3t3Q&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=R0usOwpV0h5PzFCIf-w6Nw&_nc_ss=7b70f&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQX08fuzSPWLqm1hIcMi6oC37mClHMRADVMFAQL71C_-PQ&oe=6B1784D6",
-        "permalink": "https://www.instagram.com/p/DgdnVajFGbf/",
-        "publishedAt": "2026-12-02T22:21:00+00:00",
-        "type": "carousel"
       }
     ],
-    "publicCheckedAt": "2026-12-03T18:19:24.253003+00:00",
+    "publicCheckedAt": "2026-12-04T09:50:16.155372+00:00",
     "publicCountChangedAt": "2026-12-03T18:19:24.253003+00:00",
     "publicFollowers": 404635,
     "source": "embed_observed"
   },
   "kwai": {
     "posts": [
+      {
+        "caption": "O PL das Big Techs/Mercados Digitais, vai censurar seus posts? Calma que não é bem assim! O assunto é concorrência na internet. Vem entender! #camaradosdeputados #bigtechs #mercadosdigitais",
+        "id": "5215037006273151228",
+        "mediaAspect": 562,
+        "mediaFingerprint": "004f089f009b051b26bb01f101160097c097e306e18e61ac0798b70c83ecf0fc",
+        "mediaUrl": "https://p1-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzA0LzA2L0JNakF5TmpFeU1EUXdOakEwTXpKZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGMxTkRZM05UazFPRjh5WHpNPV9vdXVfQjRmZjk4OTNkODdkMWRmNmQ3YzQyNzBhOTcwNjU4NTlhLndlYnA.webp",
+        "permalink": "https://www.kwai.com/@camaradosdeputados/video/5215037006273151228",
+        "publishedAt": "2026-12-03T22:11:28+00:00",
+        "type": "video",
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/04/06/BMjAyNjEyMDQwNjA0MzJfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc1NDY3NTk1OF8yXzM=_b_Bfe04ea35fe6479398549ca8c943f8862.mp4?tag=1-1796377818-s-0-omarvuyjzk-a2966592a94afd55"
+      },
+      {
+        "caption": "O maior avanço na integração da segurança pública desde a Constituição de 1988! Durante a promulgação da PEC da Segurança Pública, o vice-presidente da República, Geraldo Alckmin, destacou a importância das novas regras para fortalecer a atuação conjunta das forças de segurança no Brasil. #camaradosdeputados #segurançapública #congressonacional",
+        "id": "5244028925247746409",
+        "mediaAspect": 562,
+        "mediaFingerprint": "638743e501e408354064612c51afc9148f362f362cee931e161a761b321f220f",
+        "mediaUrl": "https://p15-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzA0LzAyL0JNakF5TmpFeU1EUXdNakV6TVRCZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGMxTXpnNU16YzBObDh5WHpNPV9vdXVfQjUxNzZhOGEwZGJiOTgzNjQ2MDFiYTg4NGFmM2RkYWU5LndlYnA.webp",
+        "permalink": "https://www.kwai.com/@camaradosdeputados/video/5244028925247746409",
+        "publishedAt": "2026-12-03T18:20:02+00:00",
+        "type": "video",
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/04/02/BMjAyNjEyMDQwMjEzMTBfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc1Mzg5Mzc0Nl8yXzM=_b_Bab54696738e83899c6c9adc8a6d56c50.mp4?tag=1-1796377818-s-0-5nryhkomcf-b2b7ffca30330342"
+      },
       {
         "caption": "Legislativo e Executivo unidos no combate à criminalidade! Durante a promulgação da PEC da Segurança Pública, o presidente do Congresso Nacional, Davi Alcolumbre, destacou a importância da atuação conjunta para proteger as famílias brasileiras. #camaradosdeputados #segurançapública #congressonacional",
         "id": "5254724977735737547",
@@ -333,7 +361,7 @@
         "permalink": "https://www.kwai.com/@camaradosdeputados/video/5254724977735737547",
         "publishedAt": "2026-12-03T18:12:13+00:00",
         "type": "video",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/04/02/BMjAyNjEyMDQwMjAzMzRfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc1Mzg2MDEyMl8yXzM=_b_Bd55252d46ead5af6769e37710ea0660b.mp4?tag=1-1796321969-s-0-jfjaqr5kxz-7388dba3b78b4b53"
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/04/02/BMjAyNjEyMDQwMjAzMzRfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc1Mzg2MDEyMl8yXzM=_b_Bd55252d46ead5af6769e37710ea0660b.mp4?tag=1-1796377818-s-0-afdbpdf10b-d5f34997a0ab8733"
       },
       {
         "caption": "Segurança pública é um direito de todos! Durante a promulgação da PEC da Segurança Pública, o presidente da Câmara, Hugo Motta, destacou a importância da integração entre as forças de segurança para garantir esse direito. #camaradosdeputados #segurançapública #congressonacional",
@@ -344,18 +372,18 @@
         "permalink": "https://www.kwai.com/@camaradosdeputados/video/5219822079952205856",
         "publishedAt": "2026-12-03T18:00:14+00:00",
         "type": "video",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/04/01/BMjAyNjEyMDQwMTUwNTJfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc1MzgxNDc1OV8yXzM=_b_Bdb360faca06e8532694b28ddd3e87315.mp4?tag=1-1796321969-s-0-wxs9nabycd-c0ed5b6c218a1c99"
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/04/01/BMjAyNjEyMDQwMTUwNTJfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc1MzgxNDc1OV8yXzM=_b_Bdb360faca06e8532694b28ddd3e87315.mp4?tag=1-1796377818-s-0-in8vy6uvrk-167fb8208e48c6a6"
       },
       {
         "caption": "Reduzir a maioridade penal pode diminuir a violência no Brasil? O atual sistema socioeducativo funciona? Como responsabilizar adolescentes que cometem crimes graves e garantir justiça às vítimas e seus familiares? 🎧Essas são algumas das questões que discutimos em mais um episódio do Me Conta+! #camaradosdeputados #maioridadepenal #segurancapublica #videocast #mecontamais",
         "id": "5257539724771863600",
         "mediaAspect": 562,
         "mediaFingerprint": "3607b271a3e58bcc2d7512e513e90df6ce0c2d4d935ac79c4d3c127992699663",
-        "mediaUrl": "https://p15-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzAxLzIzL0JNakF5TmpFeU1ERXlNelE0TlRKZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGMwTkRrME1URTBNRjh5WHpNPV9vdXVfQjY2N2MzNzg3MWYwNTQ0MWEyNjBhOTVjNGVmOTkwOTYwLndlYnA.webp",
+        "mediaUrl": "https://p16-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzAxLzIzL0JNakF5TmpFeU1ERXlNelE0TlRKZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGMwTkRrME1URTBNRjh5WHpNPV9vdXVfQjY2N2MzNzg3MWYwNTQ0MWEyNjBhOTVjNGVmOTkwOTYwLndlYnA.webp",
         "permalink": "https://www.kwai.com/@camaradosdeputados/video/5257539724771863600",
         "publishedAt": "2026-12-01T16:06:40+00:00",
         "type": "video",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/01/23/BMjAyNjEyMDEyMzQ4NTJfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc0NDk0MTE0MF8yXzM=_b_B46e3f46ddafda81d756b283ed4d3dce5.mp4?tag=1-1796321969-s-0-tgaoasjn4j-f0576b8dc2c67c75"
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/01/23/BMjAyNjEyMDEyMzQ4NTJfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc0NDk0MTE0MF8yXzM=_b_B46e3f46ddafda81d756b283ed4d3dce5.mp4?tag=1-1796377818-s-0-7grtcgvvwm-cb782e0d3284e86f"
       },
       {
         "caption": "O medo, o isolamento e a dificuldade de estabelecer relações sociais estão entre as consequências que o bullying pode provocar na vida de crianças e adolescentes. O programa \"Participação Popular\", da Tv Camara, conversou com jovens e especialistas sobre o assunto. Confira! #camaradosdeputados #bullying #saúdemental",
@@ -366,36 +394,14 @@
         "permalink": "https://www.kwai.com/@camaradosdeputados/video/5232488452766420646",
         "publishedAt": "2026-11-30T20:33:52+00:00",
         "type": "video",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/01/04/BMjAyNjEyMDEwNDIyNDNfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc0MTU1MTg1NV8yXzM=_b_B85ed70f613be5cb33f3b4d279a01d651.mp4?tag=1-1796321969-s-0-cncf86qqgd-b5ad789db01d1fa9"
-      },
-      {
-        "caption": "Sabia que aqui tem marcenaria, oficina, funilaria, vidraçaria, tapeçaria e por aí vai? É, aqui não é só lei não hein. Vem conhecer esse bastidor aqui que duvido que você conhece. #camaradosdeputados #marcenaria #diy #oficina",
-        "id": "5247688100651257969",
-        "mediaAspect": 562,
-        "mediaFingerprint": "371e81596319f799f29ff966f046e64f763c7c3fe707e35b68c864c4b396ecc6",
-        "mediaUrl": "https://p16-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzExLzI4LzAzL0JNakF5TmpFeE1qZ3dNekUzTUROZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGN5T0RNM01qUXdNRjh5WHpNPV9vdXVfQjc4MDlhODc3YzQ2M2M1NzZjYzY4NzI1OTkxNDI0OGI2LndlYnA.webp",
-        "permalink": "https://www.kwai.com/@camaradosdeputados/video/5247688100651257969",
-        "publishedAt": "2026-11-27T19:29:20+00:00",
-        "type": "video",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/11/28/03/BMjAyNjExMjgwMzE3MDNfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTcyODM3MjQwMF8yXzM=_b_Bf52bdfa97cebd96e4c3a5308e26300d5.mp4?tag=1-1796321969-s-0-k20l4gw2aw-4b357c46a6bca1fc"
-      },
-      {
-        "caption": "Todo mundo falando um monte de coisa de ajuste fiscal e você ainda sem entender, né? Então vem que a gente tá explicando as principais dúvidas nesse vídeo. #camaradosdeputados #ajustefiscal #sus #saúde #educação",
-        "id": "5207437182286605969",
-        "mediaAspect": 562,
-        "mediaFingerprint": "65d3c3b348fb65d844fb63b1069b064f1e8e39c369714e8d4f8979813c194c19",
-        "mediaUrl": "https://p16-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzExLzI3LzA1L0JNakF5TmpFeE1qY3dOVFEzTVRSZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGN5TkRRNU5UVTNNMTh5WHpNPV9vdXVfQjk4ZDkwOTNmYmM4Y2Y4YmE1Y2M1NDA4ZTM0ODYwZDVkLndlYnA.webp",
-        "permalink": "https://www.kwai.com/@camaradosdeputados/video/5207437182286605969",
-        "publishedAt": "2026-11-26T21:52:56+00:00",
-        "type": "video",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/11/27/05/BMjAyNjExMjcwNTQ3MTRfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTcyNDQ5NTU3M18yXzM=_b_B8055cbf57ce6177f95183b3544ccb77e.mp4?tag=1-1796321969-s-0-eqwpiiwmbd-d099527d1ac4c917"
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/01/04/BMjAyNjEyMDEwNDIyNDNfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc0MTU1MTg1NV8yXzM=_b_B85ed70f613be5cb33f3b4d279a01d651.mp4?tag=1-1796377818-s-0-jcwihy6up9-f7c9fa87b3150601"
       }
     ],
     "postsLimited": false,
-    "postsObservedAt": "2026-12-03T18:19:27.811935+00:00"
+    "postsObservedAt": "2026-12-04T09:50:17.584444+00:00"
   },
   "linkedin": {
-    "observedAt": "2026-12-03T18:19:27.811935+00:00",
+    "observedAt": "2026-12-04T09:50:17.584444+00:00",
     "posts": [
       {
         "caption": "🚔SEGURANÇA PÚBLICA GANHA NOVAS FERRAMENTAS NA CONSTITUIÇÃO\n\nA emenda constitucional 142, resultante da PEC 18/2025, foi promulgada e traz mudanças importantes para o combate ao crime organizado no Brasil.\n\n🔹 Integra União, estados e municípios; 🔹 Fortalece o Sistema Único de Segurança Pública (Susp); 🔹 Amplia a atuação da Polícia Federal; 🔹 Expande as atribuições da PRF para ferrovias e hidrovias; 🔹 Permite a criação de polícias municipais; 🔹 Endurece as regras para chefes de facções; 🔹 Protege recursos dos fundos de segurança; 🔹 Destina recursos do Fundo Social do Pré-Sal para a área.\n\n✅ Mais coordenação. ✅ Mais integração. ✅ Mais instrumentos para enfrentar a criminalidade.\n\n#PECdaSegurança #SegurançaPública #CombateAoCrime #PolíciaFederal #PRF #BrasilSeguro #CongressoNacional #PolíticasPúblicas #SUSP #SegurançaParaTodos",
@@ -523,7 +529,7 @@
       }
     ],
     "postsLimited": false,
-    "postsObservedAt": "2026-12-03T18:19:27.811935+00:00"
+    "postsObservedAt": "2026-12-04T09:50:17.584444+00:00"
   },
   "pinterest": {
     "posts": [
@@ -572,12 +578,40 @@
     "postsObservedAt": "2026-12-01T19:38:16.038025+00:00"
   },
   "postErrors": {
-    "facebook": "public_posts_unavailable:facebook_public_posts_unavailable",
-    "pinterest": "public_posts_unavailable:pinterest_public_posts_unavailable"
+    "pinterest": "public_posts_unavailable:pinterest_public_posts_unavailable",
+    "x": "timeline_unavailable_original_links_only"
   },
   "telegram": null,
   "threads": {
     "posts": [
+      {
+        "caption": "Congresso analisa 11ª proposta de abertura de crédito extraordinário para minimizar os impactos da guerra no Oriente Médio nos preços dos combustíveis [MP 1403/2026]. Medidas já somam R$ 46,7 bilhões. Saiba mais: https://cd.leg.br/ei64dEJGWX",
+        "id": "4044288936742657986",
+        "mediaAspect": 1333,
+        "mediaFingerprint": "13ff0bfe0bf90de60a460a5d12f992639172b0ebb4732943396f327323582b54",
+        "mediaUrl": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/941416328_17996114007119126_5982738700799824407_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NDI4ODkzNjc0MjY1Nzk4Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNzY4LnNkci5yZWd1bGFyX3Bob3RvLkMzLkI2In0%3D&_nc_ohc=3aup4Ms2pq0Q7kNvwFMjSXD&_nc_oc=AdpYuFaPcgX197GSNnW0ayyIMIWUOrjn3nV8eVsPCsxJw5KTWs10graU--awPP-_lH0&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=ibxsq1PXErlwkBOj5uzDSg&_nc_ss=7a30f&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQXIsEFHB8hnOBIaG1P3JoQIqs28-QODwW8SrWK2ElWvwQ&oe=6B185DDA",
+        "mediaUrls": [
+          "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/941416328_17996114007119126_5982738700799824407_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NDI4ODkzNjc0MjY1Nzk4Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNzY4LnNkci5yZWd1bGFyX3Bob3RvLkMzLkI2In0%3D&_nc_ohc=3aup4Ms2pq0Q7kNvwFMjSXD&_nc_oc=AdpYuFaPcgX197GSNnW0ayyIMIWUOrjn3nV8eVsPCsxJw5KTWs10graU--awPP-_lH0&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=ibxsq1PXErlwkBOj5uzDSg&_nc_ss=7a30f&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQXIsEFHB8hnOBIaG1P3JoQIqs28-QODwW8SrWK2ElWvwQ&oe=6B185DDA"
+        ],
+        "permalink": "https://www.threads.com/@camaradosdeputados/post/DggM1xDlp_C",
+        "publishedAt": "2026-12-03T22:27:12+00:00",
+        "type": "image",
+        "videoUrl": null
+      },
+      {
+        "caption": "Proposta prevê R$ 24,6 milhões para enfrentar eventos climáticos extremos com distribuição de alimentos, proteção de unidades e territórios indígenas. A [MP 1402/2026] já está em vigor, mas depende da aprovação da Câmara e do Senado para virar lei: https://cd.leg.br/pULmeNTKnk",
+        "id": "4044258044242445197",
+        "mediaAspect": 1333,
+        "mediaFingerprint": "009f009f100f240f040f000f10f33253e45bf074ac5b2dda2dd7ad0dcc8c8ce8",
+        "mediaUrl": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/943458952_17996109801119126_7233948246555818512_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NDI1ODA0NDI0MjQ0NTE5Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNzY4LnNkci5yZWd1bGFyX3Bob3RvLkMzLkI2In0%3D&_nc_ohc=kJ8K2e-v-6MQ7kNvwE63acV&_nc_oc=AdrBnlrRD4lkvqQrqBZ9OLvNNyE4bktjUO1bjzMuow8WYnEgDKnA0QZHkC4tMZn0Gyg&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=ibxsq1PXErlwkBOj5uzDSg&_nc_ss=7a30f&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQX1uGcLJK_l48LaBZAYbb1O4_os1XByJR-eUW5yUrysJg&oe=6B187B70",
+        "mediaUrls": [
+          "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/943458952_17996109801119126_7233948246555818512_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NDI1ODA0NDI0MjQ0NTE5Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNzY4LnNkci5yZWd1bGFyX3Bob3RvLkMzLkI2In0%3D&_nc_ohc=kJ8K2e-v-6MQ7kNvwE63acV&_nc_oc=AdrBnlrRD4lkvqQrqBZ9OLvNNyE4bktjUO1bjzMuow8WYnEgDKnA0QZHkC4tMZn0Gyg&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=ibxsq1PXErlwkBOj5uzDSg&_nc_ss=7a30f&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQX1uGcLJK_l48LaBZAYbb1O4_os1XByJR-eUW5yUrysJg&oe=6B187B70"
+        ],
+        "permalink": "https://www.threads.com/@camaradosdeputados/post/DggF0OLFkON",
+        "publishedAt": "2026-12-03T21:25:49+00:00",
+        "type": "image",
+        "videoUrl": null
+      },
       {
         "caption": "Analisar o acesso e a presença das mulheres em cargos de liderança do sistema de Justiça são temas em debate na Câmara. Assista ao vivo: https://youtube.com/live/ReMs-MmENcU?feature=share",
         "id": "4044162570223260773",
@@ -585,16 +619,6 @@
         "mediaUrls": [],
         "permalink": "https://www.threads.com/@camaradosdeputados/post/DgfwG5EFpRl",
         "publishedAt": "2026-12-03T18:16:08+00:00",
-        "type": "text",
-        "videoUrl": null
-      },
-      {
-        "caption": "Acompanhe ao vivo o segundo dia do Encontro de Ouvidorias e Órgãos de Transparência do Poder Legislativo. Evento termina nesta quinta (3): https://youtube.com/live/gtcP87Yh3Do?feature=share",
-        "id": "4044158611286846520",
-        "mediaUrl": null,
-        "mediaUrls": [],
-        "permalink": "https://www.threads.com/@camaradosdeputados/post/DgfvNSBFuw4",
-        "publishedAt": "2026-12-03T18:08:16+00:00",
         "type": "text",
         "videoUrl": null
       },
@@ -607,33 +631,33 @@
         "publishedAt": "2026-12-03T16:34:21+00:00",
         "type": "text",
         "videoUrl": null
-      },
-      {
-        "caption": "Começou a sessão do Plenário desta quarta-feira (02/12). Deputados iniciam com seus discursos: https://www.youtube.com/watch?v=O2aFZMDzb7I",
-        "id": "4043431344231306013",
-        "mediaUrl": null,
-        "mediaUrls": [],
-        "permalink": "https://www.threads.com/@camaradosdeputados/post/DgdJ2JyllMd",
-        "publishedAt": "2026-12-02T18:03:19+00:00",
-        "type": "text",
-        "videoUrl": null
       }
     ],
     "postsLimited": false,
-    "postsObservedAt": "2026-12-03T18:19:27.811935+00:00"
+    "postsObservedAt": "2026-12-04T09:50:17.584444+00:00"
   },
   "tiktok": {
     "change24h": null,
     "followers": 150400,
     "handle": "@camaradosdeputados",
-    "observedAt": "2026-12-03T18:19:24.253003+00:00",
+    "observedAt": "2026-12-04T09:50:16.155372+00:00",
     "posts": [
+      {
+        "caption": "O PL das Big Techs/Mercados Digitais, vai censurar seus posts? Calma que não é bem assim! O assunto é concorrência na internet. Vem entender! #camaradosdeputados  #bigtechs  #mercadosdigitais ",
+        "id": "7715201876412697877",
+        "mediaAspect": 562,
+        "mediaFingerprint": "006f089f009b051b26bb01f901060097e087e206618c63a80710b3acd78c67fc",
+        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ocjCbFDECtzfwrI5pWdwAM4jewQIQNN9DezREA~tplv-tiktokx-origin.image?dr=9636&x-expires=1796547600&x-signature=14KQnIicAB%2Bd3fN9Rn7FkTHGDyI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7715201876412697877",
+        "publishedAt": null,
+        "type": "video"
+      },
       {
         "caption": "O maior avanço na integração da segurança pública desde a Constituição de 1988! Durante a promulgação da PEC da Segurança Pública, o vice-presidente da República, Geraldo Alckmin, destacou a importância das novas regras para fortalecer a atuação conjunta das forças de segurança no Brasil. #camaradosdeputados  #segurançapública  #congressonacional ",
         "id": "7715136339800345876",
         "mediaAspect": 562,
         "mediaFingerprint": "60e41f640fa430e519e90a4b830be73173270e362cce28df186d987798771a3b",
-        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o4fgqNOuiAAiLHvIBItX5RAjBBXw616vBCIRiQ~tplv-tiktokx-origin.image?dr=9636&x-expires=1796493600&x-signature=YODczeIsiuVKBNfkCrwWjB0bOwM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o4fgqNOuiAAiLHvIBItX5RAjBBXw616vBCIRiQ~tplv-tiktokx-origin.image?dr=9636&x-expires=1796547600&x-signature=iKLlhvBylwYUBCG5hlGqrYQy1Tg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7715136339800345876",
         "publishedAt": null,
         "type": "video"
@@ -643,7 +667,7 @@
         "id": "7715135957561101588",
         "mediaAspect": 562,
         "mediaFingerprint": "1932d82299b2d99ad93bde5b0ad2933433b60f362c6e0376cfd74ff94ff80b78",
-        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oURrqdry2AS9CRzfgQFcEVcDOfZvHraEBEBAjQ~tplv-tiktokx-origin.image?dr=9636&x-expires=1796493600&x-signature=KGz%2FJpTaNPOQ0ThpfS7O%2F3J19vo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oURrqdry2AS9CRzfgQFcEVcDOfZvHraEBEBAjQ~tplv-tiktokx-origin.image?dr=9636&x-expires=1796547600&x-signature=pPu7stqrZIUFsQFXMqw4FcttjFk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7715135957561101588",
         "publishedAt": null,
         "type": "video"
@@ -653,7 +677,7 @@
         "id": "7715135311864417557",
         "mediaAspect": 562,
         "mediaFingerprint": "a4a4a21ca60ca504a02c813c9dbcccac26b40f362cee011c1d14051cc01ac119",
-        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o0LRRayMrIcYE5B2qBEF7YqEIgDBtgAesgfhsG~tplv-tiktokx-origin.image?dr=9636&x-expires=1796493600&x-signature=Vf9rPZrdBvlVpAk1Zd20C%2FXac1s%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o0LRRayMrIcYE5B2qBEF7YqEIgDBtgAesgfhsG~tplv-tiktokx-origin.image?dr=9636&x-expires=1796547600&x-signature=VYkM883Krr2Ac6tABICzKhygAQA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7715135311864417557",
         "publishedAt": null,
         "type": "video"
@@ -663,7 +687,7 @@
         "id": "7714833162731261185",
         "mediaAspect": 749,
         "mediaFingerprint": "7ffb7f2612f6917695369b669b46914691679926901694a69b5686a686a00000",
-        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-i-photomode-sg/34d85101030b4e7ba2eead9d0aacf01e~tplv-photomode-image.jpeg?dr=9616&x-expires=1796493600&x-signature=5LHzYq8WmyEndkkJ8oUay%2FnDOXQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-i-photomode-sg/34d85101030b4e7ba2eead9d0aacf01e~tplv-photomode-image.jpeg?dr=9616&x-expires=1796547600&x-signature=OXBhIUzS7BtpB3XEyAJ5TFyA6A0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7714833162731261185",
         "publishedAt": null,
         "type": "video"
@@ -673,7 +697,7 @@
         "id": "7714362059076521222",
         "mediaAspect": 562,
         "mediaFingerprint": "369fb483a4f187d91fb918e997d983f4cf243c0db35aa2e6021e1a759269926b",
-        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o40IRZYBlia4BJi5qXAQNI376A1VXWPyYAOCw~tplv-tiktokx-origin.image?dr=9636&x-expires=1796493600&x-signature=%2FPBN6GtaMewSF9uAhFsDVB89fAM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o40IRZYBlia4BJi5qXAQNI376A1VXWPyYAOCw~tplv-tiktokx-origin.image?dr=9636&x-expires=1796547600&x-signature=K3RmCsnjS9Y9dAIiIhNLkDYCrRw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7714362059076521222",
         "publishedAt": null,
         "type": "video"
@@ -683,7 +707,7 @@
         "id": "7714106935733275924",
         "mediaAspect": 1778,
         "mediaFingerprint": "0000000000000000000000000000000000000000000000000000000000000000",
-        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oM6GoAf74GQACBjoIhAgQIFEseGlcWctDDDfCZ~tplv-tiktokx-origin.image?dr=9636&x-expires=1796493600&x-signature=cJe8424vUQQR3o%2Bk1RGPNI97WVM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oM6GoAf74GQACBjoIhAgQIFEseGlcWctDDDfCZ~tplv-tiktokx-origin.image?dr=9636&x-expires=1796547600&x-signature=%2BLko4C%2F0p%2BwMLPwcy91doA1wYXg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7714106935733275924",
         "publishedAt": null,
         "type": "video"
@@ -693,7 +717,7 @@
         "id": "7714061426142285077",
         "mediaAspect": 562,
         "mediaFingerprint": "0000181027821860b82033209a221c1af484c46288328900e2417041bc01c5e5",
-        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/owiygri1hAQMgUlAi3xuEK2A0lNfIMOlBWzwIB~tplv-tiktokx-origin.image?dr=9636&x-expires=1796493600&x-signature=gl4dHyYlY9SAElgZQcGy6y79pq8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/owiygri1hAQMgUlAi3xuEK2A0lNfIMOlBWzwIB~tplv-tiktokx-origin.image?dr=9636&x-expires=1796547600&x-signature=2H%2FWCbFtfrd62JbsCmfZHNAiNb8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7714061426142285077",
         "publishedAt": null,
         "type": "video"
@@ -703,7 +727,7 @@
         "id": "7714053266614570260",
         "mediaAspect": 750,
         "mediaFingerprint": "3a942526256b252b25433273c8f389b3006309cb1d833db30db68eb6b17281e0",
-        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-i-photomode-sg/27d62e7266bb4c2d94a32fa4bc1f8481~tplv-photomode-image.jpeg?dr=9616&x-expires=1796493600&x-signature=2MPLhIUWj6pv4uvCySznCDIdtG4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-i-photomode-sg/27d62e7266bb4c2d94a32fa4bc1f8481~tplv-photomode-image.jpeg?dr=9616&x-expires=1796547600&x-signature=Sag%2BpTD6Jbl6FmjhpO5cvyCCu%2Fk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7714053266614570260",
         "publishedAt": null,
         "type": "video"
@@ -713,30 +737,20 @@
         "id": "7712932234897919252",
         "mediaAspect": 562,
         "mediaFingerprint": "e658f270b8e6ec84f610965cc2f74ca3ec08d630f200721872493248b248ba48",
-        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o4TQ7FCj4DW4EdI3rAsaAeh1Qf3eAqDERxQv6B~tplv-tiktokx-origin.image?dr=9636&x-expires=1796493600&x-signature=69Wc46omDySrK%2Fb8sv8sAGh8dg4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o4TQ7FCj4DW4EdI3rAsaAeh1Qf3eAqDERxQv6B~tplv-tiktokx-origin.image?dr=9636&x-expires=1796547600&x-signature=6rd9ECaJraQNvuXHMKfM9pj5pX8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7712932234897919252",
-        "publishedAt": null,
-        "type": "video"
-      },
-      {
-        "caption": "O que é ajuste fiscal e como ele pode afetar o seu dia a dia? No Me Conta+, o deputado Mauro Benevides Filho (União-CE), relator do ajuste fiscal na Câmara, explica as medidas aprovadas pelo Congresso e a relação entre as contas públicas, os programas sociais e o seu bolso. Confira!",
-        "id": "7712599014566350101",
-        "mediaAspect": 1778,
-        "mediaFingerprint": "0000000000000000000000000000000000000000000000000000000000000000",
-        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oEdDiAAiQIN5UKAwbKBhgGIFwaqEBfwAuAu1LI~tplv-tiktokx-origin.image?dr=9636&x-expires=1796493600&x-signature=faEjk%2BbAb2U3Fm8Z%2FNqfnWM%2FQ%2Bg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-        "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7712599014566350101",
         "publishedAt": null,
         "type": "video"
       }
     ],
     "postsLimited": false,
-    "postsObservedAt": "2026-12-03T18:19:27.811935+00:00"
+    "postsObservedAt": "2026-12-04T09:50:17.584444+00:00"
   },
   "x": {
     "change24h": null,
-    "followers": 1085611,
+    "followers": 1085604,
     "handle": "@camaradeputados",
-    "observedAt": "2026-12-03T18:19:24.253003+00:00",
+    "observedAt": "2026-12-04T09:50:16.155372+00:00",
     "posts": [
       {
         "caption": "Permissão de rompimento do vínculo jurídico entre filhos e pais em casos de violência está em análise [PL 4909/2026].",
@@ -858,6 +872,6 @@
     "change24h": null,
     "followers": 1500000,
     "handle": "@camaradosdeputadosoficial",
-    "observedAt": "2026-12-03T18:19:24.253003+00:00"
+    "observedAt": "2026-12-04T09:50:16.155372+00:00"
   }
 }
