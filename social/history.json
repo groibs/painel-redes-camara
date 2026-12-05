@@ -504,6 +504,26 @@
       "collectedAt": "2026-12-05T18:46:30.315863+00:00",
       "followers": 666329,
       "network": "facebook"
+    },
+    {
+      "collectedAt": "2026-12-05T19:22:04.777473+00:00",
+      "followers": 1085573,
+      "network": "x"
+    },
+    {
+      "collectedAt": "2026-12-05T19:22:04.777473+00:00",
+      "followers": 1500000,
+      "network": "youtube"
+    },
+    {
+      "collectedAt": "2026-12-05T19:22:04.777473+00:00",
+      "followers": 150400,
+      "network": "tiktok"
+    },
+    {
+      "collectedAt": "2026-12-05T19:22:04.777473+00:00",
+      "followers": 666328,
+      "network": "facebook"
     }
   ],
   "schemaVersion": 1
