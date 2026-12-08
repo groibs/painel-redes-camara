@@ -231,10 +231,12 @@
       }
     ],
     "postsLimited": false,
-    "postsObservedAt": "2026-12-07T23:49:36.615541+00:00"
+    "postsObservedAt": "2026-12-08T08:17:58.562638+00:00"
   },
-  "collectedAt": "2026-12-07T23:49:35.030609+00:00",
-  "errors": {},
+  "collectedAt": "2026-12-08T08:17:56.708242+00:00",
+  "errors": {
+    "facebook": "ValueError"
+  },
   "facebook": {
     "change24h": -5,
     "followers": 666290,
@@ -258,30 +260,42 @@
   "instagram": {
     "change24h": null,
     "followers": 405174,
-    "followersObservedAt": "2026-12-07T23:49:35.030609+00:00",
+    "followersObservedAt": "2026-12-08T08:17:56.708242+00:00",
     "handle": "@camaradosdeputados",
-    "observedAt": "2026-12-07T23:49:35.030609+00:00",
+    "observedAt": "2026-12-08T08:17:56.708242+00:00",
     "posts": [
       {
+        "caption": "Sotaques diferentes, representantes das cinco regiões do Brasil. Em mais uma edição do Intercâmbio Legislativo, vereadores do país inteiro participaram de uma programação voltada à capacitação, à troca de experiências e ao aprimoramento da atividade parlamentar.\n\nA iniciativa reforça o papel da Câmara como referência legislativa nacional e estreita o diálogo entre os legislativos municipais e o federal.\n\nAfinal, fortalecer o Legislativo em cada município é fortalecer a democracia em todo o Brasil.\n\n#CâmaraDosDeputados #IntercâmbioLegislativo #Democracia #PoderLegislativo",
+        "comments": 3,
+        "id": "4047295779007880074",
+        "likes": 45,
+        "mediaAspect": 562,
+        "mediaFingerprint": "0000580006c0b67cf26fe2b3f091c091c091d89160fff0fe8aa9e0fe60ff82d1",
+        "mediaUrl": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/949908659_18361373023174424_8770534875054857108_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NzI5NTc3OTAwNzg4MDA3NDE4MzYxMzczMDIwMTc0NDI0.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuQX5VIn0%3D&_nc_ohc=1keDNHXhw1IQ7kNvwG_2GmG&_nc_oc=AdoJgUkanWPsw4S-sZP8MSn36o9tww1T8MkGNI8F9IK9A3gf3GJeZPo2dYWCl-oXhQE&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=dzgZUfGDkbHf7l1m63m7cQ&_nc_ss=7b70f&_nc_ct=FQQ1Ciw8FQgVBCUEAAAA&oh=00_AQV5sa2_ydqAi27aPJLNfrP0G2gW9XEesYRoeYuyQCpFNw&oe=6B1D8D55",
+        "permalink": "https://www.instagram.com/p/Dgq4hFIs9uK/",
+        "publishedAt": "2026-12-08T02:01:55+00:00",
+        "type": "video"
+      },
+      {
         "caption": "Regras já aprovadas na Câmara para garantir a concorrência no mercado digital foram debatidas no Conselho de Comunicação Social (CCS) do Congresso Nacional [PL 4675/2025]. O órgão discute temas ligados à comunicação, à liberdade de expressão e ao acesso à informação. \n\n🎥 Na ocasião, o presidente interino do Conselho Administrativo de Defesa Econômica (Cade), Diogo Thomson de Andrade, falou sobre o poder das grandes plataformas no ambiente digital, defendeu uma atuação preventiva em relação à concorrência e explicou que o PL 4675/2025 não trata de moderação de conteúdo. \n\nO projeto cria uma superintendência no @cadegovbr  para fiscalizar as grandes plataformas e avaliar a necessidade de novas obrigações. \n\nA proposta ainda precisa ser aprovada no Senado para virar lei. \n\nAcompanhe as redes da Câmara!",
-        "comments": 1,
+        "comments": 4,
         "id": "4047209987016148945",
-        "likes": 20,
+        "likes": 36,
         "mediaAspect": 562,
         "mediaFingerprint": "cae223c931175d3b31d392cd1b4bb9ccd1dccaa60c6f2f5b2778d9e206100000",
-        "mediaUrl": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/945400017_18361365346174424_1338339729057676495_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NzIwOTk4NzAxNjE0ODk0NTE4MzYxMzY1MzQwMTc0NDI0.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuKmJvQ1FwQU5XZm9YIn0%3D&_nc_ohc=93RNzly05NEQ7kNvwGD8UQb&_nc_oc=AdrKv-LhIUZBazJye7-MKbQjDNPElkoZj6EFvd4WF_O063fOfdnmQcvUufXvj5tYdUE&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=DrBhXy0WMM7IkixJ6ByR2Q&_nc_ss=7b70f&_nc_ct=FQQ1Ciw8FQgVBCUEAAAA&oh=00_AQURCEfBGl8CudHum9P7kvPtINtBVFnrHeb8Kcks0mXBaw&oe=6B1D275C",
+        "mediaUrl": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/945400017_18361365346174424_1338339729057676495_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NzIwOTk4NzAxNjE0ODk0NTE4MzYxMzY1MzQwMTc0NDI0.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuQX5VIn0%3D&_nc_ohc=93RNzly05NEQ7kNvwG_zie2&_nc_oc=AdqPx1uUryPaEHZa1-OQ6g9_5ynE685UzatMO1Fml9OQuMqzJuKb3KjGl9N6TDXQxV0&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=dzgZUfGDkbHf7l1m63m7cQ&_nc_ss=7b70f&_nc_ct=FQQ1Ciw8FQgVBCUEAAAA&oh=00_AQV4Yh5JnXIz6l9cqQWjTKTJAXdp4Vj7RqhuW33Lh7cmTA&oe=6B1D97DC",
         "permalink": "https://www.instagram.com/p/DgqlApHgsfR/",
         "publishedAt": "2026-12-07T23:11:17+00:00",
         "type": "video"
       },
       {
         "caption": "📊 Quais temas estivera entre os que mais mobilizaram o público nos canais da Câmara nesta semana?\n\nA proposta que estabelece a maioridade penal aos 16 anos liderou o ranking. O debate envolveu a responsabilização de adolescentes, os possíveis efeitos da medida na segurança pública e as implicações para o sistema prisional.\n\nTambém se destacaram as discussões sobre a ampliação do limite de valor dos imóveis cuja transferência dispensa escritura pública e sobre a proposta que amplia a atuação do Cade (Conselho Administrativo de Defesa Econômica) nos mercados digitais, com a criação de uma Superintendência de Mercados Digitais.\n\n📌 A lista também inclui propostas sobre:\n\n- Diretrizes para a carreira e as atribuições dos profissionais de apoio e suporte que atuam como auxiliares de educação infantil;\n- Estimativa da receita e fixação da despesa da União para o exercício financeiro de 2027.\n\nO levantamento reúne dados parciais de participação nos canais da Câmara entre 30 de novembro e 2 de dezembro de 2026.\n\n🔎 Quer saber mais sobre alguma dessas propostas?\n\n📱Acesse as redes da Câmara: cd.leg.br/redes\n\n#MaioridadePenal #TransferênciaDeImóveis #MercadosDigitais\n#EducaçãoInfantil #Orçamento2027",
-        "comments": 3,
+        "comments": 4,
         "id": "4047147934789526308",
-        "likes": 23,
+        "likes": 32,
         "mediaAspect": 800,
         "mediaFingerprint": "6a002d0a25ab36671f1a9b1a31057820b132a1a8f8fcb1b0a1a5e4c656902685",
-        "mediaUrl": "https://scontent-atl3-1.cdninstagram.com/v/t39.30808-6/933629740_1619460940217359_5690475088315205568_n.jpg?stp=c0.45.1080.1350a_dst-jpg_e35_sh2.08_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NzE0NzkzNDc4OTUyNjMwOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4qYm9DSjBHcTMtMUgifQ%3D%3D&_nc_ohc=jNgGm4pnAFMQ7kNvwHd4uf_&_nc_oc=AdoA1_YOd19ZzXmrojykGM1-CoFTD7GDLy5mLH9F6v6lVJGVJsMXJDSPuU9640BuKgY&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=DrBhXy0WMM7IkixJ6ByR2Q&_nc_ss=7b70f&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQV_dcgLavIU8iYKewMrYyGWpTjWmMEDURFp3cBZlNB7eA&oe=6B1D246A",
+        "mediaUrl": "https://scontent-sea5-1.cdninstagram.com/v/t39.30808-6/933629740_1619460940217359_5690475088315205568_n.jpg?stp=c0.45.1080.1350a_dst-jpg_e35_sh2.08_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NzE0NzkzNDc4OTUyNjMwOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5Ian5VIn0%3D&_nc_ohc=jNgGm4pnAFMQ7kNvwEJ9Kov&_nc_oc=Adr4Ets6-QicGNbdD2tbA_P2EjU2finsoBRIepGNdaCnYhtN3j_91AFsdPXjXKg-ssc&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=dzgZUfGDkbHf7l1m63m7cQ&_nc_ss=7b70f&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQV3dNFvmXL9v05VMYnCd90MlDc0dp3D_IlYXJXL7rzi5Q&oe=6B1D94EA",
         "permalink": "https://www.instagram.com/p/DgqW5qeleMk/",
         "publishedAt": "2026-12-07T21:07:32+00:00",
         "type": "image"
@@ -290,10 +304,10 @@
         "caption": "Recebemos o selo ouro do Programa Nacional de Transparência Pública (PNTP), no Ciclo 2026. 🏅 \n\nMas o que isso significa? \n\nSignifica que as informações sobre a Câmara são organizadas e mais fáceis de encontrar por quem quiser consultar. Isso inclui dados sobre despesas, contratos, licitações, emendas parlamentares e outras atividades públicas. \n\nO PNTP é um programa nacional coordenado pela Associação dos Membros dos Tribunais de Contas do Brasil (Atricon), com a participação dos Tribunais de Contas do país. Ele avalia os portais de transparência de órgãos públicos e busca ampliar o acesso à informação e fortalecer o controle social. \n\nNo Ciclo 2026, foram avaliados 10.879 portais em todo o Brasil, e 2.882 receberam certificação nos níveis Diamante, Ouro ou Prata. \n\nTransparência é isso: deixar as informações públicas mais próximas do cidadão, que tem o direito de acompanhar e participar da vida do país. 🔍 \n\nAproveita, já vai lá no portal da Câmara e faz sua consulta sobre essas atividades públicas da Casa: camara.leg.br. \n\n#TransparênciaPública #CâmaraDosDeputados #PNTP #PortalDaTransparência #InformaçãoPública",
         "comments": 9,
         "id": "4046895457694398113",
-        "likes": 149,
+        "likes": 156,
         "mediaAspect": 750,
         "mediaFingerprint": "0056d256387528752d4515451bc513c5b186390b321b0139270f268718463838",
-        "mediaUrl": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/945146506_18361327807174424_8346742985279177856_n.webp?_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA0Njg5NTQ1NzY5NDM5ODExMw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4qYm9DUXQ3a0FhZ18ifQ%3D%3D&_nc_ohc=zdJkN2nAI2AQ7kNvwEtYto9&_nc_oc=AdqkjigVTs5IuxaRovx1w2WIa11nMiOFF3ZHzYwDPKthlwEIuq5cnX1UHULLX2PQcJ0&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=DrBhXy0WMM7IkixJ6ByR2Q&_nc_ss=7b70f&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQX_0NPqJuIyWZF1YzePLvl1EFrWJAo5jIdIhmUBN-Gu_g&oe=6B1D2177",
+        "mediaUrl": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/945146506_18361327807174424_8346742985279177856_n.webp?_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA0Njg5NTQ1NzY5NDM5ODExMw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5CUn5VIn0%3D&_nc_ohc=zdJkN2nAI2AQ7kNvwHAJikA&_nc_oc=AdpuQjZs1NQ_VBcAmcNHN3tFzQiWuNMUnVvwvCLjxLnnbl3iDSCE3SVj-PiT2eR3V98&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=dzgZUfGDkbHf7l1m63m7cQ&_nc_ss=7b70f&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQW-DpxpOHZGiFNjIomBUe37aTxK0XkhcC_e8hxnLZEMzA&oe=6B1D91F7",
         "permalink": "https://www.instagram.com/p/Dgpdfo3BDah/",
         "publishedAt": "2026-12-07T12:45:56+00:00",
         "type": "image"
@@ -302,10 +316,10 @@
         "caption": "Vai viajar para fora do país com seu filho, sem o outro responsável? Isso interessa a você! ✈️👨‍👩‍👧\n\nA Câmara dos Deputados aprovou um projeto que muda a regra da autorização de viagem de crianças e adolescentes ao exterior [PL 2977/2024].\n\nHoje, quando a criança viaja só com o pai ou só com a mãe, o outro precisa dar uma autorização, que pode ser em papel, com firma reconhecida em cartório, ou eletrônica.\n\nO projeto aprovado estabelece prazo de validade para essa autorização, que será de no máximo um ano contado da data prevista de retorno da criança ao Brasil. Ou seja, autorizações antigas não vão valer mais.\n\nPor que isso importa? Para evitar que uma criança seja levada para outro país com uma autorização dada muito tempo antes, sem o consentimento de um dos pais naquele momento, o que pode acontecer em casos de conflito familiar. Também ajuda a prevenir o tráfico de crianças. 💙\n\nAgora o projeto segue para o Senado.\n\nVocê já precisou de autorização para viajar com seu filho? Conta pra gente.\n\n✍️ Autor: Dep. Domingos Neto (PSD/CE) @domingosneto\n📋 Relatora: Dep. Laura Carneiro (PSD/RJ) @rjlauracarneiro\n\n#CâmaraDosDeputados #ViagemComCrianças #ECA #DireitosDasCrianças #ProteçãoInfantil",
         "comments": 1,
         "id": "4044968012363198532",
-        "likes": 82,
+        "likes": 85,
         "mediaAspect": 750,
         "mediaFingerprint": "1b523c87c987c9d0c5b5cf2e9cc69c362d5b290b2aeb2a634cab2da3248b1289",
-        "mediaUrl": "https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/939413338_18361123534174424_8003139466074220510_n.webp?_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NDk2ODAxMjM2MzE5ODUzMg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4qYm9DUXQ3a0FhZ18ifQ%3D%3D&_nc_ohc=P9qvadYJvusQ7kNvwGdvGsj&_nc_oc=Adrj1_F1beyEIDmRAGDKDTNwx7UuWTBW8NGvJyLj2DeAqXGv5fj_gF-lsl-txpABXmw&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=DrBhXy0WMM7IkixJ6ByR2Q&_nc_ss=7b70f&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQXGDHaPKMMl-mD8v0FGyIiXltpsgX4Vst7FQ8sEhhCyPw&oe=6B1D2B8C",
+        "mediaUrl": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/939413338_18361123534174424_8003139466074220510_n.webp?_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NDk2ODAxMjM2MzE5ODUzMg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5CUn5VIn0%3D&_nc_ohc=P9qvadYJvusQ7kNvwFkk2Hv&_nc_oc=AdolYXQDxGf9ZKAfPfEGF8X08jCyEilLarGXMvdY4A4Ix9A7kLKRuCUmOlF0cGBx0jM&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=dzgZUfGDkbHf7l1m63m7cQ&_nc_ss=7b70f&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQVq7Yu-6KmwqjjkFi9bLnPSQN9XRodPyWisc2O-S4Uh5w&oe=6B1D9C0C",
         "permalink": "https://www.instagram.com/p/DginPngufBE/",
         "publishedAt": "2026-12-06T18:00:04+00:00",
         "type": "image"
@@ -314,28 +328,16 @@
         "caption": "Questionar. Investigar. Participar.\n\nEssas são algumas das habilidades que a educação midiática e o letramento digital ajudam a desenvolver. Mais do que consumir conteúdo, o desafio é formar pessoas capazes de compreender o mundo digital, construir suas próprias narrativas e fazer parte das decisões que impactam suas vidas.\n\n✨ Afinal, participação também se aprende.\n\nO letramento digital foi tema de debate promovido pelo Conselho de Comunicação Social do Congresso Nacional.\n\n💬 Qual habilidade no mundo digital você acha que será mais importante para as próximas gerações?\n\n#Juventude #Cidadania #LetramentoDigital #ParticipaçãoSocial",
         "comments": 6,
         "id": "4046117391579835157",
-        "likes": 132,
+        "likes": 134,
         "mediaAspect": 750,
         "mediaFingerprint": "4b2bd5b4d498fc44cd6c9c4c67b4e6669a79b330319625d684ce40cc4e2ccec4",
-        "mediaUrl": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/944948084_18361090744174424_724226579208647700_n.webp?_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NDY5ODQ3Mzk3MTY0NzQwMw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4qYm9DUXQ3a0FhZ18ifQ%3D%3D&_nc_ohc=KUoTztPsPcUQ7kNvwEjK-k8&_nc_oc=AdrB6yyVFiGFCidrjUGrslfpW1kQDLmt-X5q5TZ-DeaWNrfbABuEIMHx9QY9D6SFrZY&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=DrBhXy0WMM7IkixJ6ByR2Q&_nc_ss=7b70f&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQXEp-jIrMaciv1V51yD4K0zrN9nzYBioUg9C3MuQH1yng&oe=6B1D0960",
+        "mediaUrl": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/944948084_18361090744174424_724226579208647700_n.webp?_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NDY5ODQ3Mzk3MTY0NzQwMw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5CZ35VIn0%3D&_nc_ohc=KUoTztPsPcUQ7kNvwEjgo8Y&_nc_oc=Adp65MSUODLyK98FwEDa7j6EEWFkVMCz-RaawfuG0C2XGr8nEylOVzM5m4FWZo24uqM&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=dzgZUfGDkbHf7l1m63m7cQ&_nc_ss=7b70f&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQUOOuaQYHdq-28EqEv_Lk9huEYtwVwcCc5o03gZ0sFWag&oe=6B1D79E0",
         "permalink": "https://www.instagram.com/p/DgmslSUpWsV/",
         "publishedAt": "2026-12-06T11:00:31+00:00",
         "type": "carousel"
-      },
-      {
-        "caption": "🧬 Da produção de medicamentos ao desenvolvimento de novas tecnologias para a agricultura, a biotecnologia está cada vez mais presente no nosso dia a dia.\n\nO projeto de lei que regulamenta três profissões da área – técnico em biotecnologia, tecnólogo em biotecnologia e biotecnologista – foi aprovado na Câmara [PL 3762/2019].\n\nA proposta estabelece regras para o exercício dessas atividades, definindo atribuições e requisitos para a atuação profissional.\n\nO texto segue agora para análise do Senado Federal.\n\nAutor: deputado @depandrefigueiredo (PDT-CE)\nRelator: deputado @afonsomottaoficial icial (PDT-RS)\n\n📲 Saiba mais em camara.leg.br [PL 3762/2019].\n\n#CâmaraDosDeputados #Biotecnologia #Ciência #Tecnologia #Inovação",
-        "comments": 8,
-        "id": "4045604053186017871",
-        "likes": 176,
-        "mediaAspect": 800,
-        "mediaFingerprint": "182f3c1c3c1b29eb24b733132a5f2c27f5cd19499b1a2594d2c1c130f9d86dcb",
-        "mediaUrl": "https://scontent-atl3-2.cdninstagram.com/v/t39.30808-6/932922745_1615343720629081_6138406286137464352_n.jpg?stp=c0.45.1080.1350a_dst-jpg_e35_sh2.08_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NTYwNDA1MzE4NjAxNzg3MQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4qYm9DSjBHcTMtMUgifQ%3D%3D&_nc_ohc=lt9nHcIiuc0Q7kNvwEMnNyE&_nc_oc=AdoYGftZ55c1PGOgsQIdUthD9-ZE5Ulhv6KAWe4yIgxbAz_k2gs2g8gIx8iYJRR1cQg&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=DrBhXy0WMM7IkixJ6ByR2Q&_nc_ss=7b70f&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQUKzJghCpHM6h9QTAKALTC53oGOMNJ1p4B5u9K9urxMHw&oe=6B1D3069",
-        "permalink": "https://www.instagram.com/p/Dgk33OsCHpP/",
-        "publishedAt": "2026-12-05T18:00:08+00:00",
-        "type": "image"
       }
     ],
-    "publicCheckedAt": "2026-12-07T23:49:35.030609+00:00",
+    "publicCheckedAt": "2026-12-08T08:17:56.708242+00:00",
     "publicCountChangedAt": "2026-12-07T22:59:29.367380+00:00",
     "publicFollowers": 405174,
     "source": "embed_observed"
@@ -347,33 +349,33 @@
         "id": "5219822080505526859",
         "mediaAspect": 562,
         "mediaFingerprint": "f8807e86726e36900d8d9de930ec62bd12d33cc0604b4f9e0d9f0c930e400d69",
-        "mediaUrl": "https://p1-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzA4LzAyL0JNakF5TmpFeU1EZ3dNak0wTXpSZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGMzTURreU5qZzFPRjh5WHpNPV9vdXVfQjdiMDNlM2QxYTlkYjQ3N2NhMDlkMWFhNTIwNTViM2UwLndlYnA.webp",
+        "mediaUrl": "https://p16-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzA4LzAyL0JNakF5TmpFeU1EZ3dNak0wTXpSZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGMzTURreU5qZzFPRjh5WHpNPV9vdXVfQjdiMDNlM2QxYTlkYjQ3N2NhMDlkMWFhNTIwNTViM2UwLndlYnA.webp",
         "permalink": "https://www.kwai.com/@camaradosdeputados/video/5219822080505526859",
         "publishedAt": "2026-12-07T18:43:36+00:00",
         "type": "video",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/08/02/BMjAyNjEyMDgwMjM0MzRfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc3MDkyNjg1OF8yXzM=_b_Bdd909d3c97e3d18981e0b8940e0073b6.mp4?tag=1-1796687377-s-0-fhv67lw0ii-368f13bae92b2ece"
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/08/02/BMjAyNjEyMDgwMjM0MzRfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc3MDkyNjg1OF8yXzM=_b_Bdd909d3c97e3d18981e0b8940e0073b6.mp4?tag=1-1796717879-s-0-pyiodlyq5g-f83e41f8980e9667"
       },
       {
         "caption": "...",
         "id": "5213629629001669725",
         "mediaAspect": 562,
         "mediaFingerprint": "8388d7c4f667e3a6cf45be106448fac89cecacd0931897180e054c0d1f8c38e4",
-        "mediaUrl": "https://p16-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzA1LzA0L0JNakF5TmpFeU1EVXdORE0yTWpaZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGMxT0RZMk5qQTNPRjh5WHpNPV9vdXVfQmExYjAzYzQwOTIwYzAwNjgzYmNjOGYwOWFiYTBkZWRiLndlYnA.webp",
+        "mediaUrl": "https://p1-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzA1LzA0L0JNakF5TmpFeU1EVXdORE0yTWpaZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGMxT0RZMk5qQTNPRjh5WHpNPV9vdXVfQmExYjAzYzQwOTIwYzAwNjgzYmNjOGYwOWFiYTBkZWRiLndlYnA.webp",
         "permalink": "https://www.kwai.com/@camaradosdeputados/video/5213629629001669725",
         "publishedAt": "2026-12-04T20:46:33+00:00",
         "type": "video",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/05/04/BMjAyNjEyMDUwNDM2MjZfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc1ODY2NjA3OF8yXzM=_b_B986390b83c6dd85b138cab8a88273547.mp4?tag=1-1796687377-s-0-srmqrxz41n-086fcecbff14c733"
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/05/04/BMjAyNjEyMDUwNDM2MjZfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc1ODY2NjA3OF8yXzM=_b_B986390b83c6dd85b138cab8a88273547.mp4?tag=1-1796717879-s-0-jrbffap5qk-09c4d27e53db7ac1"
       },
       {
         "caption": "Como enfrentar a concentração de poder das gigantes da internet? Durante o debate do PL dos Mercados Digitais, o deputado Tarcísio Motta defendeu medidas para combater a monopolização do setor. #camaradosdeputados #bigtechs #mercadosdigitais",
         "id": "5188859830679827665",
         "mediaAspect": 562,
         "mediaFingerprint": "6664747678ba5138487e39b2399521e73946033ec33cf33863311bf13e718009",
-        "mediaUrl": "https://p16-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzA1LzAzL0JNakF5TmpFeU1EVXdNelV4TVROZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGMxT0RVek5qRXhORjh5WHpNPV9vdXVfQjZmMWM1ZDY4OTUwNmY3NmRhZTg1NGJkY2MxOGQ4MjQ2LndlYnA.webp",
+        "mediaUrl": "https://p15-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzA1LzAzL0JNakF5TmpFeU1EVXdNelV4TVROZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGMxT0RVek5qRXhORjh5WHpNPV9vdXVfQjZmMWM1ZDY4OTUwNmY3NmRhZTg1NGJkY2MxOGQ4MjQ2LndlYnA.webp",
         "permalink": "https://www.kwai.com/@camaradosdeputados/video/5188859830679827665",
         "publishedAt": "2026-12-04T19:57:52+00:00",
         "type": "video",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/05/03/BMjAyNjEyMDUwMzUxMTNfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc1ODUzNjExNF8yXzM=_b_B6b5bc134966df4174a761f2f81f5314a.mp4?tag=1-1796687377-s-0-5vhkbidydu-48b385aea16198a4"
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/05/03/BMjAyNjEyMDUwMzUxMTNfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc1ODUzNjExNF8yXzM=_b_B6b5bc134966df4174a761f2f81f5314a.mp4?tag=1-1796717879-s-0-dic9tkkfet-63139d69042671c3"
       },
       {
         "caption": "Durante a votação do PL dos Mercados Digitais, a deputada Bia Kicis demonstrou preocupação com os poderes de fiscalização do Conselho Administrativo de Defesa Econômica (Cade) e com os possíveis impactos da proposta. Confira! #camaradosdeputados #bigtechs #mercadosdigitais",
@@ -384,18 +386,18 @@
         "permalink": "https://www.kwai.com/@camaradosdeputados/video/5241214178547662846",
         "publishedAt": "2026-12-04T15:21:52+00:00",
         "type": "video",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/04/23/BMjAyNjEyMDQyMzE0MjBfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc1NzU5MDY2N18yXzM=_b_B5c11c82982c9173486ba6706876d94ff.mp4?tag=1-1796687377-s-0-5wn7bkbued-b87096d240d6ca38"
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/04/23/BMjAyNjEyMDQyMzE0MjBfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc1NzU5MDY2N18yXzM=_b_B5c11c82982c9173486ba6706876d94ff.mp4?tag=1-1796717879-s-0-c0hanpbdem-abe4048eb5c666c4"
       },
       {
         "caption": "Concorrência justa na internet! O deputado Aliel Machado, relator do PL dos Mercados Digitais, defendeu a regulamentação comercial das grandes plataformas digitais por meio do Conselho Administrativo de Defesa Econômica (Cade). Confira! #camaradosdeputados #bigtechs #MercadosDigitais",
         "id": "5202370632079686865",
         "mediaAspect": 562,
         "mediaFingerprint": "545b445b48fb587b44bb4cb3503e31363946302f40ed60b760fe664034b31fdf",
-        "mediaUrl": "https://p15-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzA0LzIzL0JNakF5TmpFeU1EUXlNekEwTkROZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGMxTnpVMU5UWTNORjh5WHpNPV9vdXVfQmViODRkNmJlNGFhNTVjY2UyMTVmYzRmNWJkYjhhNWVhLndlYnA.webp",
+        "mediaUrl": "https://p16-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzA0LzIzL0JNakF5TmpFeU1EUXlNekEwTkROZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGMxTnpVMU5UWTNORjh5WHpNPV9vdXVfQmViODRkNmJlNGFhNTVjY2UyMTVmYzRmNWJkYjhhNWVhLndlYnA.webp",
         "permalink": "https://www.kwai.com/@camaradosdeputados/video/5202370632079686865",
         "publishedAt": "2026-12-04T15:08:37+00:00",
         "type": "video",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/04/23/BMjAyNjEyMDQyMzA0NDNfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc1NzU1NTY3NF8yXzM=_b_Bedb182097e4801b91962c6de7ccae4a4.mp4?tag=1-1796687377-s-0-exj6ejz6yn-5355061680009bbc"
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/04/23/BMjAyNjEyMDQyMzA0NDNfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc1NzU1NTY3NF8yXzM=_b_Bedb182097e4801b91962c6de7ccae4a4.mp4?tag=1-1796717879-s-0-wgj8q0bpjh-41bc54899f062080"
       },
       {
         "caption": "O PL das Big Techs/Mercados Digitais, vai censurar seus posts? Calma que não é bem assim! O assunto é concorrência na internet. Vem entender! #camaradosdeputados #bigtechs #mercadosdigitais",
@@ -406,14 +408,14 @@
         "permalink": "https://www.kwai.com/@camaradosdeputados/video/5215037006273151228",
         "publishedAt": "2026-12-03T22:11:28+00:00",
         "type": "video",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/04/06/BMjAyNjEyMDQwNjA0MzJfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc1NDY3NTk1OF8yXzM=_b_Bfe04ea35fe6479398549ca8c943f8862.mp4?tag=1-1796687377-s-0-kslhvwiio8-9fb27d6cd4bf9522"
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/04/06/BMjAyNjEyMDQwNjA0MzJfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc1NDY3NTk1OF8yXzM=_b_Bfe04ea35fe6479398549ca8c943f8862.mp4?tag=1-1796717879-s-0-3czk6qioii-06598c1553caf6ad"
       }
     ],
     "postsLimited": false,
-    "postsObservedAt": "2026-12-07T23:49:36.615541+00:00"
+    "postsObservedAt": "2026-12-08T08:17:58.562638+00:00"
   },
   "linkedin": {
-    "observedAt": "2026-12-07T23:49:36.615541+00:00",
+    "observedAt": "2026-12-08T08:17:58.562638+00:00",
     "posts": [
       {
         "caption": "Garantir um mesmo padrão de qualidade na educação básica pode exigir investimentos diferentes entre os territórios do País. Mas como essas diferenças podem influenciar a distribuição dos recursos públicos? \n\nEm novo estudo, o consultor legislativo Alisson Capuzzo analisa como as diferenças regionais de remuneração dos profissionais da educação afetam o cálculo do Custo Aluno Qualidade (CAQ) e as necessidades de financiamento das redes públicas de ensino. \n\nOs resultados são expressivos: ao considerar essas diferenças, a necessidade estimada de complementação de recursos diminui 75,9%, em comparação com uma simulação que utiliza uma referência nacional uniforme de remuneração. \n\nO estudo demonstra como a consideração das diferenças territoriais pode aprimorar a estimativa das necessidades de financiamento das redes de ensino, tornando-a mais compatível com as diferentes realidades econômicas locais, sem abrir mão de um padrão nacional de qualidade. \n\n📖 Leia o artigo e conheça seus principais resultados e implicações para o financiamento da educação.",
@@ -545,7 +547,7 @@
       }
     ],
     "postsLimited": false,
-    "postsObservedAt": "2026-12-07T23:49:36.615541+00:00"
+    "postsObservedAt": "2026-12-08T08:17:58.562638+00:00"
   },
   "pinterest": {
     "posts": [
@@ -595,7 +597,8 @@
   },
   "postErrors": {
     "facebook": "public_posts_unavailable:facebook_public_posts_unavailable",
-    "pinterest": "public_posts_unavailable:pinterest_public_posts_unavailable"
+    "pinterest": "public_posts_unavailable:pinterest_public_posts_unavailable",
+    "x": "timeline_unavailable_original_links_only"
   },
   "telegram": null,
   "threads": {
@@ -625,9 +628,9 @@
         "id": "4047067710949358248",
         "mediaAspect": 1624,
         "mediaFingerprint": "aaa9aa69aa69aa69aa69aa69aa29aa3986698e69a349a3c9a8c9ae59aa488b38",
-        "mediaUrl": "https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/945398181_17996553129119126_4696671813403068876_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NzA2NzcxMDk0OTM1ODI0OA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNzY4LnNkci5yZWd1bGFyX3Bob3RvLkMzLipib0NRdmtyczlnSCJ9&_nc_ohc=0g6-_9S0liwQ7kNvwFdI_Kn&_nc_oc=AdqUQTqfdjCRTxn2wMjICotOn0O2OxsZoebRbMrVARtbIlG5LxFMlKKZ0LG2KeuehTc&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=SY68yUlcWC2v8fwYAUp3-w&_nc_ss=7b30f&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQUJ5r3WPHuxVrlO1KPccasNxOnAaPPTvzqFsFmZa_bDHw&oe=6B1D0B27",
+        "mediaUrl": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/945398181_17996553129119126_4696671813403068876_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NzA2NzcxMDk0OTM1ODI0OA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNzY4LnNkci5yZWd1bGFyX3Bob3RvLkMzLjB%2BVSJ9&_nc_ohc=0g6-_9S0liwQ7kNvwGeWXtR&_nc_oc=AdrSor60sXEF6U_hiUnddByprOab_I-JeiOn4RCNwdHdZWwCuKpmE6gijCpGE6cdous&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=NE4ZzofC-85nlSnPPvo3VA&_nc_ss=7b30f&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQV_bvGsn5JlCOCDc5uAGNpWzFqMtQadcGn-Zx1O6TAZvw&oe=6B1D7BA7",
         "mediaUrls": [
-          "https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/945398181_17996553129119126_4696671813403068876_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NzA2NzcxMDk0OTM1ODI0OA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNzY4LnNkci5yZWd1bGFyX3Bob3RvLkMzLipib0NRdmtyczlnSCJ9&_nc_ohc=0g6-_9S0liwQ7kNvwFdI_Kn&_nc_oc=AdqUQTqfdjCRTxn2wMjICotOn0O2OxsZoebRbMrVARtbIlG5LxFMlKKZ0LG2KeuehTc&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=SY68yUlcWC2v8fwYAUp3-w&_nc_ss=7b30f&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQUJ5r3WPHuxVrlO1KPccasNxOnAaPPTvzqFsFmZa_bDHw&oe=6B1D0B27"
+          "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/945398181_17996553129119126_4696671813403068876_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NzA2NzcxMDk0OTM1ODI0OA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNzY4LnNkci5yZWd1bGFyX3Bob3RvLkMzLjB%2BVSJ9&_nc_ohc=0g6-_9S0liwQ7kNvwGeWXtR&_nc_oc=AdrSor60sXEF6U_hiUnddByprOab_I-JeiOn4RCNwdHdZWwCuKpmE6gijCpGE6cdous&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=NE4ZzofC-85nlSnPPvo3VA&_nc_ss=7b30f&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQV_bvGsn5JlCOCDc5uAGNpWzFqMtQadcGn-Zx1O6TAZvw&oe=6B1D7BA7"
         ],
         "permalink": "https://www.threads.com/@camaradosdeputados/post/DgqEqQNFvqo",
         "publishedAt": "2026-12-07T18:28:08+00:00",
@@ -646,20 +649,20 @@
       }
     ],
     "postsLimited": false,
-    "postsObservedAt": "2026-12-07T23:49:36.615541+00:00"
+    "postsObservedAt": "2026-12-08T08:17:58.562638+00:00"
   },
   "tiktok": {
     "change24h": -100,
     "followers": 150300,
     "handle": "@camaradosdeputados",
-    "observedAt": "2026-12-07T23:49:35.030609+00:00",
+    "observedAt": "2026-12-08T08:17:56.708242+00:00",
     "posts": [
       {
         "caption": "16 anos já é idade pra responder como adulto por um crime? Fomos às ruas ouvir a galera. E você, o que acha? #camaradosdeputados  #maioridadepenal  #crimes ",
         "id": "7716631257379114260",
         "mediaAspect": 562,
         "mediaFingerprint": "f941e80d8999eb213d94b9958534421c12cbbcc873361be70ec706c507610735",
-        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o8vBUvAfAtBrFBAsQr1CRevDgEGEcdCUDnFmQl~tplv-tiktokx-origin.image?dr=9636&x-expires=1796857200&x-signature=70JcXRPNYYlU%2BjS15xR3%2BgjCbmo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o8vBUvAfAtBrFBAsQr1CRevDgEGEcdCUDnFmQl~tplv-tiktokx-origin.image?dr=9636&x-expires=1796889600&x-signature=Y7foGLdVRYz0SKM83gRtL%2BQHMjM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7716631257379114260",
         "publishedAt": null,
         "type": "video"
@@ -669,7 +672,7 @@
         "id": "7715548073191165204",
         "mediaAspect": 562,
         "mediaFingerprint": "cb88f7c1f667e3c7cf43fc006490faccd9f8acd19cc09e240f0e699aeccc8261",
-        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o0IfIr9ofABNAZDSEiQTInIgEFRGyEp1lcEIBh~tplv-tiktokx-origin.image?dr=9636&x-expires=1796857200&x-signature=RE9V8fiEAzTXhJ9hs6072CZhh9w%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o0IfIr9ofABNAZDSEiQTInIgEFRGyEp1lcEIBh~tplv-tiktokx-origin.image?dr=9636&x-expires=1796889600&x-signature=RaBNNm3FVAI9VpIIAcYYqeV20OU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7715548073191165204",
         "publishedAt": null,
         "type": "video"
@@ -679,7 +682,7 @@
         "id": "7715464694424751412",
         "mediaAspect": 562,
         "mediaFingerprint": "6764727870bc529a403e0c993cda21cf3b6788dfc0de50d85cd91ef33e718009",
-        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o4PEL2WlBxAiv21KWExywSY4BaIRIXYAlBsiX~tplv-tiktokx-origin.image?dr=9636&x-expires=1796857200&x-signature=uQkQFCt5zzkTew7OtSqhZyB76Pw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o4PEL2WlBxAiv21KWExywSY4BaIRIXYAlBsiX~tplv-tiktokx-origin.image?dr=9636&x-expires=1796889600&x-signature=02UTMsud6YAxp0%2BefhYeM27gP%2BM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7715464694424751412",
         "publishedAt": null,
         "type": "video"
@@ -689,7 +692,7 @@
         "id": "7715464276999195956",
         "mediaAspect": 562,
         "mediaFingerprint": "c49b599b49cb50cb4cc74cc74d110333396b03db423b5509572346935dff3fff",
-        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oEtrBlwXEZ8Fj4qAdgeQEc1BRXclDBC8Ef6Q6c~tplv-tiktokx-origin.image?dr=9636&x-expires=1796857200&x-signature=%2BJDS97xZfzCWUHsnJriqycVK0Fw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oEtrBlwXEZ8Fj4qAdgeQEc1BRXclDBC8Ef6Q6c~tplv-tiktokx-origin.image?dr=9636&x-expires=1796889600&x-signature=IfvxMF%2FkJjBZbp1rJbEpPbCqZC8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7715464276999195956",
         "publishedAt": null,
         "type": "video"
@@ -699,7 +702,7 @@
         "id": "7715463788346019092",
         "mediaAspect": 562,
         "mediaFingerprint": "545b445b40fb5c7b44934cb350be31b63946323f70bc70b7627e660034f35fbf",
-        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oEsEu1vXQF7EcBEBVSxDfB4RU7AFCftgD8rrQH~tplv-tiktokx-origin.image?dr=9636&x-expires=1796857200&x-signature=zpMelJ6hcaASKXN%2BgIDNaZGNgtI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oEsEu1vXQF7EcBEBVSxDfB4RU7AFCftgD8rrQH~tplv-tiktokx-origin.image?dr=9636&x-expires=1796889600&x-signature=uJIUS1wo69b0Px6Es7MAfv6oKMo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7715463788346019092",
         "publishedAt": null,
         "type": "video"
@@ -709,7 +712,7 @@
         "id": "7715201876412697877",
         "mediaAspect": 562,
         "mediaFingerprint": "006f089f009b051b26bb01f901060097e087e206618c63a80710b3acd78c67fc",
-        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ocjCbFDECtzfwrI5pWdwAM4jewQIQNN9DezREA~tplv-tiktokx-origin.image?dr=9636&x-expires=1796857200&x-signature=NFzjr0myapY731hjST1Y%2FiK6jGk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ocjCbFDECtzfwrI5pWdwAM4jewQIQNN9DezREA~tplv-tiktokx-origin.image?dr=9636&x-expires=1796889600&x-signature=ZJF%2FuqiyhGQHi2iM2jSQ%2FMrvSZ8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7715201876412697877",
         "publishedAt": null,
         "type": "video"
@@ -719,7 +722,7 @@
         "id": "7715136339800345876",
         "mediaAspect": 562,
         "mediaFingerprint": "60e41f640fa430e519e90a4b830be73173270e362cce28df186d987798771a3b",
-        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o4fgqNOuiAAiLHvIBItX5RAjBBXw616vBCIRiQ~tplv-tiktokx-origin.image?dr=9636&x-expires=1796857200&x-signature=%2Fi8ZVi9R0DCJtkPcOmEcLwlexN4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o4fgqNOuiAAiLHvIBItX5RAjBBXw616vBCIRiQ~tplv-tiktokx-origin.image?dr=9636&x-expires=1796889600&x-signature=TJFJIVpV4On1YFa%2Fle0ejZsxWcY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7715136339800345876",
         "publishedAt": null,
         "type": "video"
@@ -729,7 +732,7 @@
         "id": "7715135957561101588",
         "mediaAspect": 562,
         "mediaFingerprint": "1932d82299b2d99ad93bde5b0ad2933433b60f362c6e0376cfd74ff94ff80b78",
-        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oURrqdry2AS9CRzfgQFcEVcDOfZvHraEBEBAjQ~tplv-tiktokx-origin.image?dr=9636&x-expires=1796857200&x-signature=kUNra3aj%2BgBiiH7Qc7oK7oMefLk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oURrqdry2AS9CRzfgQFcEVcDOfZvHraEBEBAjQ~tplv-tiktokx-origin.image?dr=9636&x-expires=1796889600&x-signature=IVnPZeBJHbqY3SJJblyuQnlOyr8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7715135957561101588",
         "publishedAt": null,
         "type": "video"
@@ -739,7 +742,7 @@
         "id": "7715135311864417557",
         "mediaAspect": 562,
         "mediaFingerprint": "a4a4a21ca60ca504a02c813c9dbcccac26b40f362cee011c1d14051cc01ac119",
-        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o0LRRayMrIcYE5B2qBEF7YqEIgDBtgAesgfhsG~tplv-tiktokx-origin.image?dr=9636&x-expires=1796857200&x-signature=YWkN%2BQGI3iu1XlTXXXkKIrpybsI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o0LRRayMrIcYE5B2qBEF7YqEIgDBtgAesgfhsG~tplv-tiktokx-origin.image?dr=9636&x-expires=1796889600&x-signature=JGbnMxm%2Bsvdq1R%2Ft9ujd%2FAuKAT4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7715135311864417557",
         "publishedAt": null,
         "type": "video"
@@ -749,20 +752,20 @@
         "id": "7714833162731261185",
         "mediaAspect": 749,
         "mediaFingerprint": "7ffb7f2612f6917695369b669b46914691679926901694a69b5686a686a00000",
-        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-i-photomode-sg/34d85101030b4e7ba2eead9d0aacf01e~tplv-photomode-image.jpeg?dr=9616&x-expires=1796857200&x-signature=FFsJCsYPdyjhv03fXXY7dYmS2Ro%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-i-photomode-sg/34d85101030b4e7ba2eead9d0aacf01e~tplv-photomode-image.jpeg?dr=9616&x-expires=1796889600&x-signature=oNwO2BMfrrxFxuN4pEsd6mIkF4k%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7714833162731261185",
         "publishedAt": null,
         "type": "video"
       }
     ],
     "postsLimited": false,
-    "postsObservedAt": "2026-12-07T23:49:36.615541+00:00"
+    "postsObservedAt": "2026-12-08T08:17:58.562638+00:00"
   },
   "x": {
-    "change24h": -15,
-    "followers": 1085535,
+    "change24h": -29,
+    "followers": 1085519,
     "handle": "@camaradeputados",
-    "observedAt": "2026-12-07T23:49:35.030609+00:00",
+    "observedAt": "2026-12-08T08:17:56.708242+00:00",
     "posts": [
       {
         "caption": "Calendário escolar de 2027 poderá ser ajustado ao período da Copa do Mundo Feminina de Futebol. Lei 15.565/2026, sancionada nesta sexta-feira (4/12), permite que escolas públicas e privadas adaptem as férias à competição, mantendo os 200 dias letivos obrigatórios. Veja: https://t.co/PFQAeFpjaO",
@@ -892,6 +895,6 @@
     "change24h": null,
     "followers": 1500000,
     "handle": "@camaradosdeputadosoficial",
-    "observedAt": "2026-12-07T23:49:35.030609+00:00"
+    "observedAt": "2026-12-08T08:17:56.708242+00:00"
   }
 }
