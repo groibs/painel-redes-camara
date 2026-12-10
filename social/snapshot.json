@@ -2,6 +2,32 @@
   "bluesky": {
     "posts": [
       {
+        "caption": "Nova lei cria linhas de crédito para produtores rurais e cooperativas renegociarem dívidas após perdas causadas por eventos climáticos ou queda de preços. A Lei 15.577/2026 está em vigor, mas o Congresso analisará três vetos. Veja: cd.leg.br/T09X2J_6c5",
+        "id": "3n4bnqryxdc2s",
+        "mediaAspect": 1500,
+        "mediaFingerprint": "20bf4dfece6e625e724733063b163d9c1e442f460f561fb63b221f228d328d32",
+        "mediaUrl": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:ndqm4sqxiroxdx5aik2dk2ig/bafkreiep4qn7iqtvgaiimc7rmnmer6j6cf5yuenlubjlflfrdaj2srihla",
+        "mediaUrls": [
+          "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:ndqm4sqxiroxdx5aik2dk2ig/bafkreiep4qn7iqtvgaiimc7rmnmer6j6cf5yuenlubjlflfrdaj2srihla"
+        ],
+        "permalink": "https://bsky.app/profile/did:plc:ndqm4sqxiroxdx5aik2dk2ig/post/3n4bnqryxdc2s",
+        "publishedAt": "2026-12-10T00:48:02.377000+00:00",
+        "type": "image"
+      },
+      {
+        "caption": "A Câmara aprovou o [PL 5875/2013], que regulamenta a Rede Nacional de Dados em Saúde. A proposta permite a troca segura de informações entre unidades públicas e privadas e agiliza o atendimento. Aprovado com relatoria de Adriana Ventura (Novo-SP), texto retorna ao Senado.",
+        "id": "3n4bgf5tre22s",
+        "mediaAspect": 750,
+        "mediaFingerprint": "0240c400e28ccfc2cc52f16471e260f2f3609264c7a686cc8b6c24e321e72183",
+        "mediaUrl": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:ndqm4sqxiroxdx5aik2dk2ig/bafkreigpgyto7ohblw5ofn4zax6fb5vwsppab3pbstssun6zubvi7ckkw4",
+        "mediaUrls": [
+          "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:ndqm4sqxiroxdx5aik2dk2ig/bafkreigpgyto7ohblw5ofn4zax6fb5vwsppab3pbstssun6zubvi7ckkw4"
+        ],
+        "permalink": "https://bsky.app/profile/did:plc:ndqm4sqxiroxdx5aik2dk2ig/post/3n4bgf5tre22s",
+        "publishedAt": "2026-12-09T22:36:15.940000+00:00",
+        "type": "image"
+      },
+      {
         "caption": "O relator do [PL 6155/2026], Claudio Cajado (PP-BA), fala sobre alterações feitas na proposta, que faz parte do novo pacote fiscal. Acompanhe ao vivo a entrevista coletiva: www.youtube.com/live/iJLptw3...",
         "id": "3n4bbbcowzk2s",
         "mediaUrl": null,
@@ -166,142 +192,122 @@
         "permalink": "https://bsky.app/profile/did:plc:ndqm4sqxiroxdx5aik2dk2ig/post/3n46feidnqs2o",
         "publishedAt": "2026-12-08T17:40:00.439000+00:00",
         "type": "text"
-      },
-      {
-        "caption": "O novo modelo de tributação do consumo, mudanças e as adaptações que serão necessárias por parte das empresas a partir de 2027 são temas em debate na Câmara. Assista ao vivo: youtube.com/live/68-KiMw...",
-        "id": "3n46f7dzlws2o",
-        "mediaUrl": null,
-        "mediaUrls": [],
-        "permalink": "https://bsky.app/profile/did:plc:ndqm4sqxiroxdx5aik2dk2ig/post/3n46f7dzlws2o",
-        "publishedAt": "2026-12-08T17:37:08.143000+00:00",
-        "type": "text"
-      },
-      {
-        "caption": "Ministro da Justiça participa de reunião na Câmara para falar sobre as investigações da Polícia Federal envolvendo o Banco Master. Assista ao vivo: www.youtube.com/live/wf_N44e...",
-        "id": "3n46esosds22o",
-        "mediaUrl": null,
-        "mediaUrls": [],
-        "permalink": "https://bsky.app/profile/did:plc:ndqm4sqxiroxdx5aik2dk2ig/post/3n46esosds22o",
-        "publishedAt": "2026-12-08T17:30:03.232000+00:00",
-        "type": "text"
       }
     ],
     "postsLimited": false,
-    "postsObservedAt": "2026-12-09T21:18:51.388470+00:00"
+    "postsObservedAt": "2026-12-10T00:53:42.336792+00:00"
   },
-  "collectedAt": "2026-12-09T21:18:45.464256+00:00",
+  "collectedAt": "2026-12-10T00:53:37.934343+00:00",
   "errors": {
-    "facebook": "ValueError",
-    "instagram": "instagram:embed_http_302",
     "x": "x:404,404,404"
   },
   "facebook": {
     "change24h": null,
-    "followers": 666348,
+    "followers": 666419,
     "handle": "@camaradeputados",
-    "observedAt": "2026-12-09T05:57:11.086826+00:00",
+    "observedAt": "2026-12-10T00:53:37.934343+00:00",
     "posts": [
       {
-        "caption": "A renovação automática de um contrato que já não interessa mais pode pegar o consumidor de surpresa. E nem sempre é simples resolver a situação. Proposta que obriga o cancelamento imediato do serviço foi aprovada na Câmara.\n\nTem que ser simples. O pedido de cancelamento deve suspender cobranças futuras, inclusive as que estão previstas no cartão de crédito.\n\nSe a renovação automática for no prazo de 1 ano ou mais, o fornecedor deve avisar o consumidor com pelo menos um mês de antecedência sobre a renovação e oferecer a opção simplificada de cancelamento.\n\nA proposta [PL 4734/2024], que altera o Código de Defesa do Consumidor, segue para análise do Senado.\n\nAutora: Dep. Adriana Ventura  (Novo-SP)\nRelator: Dep. Kim Kataguiri  (Missão-SP)",
-        "id": "1620841116746008",
-        "mediaAspect": 750,
-        "mediaFingerprint": "00180087062709db086b305b4153b12b925f038b06f09a7e1a4f82419e58c090",
-        "mediaUrl": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.99422-6/934432054_1133633456112095_8997109628795495822_n.png?stp=dst-jpg_tt6&cstp=mx1080x1440&ctp=p526x296&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=-9fIu2GdH0AQ7kNvwGPWTqZ&_nc_oc=AdodKXtxdOArMkzqRrz3wCYgjeGaYU_tliIjOxEWssNtlarjmqOXBjzwR0cRbqiXQmU&_nc_zt=14&_nc_ht=scontent-dfw5-2.xx&_nc_gid=z3GCNEY7oeWNTvmjg1g6sw&_nc_ss=7b30f&oh=00_AQVR-SpOs3a2LWZXlY_In3fn4Z6Qsh0SE513oMbXRjB15w&oe=6B1EC872",
+        "caption": "Nova lei cria linhas de crédito para produtores rurais e cooperativas renegociarem dívidas após perdas causadas por eventos climáticos ou queda de preços. A Lei 15.577/2026 está em vigor, mas o Congresso analisará três vetos. Veja: https://cd.leg.br/92hdiykoE0",
+        "id": "1621938716636248",
+        "mediaAspect": 1500,
+        "mediaFingerprint": "20bf4dfece6e625e724733063b163d9c1e442f460f561fb63b221f228d328d32",
+        "mediaUrl": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.99422-6/937488442_1149997197855080_1913728260097518596_n.png?stp=dst-jpg_tt6&cstp=mx768x512&ctp=s768x512&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=6PAHUS_O6YQQ7kNvwFS294w&_nc_oc=AdqEJgBzFM_lalwpqVDm-F2pfzrdByRkw5XCaUgliopLJcvAQOjXec0Am_WNq3XCl7A&_nc_zt=14&_nc_ht=scontent-atl3-1.xx&_nc_gid=4_ea92V45g43vXXJY57hoQ&_nc_ss=7b30f&oh=00_AQUKzSjmIrhDooxpd1edkYz6dw_rWxRkkXgQA6S7V-wjcQ&oe=6B1FB0D1",
         "mediaUrls": [
-          "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.99422-6/934432054_1133633456112095_8997109628795495822_n.png?stp=dst-jpg_tt6&cstp=mx1080x1440&ctp=p526x296&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=-9fIu2GdH0AQ7kNvwGPWTqZ&_nc_oc=AdodKXtxdOArMkzqRrz3wCYgjeGaYU_tliIjOxEWssNtlarjmqOXBjzwR0cRbqiXQmU&_nc_zt=14&_nc_ht=scontent-dfw5-2.xx&_nc_gid=z3GCNEY7oeWNTvmjg1g6sw&_nc_ss=7b30f&oh=00_AQVR-SpOs3a2LWZXlY_In3fn4Z6Qsh0SE513oMbXRjB15w&oe=6B1EC872"
+          "https://scontent-atl3-1.xx.fbcdn.net/v/t39.99422-6/937488442_1149997197855080_1913728260097518596_n.png?stp=dst-jpg_tt6&cstp=mx768x512&ctp=s768x512&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=6PAHUS_O6YQQ7kNvwFS294w&_nc_oc=AdqEJgBzFM_lalwpqVDm-F2pfzrdByRkw5XCaUgliopLJcvAQOjXec0Am_WNq3XCl7A&_nc_zt=14&_nc_ht=scontent-atl3-1.xx&_nc_gid=4_ea92V45g43vXXJY57hoQ&_nc_ss=7b30f&oh=00_AQUKzSjmIrhDooxpd1edkYz6dw_rWxRkkXgQA6S7V-wjcQ&oe=6B1FB0D1"
         ],
-        "permalink": "https://www.facebook.com/camaradeputados/posts/pfbid0GmD5Vy7fAEH7VAMJDRCZCfqh7ySEczvQjsDp4aforUh7xS6dx5tFEUvppassZ4Ysl",
-        "publishedAt": "2026-12-09T01:51:18+00:00",
+        "permalink": "https://www.facebook.com/camaradeputados/posts/pfbid09ckqkqtwznEsqRZkk1ApcvVjbsjKU8isnpk28ZJjgAR355bBTa3KFv5gDNGuAg5Dl",
+        "publishedAt": "2026-12-10T00:48:38+00:00",
         "type": "image",
         "videoUrl": null
       }
     ],
     "postsLimited": false,
-    "postsObservedAt": "2026-12-09T05:57:14.434433+00:00"
+    "postsObservedAt": "2026-12-10T00:53:42.336792+00:00"
   },
   "instagram": {
     "change24h": null,
-    "followers": 405184,
-    "followersObservedAt": "2026-12-09T05:57:11.086826+00:00",
+    "followers": 405497,
+    "followersObservedAt": "2026-12-10T00:53:37.934343+00:00",
     "handle": "@camaradosdeputados",
-    "observedAt": "2026-12-09T05:57:11.086826+00:00",
+    "observedAt": "2026-12-10T00:53:37.934343+00:00",
     "posts": [
       {
+        "caption": "Informações de saúde que acompanham o paciente, não importa onde ele seja atendido. \n \nUm projeto aprovado na Câmara regulamenta em lei a Rede Nacional de Dados em Saúde (RNDS) para permitir a troca segura de dados entre unidades de saúde públicas e privadas de todo o país [PL 5875/2013]. \n\nCom essa integração, a ideia é que as informações necessárias ao cuidado estejam disponíveis ao longo da vida da pessoa, independentemente do local em que for prestada a assistência. \n\nPara o paciente, o resultado esperado é mais agilidade no atendimento e menos repetição de exames, por exemplo. \n\nO texto aprovado prevê que: \n\n● os sistemas de saúde possam compartilhar informações necessárias ao atendimento; \n\n● o histórico relevante acompanhe o paciente entre diferentes unidades; \n\n● os dados permaneçam nas bases de origem, como hospitais e laboratórios; \n\n● o usuário consulte suas informações por plataformas como o Meu SUS Digital; \n\n● o titular acompanhe quem acessou seus dados e possa revogar, a qualquer momento, as autorizações e os acessos concedidos com base em seu consentimento; \n\n● o acesso siga regras de autenticação, finalidade, segurança e auditoria. \n\nO projeto determina ainda que as plataformas digitais tenham interfaces específicas para profissionais de saúde e gestores. \n\nA utilização de dados da RNDS para pesquisa científica, desenvolvimento tecnológico, inovação, gestão pública, vigilância em saúde, ou mesmo prestação de serviços relacionados à saúde com finalidade pública ou assistencial, terá de seguir os limites da Lei Geral de Proteção de Dados Pessoais (LGPD). \n\nMas atenção: como o texto foi alterado na Câmara, volta ao Senado. Para virar lei, ainda precisa passar pela análise dos senadores e seguir para sanção presidencial. \n\nAcompanhe os debates e as votações sobre temas que mexem com a sua vida aqui pelas nossas redes! \n\nAutor: Senado Federal \nRelatora: deputada Adriana Ventura (Novo-SP) @adriventurasp\n\n#sus #susdigital #saúde #CâmadosDeputados",
+        "comments": 8,
+        "id": "4048620191679632771",
+        "likes": 78,
+        "mediaAspect": 750,
+        "mediaFingerprint": "0240c400e28ccfc2cc52f16471e260f2f3609264c7a686cc8b6c26e329e72183",
+        "mediaUrl": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/941142912_18361538857174424_8708154500278184362_n.webp?_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA0ODYyMDE5MTY3OTYzMjc3MQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5CUiJ9&_nc_ohc=c2R3xPDqvn8Q7kNvwGIoH1A&_nc_oc=Adouy6yo_wZc5p4YX8pNxOJS-YcfmL9KpwnfNSVtq20Xrg5NERsaBLa72PghfJTU3P8&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=xZ5VYJf8k_MGJz24idxH9g&_nc_ss=7b70f&_nc_ct=FQQlABUKLDwVCBUCJQQAAAA&oh=00_AQXrURCcCfgHSXC9p_NrqxbAEnPUO4lmXrx5K3Xa-AnhIw&oe=6B1FD432",
+        "permalink": "https://www.instagram.com/p/Dgvlp0jidWD/",
+        "publishedAt": "2026-12-09T21:52:43+00:00",
+        "type": "image"
+      },
+      {
+        "caption": "Arquiteto, urbanista e professor, Lúcio Costa é sinônimo de excelência. Autor do projeto do Plano Piloto de Brasília, ele dá nome ao prêmio criado pela Câmara para reconhecer pessoas e instituições responsáveis por iniciativas que contribuem para deixar as cidades brasileiras melhores.\n\nValem ações em saneamento, habitação e mobilidade. Os premiados deste ano são:\n\n● Gerando Falcões\n● Casa Fluminense\n● Instituto de Engenharia do Paraná\n● Prefeitura Municipal de Buritirana (MA)\n● Prefeitura Municipal de Porto Franco (MA)\n● Renato de Souza Correia\n\nTambém será homenageada a coalizão formada pelas organizações Clima de Política e Mandí.\n\nCompartilhe este post e ajude a divulgar boas práticas para transformar as cidades brasileiras.\n\n#arquitetura #luciocosta #urbanismo #camaradosdeputados",
+        "comments": 31,
+        "id": "4048547650135696342",
+        "likes": 34,
+        "mediaAspect": 800,
+        "mediaFingerprint": "1400ca81f14afb26d334dd9cd51ccb3cf175d8e5c9ecc9e2c9ccc9e6c5a2c582",
+        "mediaUrl": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/952349835_18361529104174424_2183218697692365208_n.webp?_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA0ODUzNzk5Njc4OTAyNzQ2Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5CZyJ9&_nc_ohc=VEJpQduhtwsQ7kNvwGE9lgy&_nc_oc=AdrZOR--J5UJou1N0gmvVxtvCcZ2903NahjwSlSMiUX13eCtoVFrqXDT-IiKLe4T-3c&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=xZ5VYJf8k_MGJz24idxH9g&_nc_ss=7b70f&_nc_ct=FQQlABUKLDwVCBUCJQQAAAA&oh=00_AQWKQJXBEHFItQxRcJau2hRSMIcGPdnh-Ebih98afa8GgQ&oe=6B1FCA3E",
+        "permalink": "https://www.instagram.com/p/DgvVKM-lKPW/",
+        "publishedAt": "2026-12-09T19:28:30+00:00",
+        "type": "carousel"
+      },
+      {
         "caption": "A renovação automática de um contrato que já não interessa mais pode pegar o consumidor de surpresa. E nem sempre é simples resolver a situação. Proposta que obriga o cancelamento imediato do serviço foi aprovada na Câmara.\n\nTem que ser simples. O pedido de cancelamento deve suspender cobranças futuras, inclusive as que estão previstas no cartão de crédito.\n\nSe a renovação automática for no prazo de 1 ano ou mais, o fornecedor deve avisar o consumidor com pelo menos um mês de antecedência sobre a renovação e oferecer a opção simplificada de cancelamento.\n\nA proposta [PL 4734/2024], que altera o Código de Defesa do Consumidor, segue para análise do Senado.\n\nAutora: Dep. @adriventurasp (Novo-SP)\nRelator: Dep. @kimkataguiri (Missão-SP)",
-        "comments": 2,
+        "comments": 64,
         "id": "4048015555235797961",
-        "likes": 95,
+        "likes": 200,
         "mediaAspect": 800,
         "mediaFingerprint": "000304a7004709cf086b30534153b12b925f038b06e09a7c1a1f86639a5c9698",
-        "mediaUrl": "https://scontent-dfw5-1.cdninstagram.com/v/t39.30808-6/935987745_1620839340079519_5085431362156904871_n.jpg?stp=c0.45.1080.1350a_dst-jpg_e35_sh2.08_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA0ODAxNTU1NTIzNTc5Nzk2MQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5IaiJ9&_nc_ohc=IgKXXYJYgTMQ7kNvwF2fIB0&_nc_oc=Adq-CEcDatXE5SbggokXgxnT7-XT4TKfD9Jgtl_Z_voSZbkHGowis4fOsrmdvJRutCA&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&_nc_gid=1JunuCj0ARPdwkfjAi0chA&_nc_ss=7b70f&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQWe3GKUbl3bHLkjXdfaVmvlwKSiZgBTMxkdQXXkFUyW0w&oe=6B1EAD31",
+        "mediaUrl": "https://scontent-atl3-1.cdninstagram.com/v/t39.30808-6/935987745_1620839340079519_5085431362156904871_n.jpg?stp=c0.45.1080.1350a_dst-jpg_e35_sh2.08_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA0ODAxNTU1NTIzNTc5Nzk2MQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5IaiJ9&_nc_ohc=IgKXXYJYgTMQ7kNvwGt5QXu&_nc_oc=AdorTHjCW843iy-RRFfnFRjqFAB3zXLBn2F2k8r767a5ApUGFw0QriS8kWCqGFksJi8&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=xZ5VYJf8k_MGJz24idxH9g&_nc_ss=7b70f&_nc_ct=FQQlABUKLDwVCBUCJQQAAAA&oh=00_AQUzfvnV2gIPUPOZdSC8ta3mv9dNH_85HmdXFfID-lh3SA&oe=6B1FC671",
         "permalink": "https://www.instagram.com/p/DgtcLM_FdvJ/",
         "publishedAt": "2026-12-09T01:51:20+00:00",
         "type": "image"
       },
       {
         "caption": "A proposta que reduz a maioridade penal de 18 para 16 anos foi aprovada na comissão especial criada para analisar o tema e já está pronta para votação no Plenário da Câmara [PEC 32/2015].\n\nA redução vai valer para todos os crimes.\n\nCom a mudança, adolescentes de 16 e 17 anos passam a ser submetidos às regras do Código Penal, e não mais ao Estatuto da Criança e do Adolescente (ECA). Assim, estarão sujeitos ao cumprimento das mesmas penas previstas para os adultos, só que em prisões separadas.\n\nArraste e confira o que disseram o relator na comissão especial, deputado Mendonça Filho (PL-PE), e o deputado Tadeu Veneri (PT-PR), que se posiciona contra o projeto.\n\n#maioridadepenal #PEC32 #maioridade",
-        "comments": 81,
+        "comments": 6632,
         "id": "4048012697118328588",
-        "likes": 380,
+        "likes": 41725,
         "mediaAspect": 750,
         "mediaFingerprint": "c212286d28ee0e3696310c62987285b28c9ec25cc365c964d1892edc28fac960",
-        "mediaUrl": "https://scontent-dfw6-1.cdninstagram.com/v/t51.82787-15/946555613_18361462129174424_2492068418748013994_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA0ODAxMjQ4OTM0OTMzMTMzNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuNzIwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuSiJ9&_nc_ohc=7dfhRHiL44EQ7kNvwFuOshV&_nc_oc=Adoex1hQTfc8K5psb2_wFI2v7d5mQsGiFudL-1297eC2WpOZDkgx_7RoJy2bOMSlJ1Q&_nc_zt=23&_nc_ht=scontent-dfw6-1.cdninstagram.com&_nc_gid=1JunuCj0ARPdwkfjAi0chA&_nc_ss=7b70f&_nc_ct=FQQ1Ciw8FQgVCiUEAAAA&oh=00_AQX6wMdlCphKpXVmSnQTRRrqinDCrJ7Piilm53dkGevA4A&oe=6B1ECDC8",
+        "mediaUrl": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/946555613_18361462129174424_2492068418748013994_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA0ODAxMjQ4OTM0OTMzMTMzNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuNzIwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuSiJ9&_nc_ohc=7dfhRHiL44EQ7kNvwHYlZFW&_nc_oc=AdqeuLnO31CI5AfoKfnEYKuOL6Jv_9Ec1eEfvf16Z6zC7YTIXYH8YorFh9Yuuvsb_Yw&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=xZ5VYJf8k_MGJz24idxH9g&_nc_ss=7b70f&_nc_ct=FQQlABUKLDwVCBUKJQQAAAA&oh=00_AQXhuRZWQBlmTFahBIy90ELdCuiMn-jVL0l73RTSTByMyw&oe=6B1FAEC8",
         "permalink": "https://www.instagram.com/p/DgtbhnKAkcM/",
         "publishedAt": "2026-12-09T01:45:39+00:00",
         "type": "carousel"
       },
       {
         "caption": "A redução da maioridade penal de 18 para 16 anos, em qualquer crime, vai agora ser analisada pelo Plenário da Câmara.\n\nAprovada na comissão especial criada para analisar o tema, a proposta mexe na Constituição e traz uma série de mudanças nas regras atuais.\n\nA principal: jovens de 16 e 17 anos deixam de ser submetidos ao Estatuto da Criança e do Adolescente (ECA) e passam a ser enquadrados nas regras do Código Penal.\n\nAs penas vão ser as mesmas dos adultos, mas serão cumpridas em prisões separadas. O objetivo é evitar que sejam atraídos pelas facções criminosas.\n\nAdolescentes de 16 e 17 anos condenados vão perder o réu primário. Hoje, depois da internação para cumprir medida socioeducativa, eles saem com a ficha limpa.\n\nAcompanhe pelas nossas redes sociais a discussão e a votação do texto no Plenário. [PEC 32/2015]\n\n#maioridadepenal #PEC32 #maioridade",
-        "comments": 197,
+        "comments": 375,
         "id": "4047905817378553566",
-        "likes": 896,
+        "likes": 1290,
         "mediaAspect": 800,
         "mediaFingerprint": "2c7735732a272dd31fab2fa84da4ec242e04078403ac2bb003632f241b723852",
-        "mediaUrl": "https://scontent-dfw5-1.cdninstagram.com/v/t39.30808-6/938402611_1620686216761498_5672636171496900360_n.jpg?stp=c0.45.1080.1350a_dst-jpg_e35_sh2.08_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NzkwNTgxNzM3ODU1MzU2Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5IaiJ9&_nc_ohc=fYHe5Q0GpSIQ7kNvwGc8KZd&_nc_oc=AdqeT33_GTKU6fGV1mN_yzcF7h8KVoDleGNelhKByrYa-I-NsBewZ5rngjzK00m1wLQ&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&_nc_gid=1JunuCj0ARPdwkfjAi0chA&_nc_ss=7b70f&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQW2CIie3W3F4sC9VBgXe8riJyL_SvWEdmC5_PWq2ObIiQ&oe=6B1ED04E",
+        "mediaUrl": "https://scontent-atl3-2.cdninstagram.com/v/t39.30808-6/938402611_1620686216761498_5672636171496900360_n.jpg?stp=c0.45.1080.1350a_dst-jpg_e35_sh2.08_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NzkwNTgxNzM3ODU1MzU2Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5IaiJ9&_nc_ohc=fYHe5Q0GpSIQ7kNvwGeLLat&_nc_oc=AdpCsSFvOdUD3gLgLA-kRmzMmgdwpornELHYjPRSOOmQA11L1FTcUSWs5VHcRrs_lEY&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=xZ5VYJf8k_MGJz24idxH9g&_nc_ss=7b70f&_nc_ct=FQQlABUKLDwVCBUCJQQAAAA&oh=00_AQXEp_tI7vWXdEdawhQ4IcQ7ABmqipafmDUalmj_Dkj6jA&oe=6B1FB14E",
         "permalink": "https://www.instagram.com/p/DgtDOTpFf7e/",
         "publishedAt": "2026-12-08T22:13:19+00:00",
         "type": "image"
       },
       {
         "caption": "A escala 5x2 começa a valer no próximo dia 16 de dezembro! Mas você sabia que os dois dias de folga não precisam necessariamente ser consecutivos? \n\nA jornada semanal de trabalho passa de 44 para 42 horas, com direito a dois dias de repouso remunerado, sem redução salarial. \n\nMas como ficam as horas extras? E quem trabalha aos domingos? O que muda para quem trabalha na escala 12x36? E se a empresa não cumprir as novas regras? \n\nRecebemos mais de dois mil comentários nas nossas redes sociais e convidamos o consultor legislativo Thiago Laporte para esclarecer as principais dúvidas de vocês sobre o fim da escala 6x1. \n\nConfira o episódio completo do Me Conta+ no YouTube da Câmara dos Deputados!",
-        "comments": 47,
+        "comments": 96,
         "id": "4047702434922028019",
-        "likes": 1019,
+        "likes": 1890,
         "mediaAspect": 563,
         "mediaFingerprint": "0858c09c1e2d2e312fa62e4e3715c986e982d183c1932db32e712e5382420183",
-        "mediaUrl": "https://scontent-dfw6-2.cdninstagram.com/v/t51.82787-15/945896837_18361424986174424_5189288066700875943_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NzcwMjQzNDkyMjAyODAxOTE4MzYxNDI0OTgwMTc0NDI0.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYwMC5zZHIudmlkZW9fZGVmYXVsdF9jb3Zlcl9mcmFtZS5DMy5fSyJ9&_nc_ohc=NQNa5EtI8bwQ7kNvwGbtvul&_nc_oc=Adq1hj_u5JVP_J3lS3ujXBP2HS7nT4Mk6rYLUcDMSY02Tf9O_yV1yYDZHwslxZeqQWo&_nc_zt=23&_nc_ht=scontent-dfw6-2.cdninstagram.com&_nc_gid=1JunuCj0ARPdwkfjAi0chA&_nc_ss=7b70f&_nc_ct=FQQ1Ciw8FQgVBCUEAAAA&oh=00_AQUqhGLtutL-JwmgxJ2auN95bGo74z_aOcBgyaaidkfuXA&oe=6B1ED66F",
+        "mediaUrl": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/945896837_18361424986174424_5189288066700875943_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NzcwMjQzNDkyMjAyODAxOTE4MzYxNDI0OTgwMTc0NDI0.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYwMC5zZHIudmlkZW9fZGVmYXVsdF9jb3Zlcl9mcmFtZS5DMy5fSyJ9&_nc_ohc=-sJdXV0pUN0Q7kNvwHEpo5_&_nc_oc=Adrlr7WQZyVI61UUUsFTMo3n_AR3-9GI6kxms1QjihTNxhZM49zTXKD4w-gy5Pjp4cs&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=xZ5VYJf8k_MGJz24idxH9g&_nc_ss=7b70f&_nc_ct=FQQlABUKLDwVCBUEJQQAAAA&oh=00_AQU33fbqCx4O0RvZBrxVVRQZ0XE8zOucepAtMAcjGe-FgA&oe=6B1FB76F",
         "permalink": "https://www.instagram.com/p/DgsU-s-Atvz/",
         "publishedAt": "2026-12-08T15:30:47+00:00",
         "type": "video"
-      },
-      {
-        "caption": "A transparência e a fiscalização dos gastos públicos fortalecem a democracia e melhoram a gestão!  E é por isso que a Câmara dos Deputados incentiva iniciativas que tornam mais rigoroso o acompanhamento de como é utilizado o dinheiro dos impostos.\n\nPor meio do Prêmio Transparência e Fiscalização Pública, são reconhecidas instituições e pessoas que se destacam pela contribuição para o aperfeiçoamento do controle, da transparência e da gestão desses recursos.\n\nOs vencedores deste ano foram:\n\n• Banco Nacional de Desenvolvimento Econômico e Social (BNDES)\n• Tribunal de Contas do Rio Grande do Sul\n• Associação dos Membros dos Tribunais de Contas do Brasil\n\nO homenageado desta edição é Serzedello Corrêa, que trabalhou pela instalação do Tribunal de Contas da União (TCU), em 1893. A instituição fiscaliza os gastos públicos.\n\nSerzedello Corrêa também foi deputado federal e governador do Paraná. Ministro da Fazenda de Floriano Peixoto, entrou em conflito com o então presidente ao defender a independência do TCU. O desentendimento começou depois que o tribunal considerou ilegal uma despesa relacionada à nomeação do irmão do marechal Deodoro da Fonseca para um cargo público. Serzedello renunciou ao ministério em defesa da autonomia da instituição.\n\nArraste para o lado e veja como os três premiados se destacaram!\n\n#Transparência #CâmaradosDeputados #fiscalizaçãoecontrole #gastospúblicos",
-        "comments": 7,
-        "id": "4047670887785558675",
-        "likes": 61,
-        "mediaAspect": 750,
-        "mediaFingerprint": "4f081cc6333266996c494d4d6d49733130e2c90cca48e1c0e834db0bc4e4c4d4",
-        "mediaUrl": "https://scontent-dfw5-2.cdninstagram.com/v/t51.82787-15/950506770_18361408894174424_2615930316545052019_n.webp?_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NzYwMjU5MzcxMzA5MzE3Mg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5CZyJ9&_nc_ohc=gNrutJ7Y8KUQ7kNvwFiDxaL&_nc_oc=AdpDDab7XgGHokDw56jjQJCEYkCOhTKgxIlhvWj-Hdv4mD-nMXWDgfy8Pgnforuh_ok&_nc_zt=23&_nc_ht=scontent-dfw5-2.cdninstagram.com&_nc_gid=1JunuCj0ARPdwkfjAi0chA&_nc_ss=7b70f&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQUNxC8PVGKzHqlRT5CKVXlpNLoaeHjOS2f2rtKlM6V8Aw&oe=6B1EC086",
-        "permalink": "https://www.instagram.com/p/DgsNzoaJfKT/",
-        "publishedAt": "2026-12-08T14:26:32+00:00",
-        "type": "carousel"
-      },
-      {
-        "caption": "Sotaques diferentes, representantes das cinco regiões do Brasil. Em mais uma edição do Intercâmbio Legislativo, vereadores do país inteiro participaram de uma programação voltada à capacitação, à troca de experiências e ao aprimoramento da atividade parlamentar.\n\nA iniciativa reforça o papel da Câmara como referência legislativa nacional e estreita o diálogo entre os legislativos municipais e o federal.\n\nAfinal, fortalecer o Legislativo em cada município é fortalecer a democracia em todo o Brasil.\n\n#CâmaraDosDeputados #IntercâmbioLegislativo #Democracia #PoderLegislativo",
-        "comments": 23,
-        "id": "4047295779007880074",
-        "likes": 192,
-        "mediaAspect": 562,
-        "mediaFingerprint": "0000580006c0b67cf26fe2b3f091c091c091d89160fff0fe8aa9e0fe60ff82d1",
-        "mediaUrl": "https://scontent-dfw5-2.cdninstagram.com/v/t51.82787-15/949908659_18361373023174424_8770534875054857108_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NzI5NTc3OTAwNzg4MDA3NDE4MzYxMzczMDIwMTc0NDI0.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuQSJ9&_nc_ohc=1keDNHXhw1IQ7kNvwHnjeAd&_nc_oc=AdoAnrdjSDwYbujIYWGDcb90-qNRs2xLx1rCq2dLFDOD8mYFKimtDo7fAmXk5Ty5Ab8&_nc_zt=23&_nc_ht=scontent-dfw5-2.cdninstagram.com&_nc_gid=1JunuCj0ARPdwkfjAi0chA&_nc_ss=7b70f&_nc_ct=FQQ1Ciw8FQgVBCUEAAAA&oh=00_AQVDq51iXMz2WuiQmKqfoXMlAwH8qiW0HMdwvoADIIxvyg&oe=6B1EA695",
-        "permalink": "https://www.instagram.com/p/Dgq4hFIs9uK/",
-        "publishedAt": "2026-12-08T02:01:55+00:00",
-        "type": "video"
       }
     ],
-    "publicCheckedAt": "2026-12-09T05:57:11.086826+00:00",
-    "publicCountChangedAt": "2026-12-08T20:56:01.690774+00:00",
-    "publicFollowers": 405184,
+    "publicCheckedAt": "2026-12-10T00:53:37.934343+00:00",
+    "publicCountChangedAt": "2026-12-10T00:53:37.934343+00:00",
+    "publicFollowers": 405497,
     "source": "embed_observed"
   },
   "kwai": {
@@ -311,11 +317,11 @@
         "id": "5202370632507566356",
         "mediaAspect": 562,
         "mediaFingerprint": "c66dc38fc24a9a7798e7cb3ad876e9ccd98df15eb7facd9e4abcb29134183400",
-        "mediaUrl": "https://p15-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzEwLzAxL0JNakF5TmpFeU1UQXdNVEUxTXpWZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGMzT1RFME1qYzFPRjh5WHpNPV9vdXVfQmJiNDE5MmI1NzQzZDQyMGE5YWUzOGVlNjc4Mzk5YWM3LndlYnA.webp",
+        "mediaUrl": "https://p16-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzEwLzAxL0JNakF5TmpFeU1UQXdNVEUxTXpWZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGMzT1RFME1qYzFPRjh5WHpNPV9vdXVfQmJiNDE5MmI1NzQzZDQyMGE5YWUzOGVlNjc4Mzk5YWM3LndlYnA.webp",
         "permalink": "https://www.kwai.com/@camaradosdeputados/video/5202370632507566356",
         "publishedAt": "2026-12-09T17:22:41+00:00",
         "type": "video",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/10/01/BMjAyNjEyMTAwMTE1MzVfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc3OTE0Mjc1OF8yXzM=_b_Bb72c8a957618f5b4ad25275118b0bef2.mp4?tag=1-1796851132-s-0-floapxe3r5-135c4e69b029d682"
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/10/01/BMjAyNjEyMTAwMTE1MzVfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc3OTE0Mjc1OF8yXzM=_b_Bb72c8a957618f5b4ad25275118b0bef2.mp4?tag=1-1796864023-s-0-ifeqfozqwe-43b4450ea35651ba"
       },
       {
         "caption": "A proposta que reduz a maioridade penal de 18 para 16 anos foi aprovada na comissão especial. Confira o que disse o deputado Tadeu Veneri (PT-PR). #camaradosdeputados #maioridadepenal #maioridade",
@@ -326,7 +332,7 @@
         "permalink": "https://www.kwai.com/@camaradosdeputados/video/5214474054443466955",
         "publishedAt": "2026-12-09T15:41:58+00:00",
         "type": "video",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/09/23/BMjAyNjEyMDkyMzM3MTNfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc3ODc5Nzk0MF8yXzM=_b_B48fbe198795a4294a9e1869e588b2082.mp4?tag=1-1796851132-s-0-b6cx0zxjil-ffd449db2d2c9c6c"
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/09/23/BMjAyNjEyMDkyMzM3MTNfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc3ODc5Nzk0MF8yXzM=_b_B48fbe198795a4294a9e1869e588b2082.mp4?tag=1-1796864023-s-0-rjufielojx-cef6b87a3c7c57c5"
       },
       {
         "caption": "A proposta que reduz a maioridade penal de 18 para 16 anos foi aprovada na comissão especial criada para analisar o tema e já está pronta para votação no Plenário da Câmara [PEC 32/2015]. Confira o que disse o relator da comissão, Dep. Mendonça Filho (PL-PE). #camaradosdeputados #maioridadepenal #maioridade",
@@ -337,18 +343,18 @@
         "permalink": "https://www.kwai.com/@camaradosdeputados/video/5201526205530679241",
         "publishedAt": "2026-12-09T15:33:41+00:00",
         "type": "video",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/09/23/BMjAyNjEyMDkyMzI4NDNfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc3ODc2NDM0NV8yXzM=_b_Bc95121b0932a9806c2033873310d653b.mp4?tag=1-1796851132-s-0-gkxets2sjd-e6f831947ee62589"
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/09/23/BMjAyNjEyMDkyMzI4NDNfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc3ODc2NDM0NV8yXzM=_b_Bc95121b0932a9806c2033873310d653b.mp4?tag=1-1796864023-s-0-5jvbbfk5sm-184258592369c167"
       },
       {
         "caption": "#CopadoMundoFeminina será no Brasil e teve um tempo em que mulher era proibida de jogar futebol, sabia? Foi graças a uma comissão mista da Câmara e do Senado que elas puderam voltar a jogar. Vem conhecer essa história. #camaradosdeputados #futebolfeminino",
         "id": "5213911106634866221",
         "mediaAspect": 562,
         "mediaFingerprint": "9139a74b94f3c4124f59299835ccf1a5e61b03331333136c536391899303b043",
-        "mediaUrl": "https://p15-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzA5LzA0L0JNakF5TmpFeU1Ea3dOREk1TWpGZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGMzTlRRNE9EWTNPRjh5WHpNPV9vdXVfQjE4ZGNlZDhkYTE1NmU5Zjg2ZmVkZmJjNDRlZThhYTQ4LndlYnA.webp",
+        "mediaUrl": "https://p1-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzA5LzA0L0JNakF5TmpFeU1Ea3dOREk1TWpGZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGMzTlRRNE9EWTNPRjh5WHpNPV9vdXVfQjE4ZGNlZDhkYTE1NmU5Zjg2ZmVkZmJjNDRlZThhYTQ4LndlYnA.webp",
         "permalink": "https://www.kwai.com/@camaradosdeputados/video/5213911106634866221",
         "publishedAt": "2026-12-08T20:43:13+00:00",
         "type": "video",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/09/04/BMjAyNjEyMDkwNDI5MjFfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc3NTQ4ODY3OF8yXzM=_b_B1764f339a09f500a1d45c539779ad990.mp4?tag=1-1796851132-s-0-nvomqdhoev-8b33ea55762e1d33"
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/09/04/BMjAyNjEyMDkwNDI5MjFfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc3NTQ4ODY3OF8yXzM=_b_B1764f339a09f500a1d45c539779ad990.mp4?tag=1-1796864023-s-0-oz9fuaqvgf-b12e399e82e53a1b"
       },
       {
         "caption": "16 anos já é idade pra responder como adulto por um crime? Fomos às ruas ouvir a galera. E você, o que acha? #camaradosdeputados #maioridadepenal #voceaprovaria",
@@ -359,25 +365,25 @@
         "permalink": "https://www.kwai.com/@camaradosdeputados/video/5219822080505526859",
         "publishedAt": "2026-12-07T18:43:36+00:00",
         "type": "video",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/08/02/BMjAyNjEyMDgwMjM0MzRfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc3MDkyNjg1OF8yXzM=_b_Bdd909d3c97e3d18981e0b8940e0073b6.mp4?tag=1-1796851132-s-0-scgxhyf3aa-890abfe1e943dc35"
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/08/02/BMjAyNjEyMDgwMjM0MzRfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc3MDkyNjg1OF8yXzM=_b_Bdd909d3c97e3d18981e0b8940e0073b6.mp4?tag=1-1796864023-s-0-g7dhsylogn-aef3c81d2fe41759"
       },
       {
         "caption": "...",
         "id": "5213629629001669725",
         "mediaAspect": 562,
         "mediaFingerprint": "8388d7c4f667e3a6cf45be106448fac89cecacd0931897180e054c0d1f8c38e4",
-        "mediaUrl": "https://p16-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzA1LzA0L0JNakF5TmpFeU1EVXdORE0yTWpaZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGMxT0RZMk5qQTNPRjh5WHpNPV9vdXVfQmExYjAzYzQwOTIwYzAwNjgzYmNjOGYwOWFiYTBkZWRiLndlYnA.webp",
+        "mediaUrl": "https://p15-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzA1LzA0L0JNakF5TmpFeU1EVXdORE0yTWpaZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGMxT0RZMk5qQTNPRjh5WHpNPV9vdXVfQmExYjAzYzQwOTIwYzAwNjgzYmNjOGYwOWFiYTBkZWRiLndlYnA.webp",
         "permalink": "https://www.kwai.com/@camaradosdeputados/video/5213629629001669725",
         "publishedAt": "2026-12-04T20:46:33+00:00",
         "type": "video",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/05/04/BMjAyNjEyMDUwNDM2MjZfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc1ODY2NjA3OF8yXzM=_b_B986390b83c6dd85b138cab8a88273547.mp4?tag=1-1796851132-s-0-oogduxdnpe-19bea7cd8fda23ff"
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/05/04/BMjAyNjEyMDUwNDM2MjZfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc1ODY2NjA3OF8yXzM=_b_B986390b83c6dd85b138cab8a88273547.mp4?tag=1-1796864023-s-0-6hkzptzqhi-3456c004cab1c973"
       }
     ],
     "postsLimited": false,
-    "postsObservedAt": "2026-12-09T21:18:51.388470+00:00"
+    "postsObservedAt": "2026-12-10T00:53:42.336792+00:00"
   },
   "linkedin": {
-    "observedAt": "2026-12-09T21:18:51.388470+00:00",
+    "observedAt": "2026-12-10T00:53:42.336792+00:00",
     "posts": [
       {
         "caption": "Transformação digital na Câmara: conheça a Ditec!\n\nPor aqui, a tecnologia está presente em praticamente todas as etapas do trabalho legislativo. E, por trás dessa estrutura, atua a Diretoria de Inovação e Tecnologia da Informação (Ditec).\n\nSeu trabalho envolve desenvolvimento de sistemas, infraestrutura tecnológica, segurança cibernética, acessibilidade digital, experiência do usuário e operação dos sistemas eletrônicos de votação.\n\nE você sabia que, desde 2018, a Câmara desenvolve sua própria plataforma de inteligência artificial, batizada de Ulysses?\n\nMuito além de computadores e sistemas, a Ditec desempenha um papel estratégico na transformação digital do Poder Legislativo, contribuindo para a eficiência da gestão pública, a transparência e a participação cidadã.\n\n🎥 Dê o play e descubra como tecnologia, inovação e conhecimento especializado se conectam no funcionamento da Câmara dos Deputados.\n\n#CâmaraDosDeputados #Ditec #TransformaçãoDigital",
@@ -509,14 +515,11 @@
       }
     ],
     "postsLimited": false,
-    "postsObservedAt": "2026-12-09T21:18:51.388470+00:00"
+    "postsObservedAt": "2026-12-10T00:53:42.336792+00:00"
   },
   "pinterest": null,
   "postErrors": {
-    "facebook": "public_posts_unavailable:facebook_public_posts_unavailable",
-    "pinterest": "public_posts_unavailable:pinterest_public_posts_unavailable",
-    "threads": "public_posts_unavailable:HTTPError",
-    "x": "timeline_unavailable_original_links_only"
+    "pinterest": "public_posts_unavailable:pinterest_public_posts_unavailable"
   },
   "telegram": {
     "observedAt": "2026-12-09T21:18:45.464256+00:00",
@@ -586,61 +589,69 @@
   "threads": {
     "posts": [
       {
-        "caption": "Ministro da Justiça afirma que pasta supervisiona a Polícia Federal (PF), mas não interfere na condução das investigações. Deputados da oposição questionaram a atuação da corporação e pediram a demissão do diretor-geral da PF. Entenda: https://cd.leg.br/KYEX86uBkB",
-        "id": "4047903433285864796",
+        "caption": "Nova lei cria linhas de crédito para produtores rurais e cooperativas renegociarem dívidas após perdas causadas por eventos climáticos ou queda de preços. A Lei 15.577/2026 está em vigor, mas o Congresso analisará três vetos. Veja: https://cd.leg.br/DO9VQESMjE",
+        "id": "4048708049623729194",
+        "mediaAspect": 1500,
+        "mediaFingerprint": "20bf4dfece6e625e724733063b163d9c1e442f460f561fb63b221f228d328d32",
+        "mediaUrl": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/945926049_17996822529119126_5388190740983470242_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA0ODcwODA0OTYyMzcyOTE5NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNzY4LnNkci5yZWd1bGFyX3Bob3RvLkMzLl8wIn0%3D&_nc_ohc=XQ-AUGWPqZ8Q7kNvwGyS1Yq&_nc_oc=Ado2ZurKdJsavAFfPIdmovMfV8GBn0VXPO81RvDPfomnzcpmpBwVsER4m4E7-m4jsZY&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=ui5y3di4t5qA6KktmELdNA&_nc_ss=7b30f&_nc_ct=FQQlABUKLDwVCBUCJQQAAAA&oh=00_AQUm8XjnEmMC5LxH_n4F0iF10_RtHlQZ1LpCcTiwEER8Lw&oe=6B1FC407",
+        "mediaUrls": [
+          "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/945926049_17996822529119126_5388190740983470242_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA0ODcwODA0OTYyMzcyOTE5NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNzY4LnNkci5yZWd1bGFyX3Bob3RvLkMzLl8wIn0%3D&_nc_ohc=XQ-AUGWPqZ8Q7kNvwGyS1Yq&_nc_oc=Ado2ZurKdJsavAFfPIdmovMfV8GBn0VXPO81RvDPfomnzcpmpBwVsER4m4E7-m4jsZY&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=ui5y3di4t5qA6KktmELdNA&_nc_ss=7b30f&_nc_ct=FQQlABUKLDwVCBUCJQQAAAA&oh=00_AQUm8XjnEmMC5LxH_n4F0iF10_RtHlQZ1LpCcTiwEER8Lw&oe=6B1FC407"
+        ],
+        "permalink": "https://www.threads.com/@camaradosdeputados/post/Dgv5oUpFkQq",
+        "publishedAt": "2026-12-10T00:47:11+00:00",
+        "type": "image",
+        "videoUrl": null
+      },
+      {
+        "caption": "A Câmara aprovou o [PL 5875/2013], que regulamenta a Rede Nacional de Dados em Saúde. A proposta permite a troca segura de informações entre unidades públicas e privadas e agiliza o atendimento. Aprovado com relatoria de @adriventurasp (Novo-SP), texto retorna ao Senado.",
+        "id": "4048641834893087935",
+        "mediaAspect": 750,
+        "mediaFingerprint": "0240c400e28ccfc2ce52f16471e260f2f3609264c7a686cc896c34e329e72183",
+        "mediaUrl": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/946532819_17996812299119126_6101910141183009868_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA0ODY0MTgzNDg5MzA4NzkzNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=VBeLPmqRX4IQ7kNvwH1cQ58&_nc_oc=Adrif-kwYfCkWK03NMFHkQgLNm6eBwGv8PF59q4iIEKfvYW5gJLQy1rHsQ44CjHTMHs&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=ui5y3di4t5qA6KktmELdNA&_nc_ss=7b30f&_nc_ct=FQQlABUKLDwVCBUCJQQAAAA&oh=00_AQVEEWDRr9oHSfW9r0RwrQ_aq_1T9ZnjG-l9kw8FDnjb_g&oe=6B1FAFAB",
+        "mediaUrls": [
+          "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/946532819_17996812299119126_6101910141183009868_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA0ODY0MTgzNDg5MzA4NzkzNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=VBeLPmqRX4IQ7kNvwH1cQ58&_nc_oc=Adrif-kwYfCkWK03NMFHkQgLNm6eBwGv8PF59q4iIEKfvYW5gJLQy1rHsQ44CjHTMHs&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=ui5y3di4t5qA6KktmELdNA&_nc_ss=7b30f&_nc_ct=FQQlABUKLDwVCBUCJQQAAAA&oh=00_AQVEEWDRr9oHSfW9r0RwrQ_aq_1T9ZnjG-l9kw8FDnjb_g&oe=6B1FAFAB"
+        ],
+        "permalink": "https://www.threads.com/@camaradosdeputados/post/DgvqkxXlpS_",
+        "publishedAt": "2026-12-09T22:35:38+00:00",
+        "type": "image",
+        "videoUrl": null
+      },
+      {
+        "caption": "O relator do [PL 6155/2026], Claudio Cajado (PP-BA), fala sobre alterações feitas na proposta, que faz parte do novo pacote fiscal. Acompanhe ao vivo a entrevista coletiva: https://www.youtube.com/live/iJLptw3IwH0",
+        "id": "4048595844072878124",
         "mediaUrl": null,
         "mediaUrls": [],
-        "permalink": "https://www.threads.com/@camaradosdeputados/post/DgtCrnSFo1c",
-        "publishedAt": "2026-12-08T22:08:34+00:00",
+        "permalink": "https://www.threads.com/@camaradosdeputados/post/DgvgHhFFjAs",
+        "publishedAt": "2026-12-09T21:04:15+00:00",
         "type": "text",
         "videoUrl": null
       },
       {
-        "caption": "Manutenção nos benefícios sociais, criação de um portal de transparência e cortes de R$ 11 bilhões em emendas de bancadas serão incluídos no novo ajuste fiscal, afirma o futuro relator da PEC @mauro_benevidesfilho (União-CE). Saiba mais: https://cd.leg.br/48oeTkXb2I",
-        "id": "4047902969085471462",
+        "caption": "Começou a sessão do Plenário desta quarta-feira (9/12). Neste momento, deputados iniciam com seus discursos: https://www.youtube.com/live/qFkT_WIL27I",
+        "id": "4048510758891367260",
         "mediaUrl": null,
         "mediaUrls": [],
-        "permalink": "https://www.threads.com/@camaradosdeputados/post/DgtCk29lqrm",
-        "publishedAt": "2026-12-08T22:07:38+00:00",
-        "type": "text",
-        "videoUrl": null
-      },
-      {
-        "caption": "Proposta que busca equilibrar as contas públicas não cria imposto sobre o agronegócio, diz líder do governo na Câmara, @pimenta13br (PT-RS). Ele também afirmou que será enviado um novo projeto para tratar dos supersalários. Confira: https://cd.leg.br/DuY0h6d6NH",
-        "id": "4047902156548101360",
-        "mediaUrl": null,
-        "mediaUrls": [],
-        "permalink": "https://www.threads.com/@camaradosdeputados/post/DgtCZCOllTw",
-        "publishedAt": "2026-12-08T22:06:01+00:00",
-        "type": "text",
-        "videoUrl": null
-      },
-      {
-        "caption": "Começou a sessão do Plenário desta terça-feira (8/12). Deputados iniciam com seus discursos:  https://youtube.com/live/4cKxtt_pkjk?feature=share",
-        "id": "4047772987461865314",
-        "mediaUrl": null,
-        "mediaUrls": [],
-        "permalink": "https://www.threads.com/@camaradosdeputados/post/DgslBYJFg9i",
-        "publishedAt": "2026-12-08T17:49:23+00:00",
+        "permalink": "https://www.threads.com/@camaradosdeputados/post/DgvMxXVEStc",
+        "publishedAt": "2026-12-09T18:15:13+00:00",
         "type": "text",
         "videoUrl": null
       }
     ],
     "postsLimited": false,
-    "postsObservedAt": "2026-12-09T05:57:14.434433+00:00"
+    "postsObservedAt": "2026-12-10T00:53:42.336792+00:00"
   },
   "tiktok": {
-    "change24h": 500,
-    "followers": 150900,
+    "change24h": null,
+    "followers": 151700,
     "handle": "@camaradosdeputados",
-    "observedAt": "2026-12-09T21:18:45.464256+00:00",
+    "observedAt": "2026-12-10T00:53:37.934343+00:00",
     "posts": [
       {
         "caption": "A escala 5x2 começa a valer no próximo dia 16 de dezembro! Mas você sabia que os dois dias de folga não precisam necessariamente ser consecutivos? Entenda no vídeo. #camaradosdeputados #escala5x2 #trabalho ",
         "id": "7717353974352989446",
         "mediaAspect": 562,
         "mediaFingerprint": "c62dc2cfc26a9a739a76cb3a9b76d1c4d98df15db7facd9e4abdb280b4183400",
-        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o4iZ8n8NpXvEExPim8Kc9bYjBBIaAi9MTBRAI~tplv-tiktokx-origin.image?dr=9636&x-expires=1797022800&x-signature=t8siqvmWE5funEnbpOpAQP9ozEc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o4iZ8n8NpXvEExPim8Kc9bYjBBIaAi9MTBRAI~tplv-tiktokx-origin.image?dr=9636&x-expires=1797033600&x-signature=Z4qI8BtHz8F1fyMRdBbCQny%2F6c8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7717353974352989446",
         "publishedAt": null,
         "type": "video"
@@ -650,7 +661,7 @@
         "id": "7717328657630514433",
         "mediaAspect": 562,
         "mediaFingerprint": "00000004c11128ee28e7d0f972d912b499611b6e3b66936529eed1600a000000",
-        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oMABCzvy7JrQfBtTmwDXgQOJcG6REWFgjeZEs8~tplv-tiktokx-origin.image?dr=9636&x-expires=1797022800&x-signature=1ChbKTMNosVhUZa0rMvRo7kCRW4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oMABCzvy7JrQfBtTmwDXgQOJcG6REWFgjeZEs8~tplv-tiktokx-origin.image?dr=9636&x-expires=1797033600&x-signature=4%2FJWQL2ZXYGibi7ZuYPwd5FiVLM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7717328657630514433",
         "publishedAt": null,
         "type": "video"
@@ -660,7 +671,7 @@
         "id": "7717326478647594292",
         "mediaAspect": 562,
         "mediaFingerprint": "00000004c11128ee2e36843388628d328c9ec26dc964c1892ede896902000000",
-        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o8D5ZAesXcB3KEIrYGFfBBgaTcyROZI0RTD1EQ~tplv-tiktokx-origin.image?dr=9636&x-expires=1797022800&x-signature=L2SI93RyeA9UqQcTvQ4TTAbLwR0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o8D5ZAesXcB3KEIrYGFfBBgaTcyROZI0RTD1EQ~tplv-tiktokx-origin.image?dr=9636&x-expires=1797033600&x-signature=GVylQget7ydyg3uJu9W%2FLwZeK5w%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7717326478647594292",
         "publishedAt": null,
         "type": "video"
@@ -670,7 +681,7 @@
         "id": "7717032038355848466",
         "mediaAspect": 562,
         "mediaFingerprint": "9139a74b94e3c5324f192b19358cf189f19b01323232166c56639589b303b343",
-        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ogAABEBrcEMCcRxIgjYfBFaGQDy0OGIvdpfbQg~tplv-tiktokx-origin.image?dr=9636&x-expires=1797022800&x-signature=JZvwxc3OJwzdrSWqFXZhExEr4t8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ogAABEBrcEMCcRxIgjYfBFaGQDy0OGIvdpfbQg~tplv-tiktokx-origin.image?dr=9636&x-expires=1797033600&x-signature=gm2%2B%2B0OjxqucDYE%2FtOUM7ZKAymA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7717032038355848466",
         "publishedAt": null,
         "type": "video"
@@ -680,7 +691,7 @@
         "id": "7717000161569885441",
         "mediaAspect": 749,
         "mediaFingerprint": "d501bb075a0b3410b7323f2339a32973279327830f077b23f9716fe06782778e",
-        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-i-photomode-sg/241d67adf0ec479baeec167bf64a4477~tplv-photomode-image.jpeg?dr=9616&x-expires=1797022800&x-signature=IXDFo7rv0ysRSBuFhLPYoO2uW%2Bk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-i-photomode-sg/241d67adf0ec479baeec167bf64a4477~tplv-photomode-image.jpeg?dr=9616&x-expires=1797033600&x-signature=yYxPwVyUD1L647MyRcXAUfvI97c%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7717000161569885441",
         "publishedAt": null,
         "type": "video"
@@ -690,7 +701,7 @@
         "id": "7716945801284603188",
         "mediaAspect": 1778,
         "mediaFingerprint": "0000000000000000000000000000000000000000000000000000000000000000",
-        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/og1NuIYOOAhIAAiK7AnIpVuADjBuwGfUanGBiz~tplv-tiktokx-origin.image?dr=9636&x-expires=1797022800&x-signature=BI5T6XgOVAAd0%2B55foSVYAVjoIo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/og1NuIYOOAhIAAiK7AnIpVuADjBuwGfUanGBiz~tplv-tiktokx-origin.image?dr=9636&x-expires=1797033600&x-signature=YP%2BvEiWdfkDgNypAK8jR2rqU3qs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7716945801284603188",
         "publishedAt": null,
         "type": "video"
@@ -700,7 +711,7 @@
         "id": "7716631257379114260",
         "mediaAspect": 562,
         "mediaFingerprint": "f941e80d8999eb213d94b9958534421c12cbbcc873361be70ec706c507610735",
-        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o8vBUvAfAtBrFBAsQr1CRevDgEGEcdCUDnFmQl~tplv-tiktokx-origin.image?dr=9636&x-expires=1797022800&x-signature=Qz9H3KBAMNiS10f26TXX0%2FRzbbU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o8vBUvAfAtBrFBAsQr1CRevDgEGEcdCUDnFmQl~tplv-tiktokx-origin.image?dr=9636&x-expires=1797033600&x-signature=02bvmg2ESeUr6nlSEyPjDiaTcQM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7716631257379114260",
         "publishedAt": null,
         "type": "video"
@@ -710,7 +721,7 @@
         "id": "7715548073191165204",
         "mediaAspect": 562,
         "mediaFingerprint": "cb88f7c1f667e3c7cf43fc006490faccd9f8acd19cc09e240f0e699aeccc8261",
-        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o0IfIr9ofABNAZDSEiQTInIgEFRGyEp1lcEIBh~tplv-tiktokx-origin.image?dr=9636&x-expires=1797022800&x-signature=9Q%2BPEhNA5Z5t8j9VQUgZijhqkUg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o0IfIr9ofABNAZDSEiQTInIgEFRGyEp1lcEIBh~tplv-tiktokx-origin.image?dr=9636&x-expires=1797033600&x-signature=oldlsxZacpzrsgFtN9jn%2FZ5vQG0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7715548073191165204",
         "publishedAt": null,
         "type": "video"
@@ -720,7 +731,7 @@
         "id": "7715464694424751412",
         "mediaAspect": 562,
         "mediaFingerprint": "6764727870bc529a403e0c993cda21cf3b6788dfc0de50d85cd91ef33e718009",
-        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o4PEL2WlBxAiv21KWExywSY4BaIRIXYAlBsiX~tplv-tiktokx-origin.image?dr=9636&x-expires=1797022800&x-signature=4tTmCuk6%2F%2FVOoRxf5yT9p3giVcA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o4PEL2WlBxAiv21KWExywSY4BaIRIXYAlBsiX~tplv-tiktokx-origin.image?dr=9636&x-expires=1797033600&x-signature=BaKXBGI8Hcq5HUQg%2FJhrLlaNAA0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7715464694424751412",
         "publishedAt": null,
         "type": "video"
@@ -730,14 +741,14 @@
         "id": "7715464276999195956",
         "mediaAspect": 562,
         "mediaFingerprint": "c49b599b49cb50cb4cc74cc74d110333396b03db423b5509572346935dff3fff",
-        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oEtrBlwXEZ8Fj4qAdgeQEc1BRXclDBC8Ef6Q6c~tplv-tiktokx-origin.image?dr=9636&x-expires=1797022800&x-signature=KXLrAOq1HhNIgjEX2Ugnm4ItxvA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oEtrBlwXEZ8Fj4qAdgeQEc1BRXclDBC8Ef6Q6c~tplv-tiktokx-origin.image?dr=9636&x-expires=1797033600&x-signature=WBuhh7CB%2BXzWBLjugGCrn4Ce1aM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7715464276999195956",
         "publishedAt": null,
         "type": "video"
       }
     ],
     "postsLimited": false,
-    "postsObservedAt": "2026-12-09T21:18:51.388470+00:00"
+    "postsObservedAt": "2026-12-10T00:53:42.336792+00:00"
   },
   "x": {
     "change24h": null,
@@ -746,123 +757,123 @@
     "observedAt": "2026-12-09T05:57:11.086826+00:00",
     "posts": [
       {
-        "caption": "Participe! O fim do período de transição dos pedágios que passam a usar a cobrança de tarifas sem a parada dos veículos (sistema free-flow) e seus efeitos estão em debate na Câmara. Envie sua pergunta:  https://t.co/EQtmyYP5G9",
-        "id": "2130296238675239213",
+        "caption": "Como reduzir o chamado Custo Brasil e seu impacto sobre a competitividade da economia nacional? Assista ao debate na Câmara, ao vivo: https://t.co/4hkt7760zZ",
+        "id": "2130756342008693068",
         "mediaUrl": null,
         "mediaUrls": [],
-        "permalink": "https://x.com/camaradeputados/status/2130296238675239213",
-        "publishedAt": "2026-12-08T13:39:36+00:00",
+        "permalink": "https://x.com/camaradeputados/status/2130756342008693068",
+        "publishedAt": "2026-12-09T20:07:54+00:00",
         "type": "text"
       },
       {
-        "caption": "Como garantir a expansão, a adequação e a modernização da infraestrutura física e tecnológica das instituições públicas de ensino, previstas no Plano Nacional de Educação (PNE) 2026-2036? Acompanhe o debate ao vivo: https://t.co/GtMXXpZ62o",
-        "id": "2130297598531555685",
+        "caption": "Assista ao debate sobre a criação do Dia Nacional das Locadoras de Veículos e a importância econômica, social e cultural dessa atividade no país: https://t.co/KDsxuASWAU",
+        "id": "2130762245068181596",
         "mediaUrl": null,
         "mediaUrls": [],
-        "permalink": "https://x.com/camaradeputados/status/2130297598531555685",
-        "publishedAt": "2026-12-08T13:45:01+00:00",
+        "permalink": "https://x.com/camaradeputados/status/2130762245068181596",
+        "publishedAt": "2026-12-09T20:31:21+00:00",
         "type": "text"
       },
       {
-        "caption": "Acompanhe ao vivo a entrega do prêmio Prêmio Transparência e Fiscalização Pública. A iniciativa é uma homenagem da Câmara às iniciativas que tornam mais rigoroso o acompanhamento da utilização do dinheiro dos impostos: https://t.co/r6ZZBqy88N",
-        "id": "2130315872451588585",
+        "caption": "A proposta da Aneel de enquadramento automático de quem consome mais de 500 kWh/mês na Tarifa Hora Certa está em debate. Assista à discussão ao vivo: https://t.co/iSzLx1eNYJ",
+        "id": "2130764812661502032",
         "mediaUrl": null,
         "mediaUrls": [],
-        "permalink": "https://x.com/camaradeputados/status/2130315872451588585",
-        "publishedAt": "2026-12-08T14:57:38+00:00",
+        "permalink": "https://x.com/camaradeputados/status/2130764812661502032",
+        "publishedAt": "2026-12-09T20:41:33+00:00",
         "type": "text"
       },
       {
-        "caption": "A escala 5x2 começa a valer no dia 16 de dezembro! \n\nA jornada semanal passa de 44 para 42 horas, sem redução salarial. Mas as duas folgas precisam ser consecutivas?\n\nNo Me Conta+, o consultor legislativo Thiago Laporte responde às dúvidas enviadas por vocês sobre as novas https://t.co/2DUcilJapz",
-        "id": "2130316474841694259",
-        "mediaUrl": "https://pbs.twimg.com/amplify_video_thumb/2130304083697324033/img/VAPfpvr1qdZBpIWl.jpg",
+        "caption": "Acompanhe, ao vivo, as discussões sobre a implementação da Rede Nacional de Hospitais e Serviços Inteligentes do SUS e a modernização tecnológica dos Hospitais Universitários Federais: https://t.co/9AkmZqEBDr",
+        "id": "2130765112260616290",
+        "mediaUrl": null,
+        "mediaUrls": [],
+        "permalink": "https://x.com/camaradeputados/status/2130765112260616290",
+        "publishedAt": "2026-12-09T20:42:45+00:00",
+        "type": "text"
+      },
+      {
+        "caption": "O relator do [PL 6155/2026], @deputadocajado (PP-BA), fala sobre alterações feitas na proposta, que faz parte do novo pacote fiscal. Acompanhe ao vivo a entrevista coletiva: https://t.co/xyKpaPg3Qz",
+        "id": "2130770383838269831",
+        "mediaUrl": null,
+        "mediaUrls": [],
+        "permalink": "https://x.com/camaradeputados/status/2130770383838269831",
+        "publishedAt": "2026-12-09T21:03:41+00:00",
+        "type": "text"
+      },
+      {
+        "caption": "Foram iniciadas as votações.",
+        "id": "2130773795116093865",
+        "mediaUrl": null,
+        "mediaUrls": [],
+        "permalink": "https://x.com/camaradeputados/status/2130773795116093865",
+        "publishedAt": "2026-12-09T21:17:15+00:00",
+        "type": "text"
+      },
+      {
+        "caption": "Proposta que dispensa laudo médico para acesso à educação especial será votada direto em Plenário [PL 657/2025]",
+        "id": "2130774726309999080",
+        "mediaUrl": null,
+        "mediaUrls": [],
+        "permalink": "https://x.com/camaradeputados/status/2130774726309999080",
+        "publishedAt": "2026-12-09T21:20:57+00:00",
+        "type": "text"
+      },
+      {
+        "caption": "Em análise, proposta que amplia prazo para uso de recursos repassados pela União para internet nas escolas públicas. O prazo se encerra neste mês [PL 5756/2026].",
+        "id": "2130776263602376799",
+        "mediaUrl": null,
+        "mediaUrls": [],
+        "permalink": "https://x.com/camaradeputados/status/2130776263602376799",
+        "publishedAt": "2026-12-09T21:27:03+00:00",
+        "type": "text"
+      },
+      {
+        "caption": "Aprovado o [PL 5756/2026], que amplia até dezembro de 2028 o prazo para usar verba de internet nas escolas públicas. A devolução de valores não aplicados passa de março de 2027 para março de 2029, evitando o retorno de cerca de R$ 1,8 bi ao Tesouro. Proposta vai à sanção.",
+        "id": "2130785984023244867",
+        "mediaUrl": null,
+        "mediaUrls": [],
+        "permalink": "https://x.com/camaradeputados/status/2130785984023244867",
+        "publishedAt": "2026-12-09T22:05:41+00:00",
+        "type": "text"
+      },
+      {
+        "caption": "Está em análise a criação de medidas para reorganizar e expandir a rede de laboratórios clínicos no SUS e estimular a produção nacional de insumos. [PL 5478/2025].",
+        "id": "2130786277951955311",
+        "mediaUrl": null,
+        "mediaUrls": [],
+        "permalink": "https://x.com/camaradeputados/status/2130786277951955311",
+        "publishedAt": "2026-12-09T22:06:51+00:00",
+        "type": "text"
+      },
+      {
+        "caption": "A criação da Política Nacional de Diagnóstico Laboratorial no SUS foi aprovada [PL 5478/2025]. A matéria segue para Senado.",
+        "id": "2130786885983199590",
+        "mediaUrl": null,
+        "mediaUrls": [],
+        "permalink": "https://x.com/camaradeputados/status/2130786885983199590",
+        "publishedAt": "2026-12-09T22:09:16+00:00",
+        "type": "text"
+      },
+      {
+        "caption": "A Câmara aprovou o [PL 5875/2013], que regulamenta a Rede Nacional de Dados em Saúde. A proposta permite a troca segura de informações entre unidades públicas e privadas e agiliza o atendimento. Aprovado com relatoria de @adriventurasp (Novo-SP), texto retorna ao Senado. https://t.co/qA359iWtQF",
+        "id": "2130793345694003356",
+        "mediaUrl": "https://pbs.twimg.com/media/HZIPyIRW8AAN7OR.jpg",
         "mediaUrls": [
-          "https://pbs.twimg.com/amplify_video_thumb/2130304083697324033/img/VAPfpvr1qdZBpIWl.jpg"
+          "https://pbs.twimg.com/media/HZIPyIRW8AAN7OR.jpg"
         ],
-        "permalink": "https://x.com/camaradeputados/status/2130316474841694259",
-        "publishedAt": "2026-12-08T15:00:01+00:00",
+        "permalink": "https://x.com/camaradeputados/status/2130793345694003356",
+        "publishedAt": "2026-12-09T22:34:56+00:00",
         "type": "image"
-      },
-      {
-        "caption": "O papel das organizações privadas sem fins lucrativos (terceiro setor) na promoção de direitos e na execução de políticas públicas em áreas como assistência social, educação, saúde, cultura, meio ambiente e inclusão social. Assista ao debate ao vivo: https://t.co/X4rlZTkynx",
-        "id": "2130317213097722334",
-        "mediaUrl": null,
-        "mediaUrls": [],
-        "permalink": "https://x.com/camaradeputados/status/2130317213097722334",
-        "publishedAt": "2026-12-08T15:02:57+00:00",
-        "type": "text"
-      },
-      {
-        "caption": "Ministro da Justiça participa de reunião na Câmara para falar sobre as investigações da Polícia Federal envolvendo o Banco Master. Assista ao vivo: https://t.co/7ssJrA4WUQ",
-        "id": "2130354125900574814",
-        "mediaUrl": null,
-        "mediaUrls": [],
-        "permalink": "https://x.com/camaradeputados/status/2130354125900574814",
-        "publishedAt": "2026-12-08T17:29:38+00:00",
-        "type": "text"
-      },
-      {
-        "caption": "O novo modelo de tributação do consumo, mudanças e as adaptações que serão necessárias por parte das empresas a partir de 2027 são temas em debate na Câmara. Assista ao vivo: https://t.co/fIugp3wgZx",
-        "id": "2130355939891130426",
-        "mediaUrl": null,
-        "mediaUrls": [],
-        "permalink": "https://x.com/camaradeputados/status/2130355939891130426",
-        "publishedAt": "2026-12-08T17:36:50+00:00",
-        "type": "text"
-      },
-      {
-        "caption": "Você sabia que reservatórios artificiais podem provocar a morte de animais? Proposta para construção de dispositivos que facilitem o deslocamento ou a saída dos animais dos cursos d´água está em debate. Participe! Envie sua pergunta: https://t.co/Wnc1VxEZlF",
-        "id": "2130356527835779197",
-        "mediaUrl": null,
-        "mediaUrls": [],
-        "permalink": "https://x.com/camaradeputados/status/2130356527835779197",
-        "publishedAt": "2026-12-08T17:39:11+00:00",
-        "type": "text"
-      },
-      {
-        "caption": "Neste momento: relatório da proposta de redução da maioridade penal para 16 anos está em discussão e pode ser votado. Acompanhe: https://t.co/eOWA9aY2uo",
-        "id": "2130358101530325063",
-        "mediaUrl": null,
-        "mediaUrls": [],
-        "permalink": "https://x.com/camaradeputados/status/2130358101530325063",
-        "publishedAt": "2026-12-08T17:45:26+00:00",
-        "type": "text"
-      },
-      {
-        "caption": "Experiências no Brasil e na América Latina de enfrentamento à violência política contra mulheres na internet serão apresentadas em seminário na Câmara. Assista ao vivo: https://t.co/kAzQdwopLp",
-        "id": "2130363235157045326",
-        "mediaUrl": null,
-        "mediaUrls": [],
-        "permalink": "https://x.com/camaradeputados/status/2130363235157045326",
-        "publishedAt": "2026-12-08T18:05:50+00:00",
-        "type": "text"
-      },
-      {
-        "caption": "Os impactos da pirataria e da comercialização de produtos ilegais nos mercados de insumos agrícolas e pneus são temas em debate na Câmara. Assista ao vivo: https://t.co/wvslGss9w4",
-        "id": "2130376437928517644",
-        "mediaUrl": null,
-        "mediaUrls": [],
-        "permalink": "https://x.com/camaradeputados/status/2130376437928517644",
-        "publishedAt": "2026-12-08T18:58:17+00:00",
-        "type": "text"
-      },
-      {
-        "caption": "As condições de trabalho dos profissionais do transporte rodoviário de cargas, incluindo questões relacionadas à saúde e à segurança dos trabalhadores, estão em debate na Câmara. Assista ao vivo: https://t.co/aC32DftXwy",
-        "id": "2130378390188237045",
-        "mediaUrl": null,
-        "mediaUrls": [],
-        "permalink": "https://x.com/camaradeputados/status/2130378390188237045",
-        "publishedAt": "2026-12-08T19:06:03+00:00",
-        "type": "text"
       }
     ],
     "postsLimited": false,
-    "postsObservedAt": "2026-12-08T20:56:02.983520+00:00"
+    "postsObservedAt": "2026-12-10T00:53:42.336792+00:00"
   },
   "youtube": {
     "change24h": null,
     "followers": 1500000,
     "handle": "@camaradosdeputadosoficial",
-    "observedAt": "2026-12-09T21:18:45.464256+00:00"
+    "observedAt": "2026-12-10T00:53:37.934343+00:00"
   }
 }
