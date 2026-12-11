@@ -2,6 +2,76 @@
   "bluesky": {
     "posts": [
       {
+        "caption": "Aprovado pela Câmara, o [PL 1309/2024] determina que cada\nmunicípio tenha pelo menos um local para distribuir absorventes higiênicos gratuitamente. O relator foi @heldersalomao.bsky.social (PT-ES). Texto segue agora para análise do Senado.",
+        "id": "3n4g6gfrwi22c",
+        "mediaAspect": 750,
+        "mediaFingerprint": "90302d873aa72ef126c8fcf41038121a093820f8469c8a66168b24ab29e3c0c0",
+        "mediaUrl": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:ndqm4sqxiroxdx5aik2dk2ig/bafkreiai4xt2jtpkh2cfqpt6jx5nad5xygjlylxj6tf6rbpoxxaos6kism",
+        "mediaUrls": [
+          "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:ndqm4sqxiroxdx5aik2dk2ig/bafkreiai4xt2jtpkh2cfqpt6jx5nad5xygjlylxj6tf6rbpoxxaos6kism"
+        ],
+        "permalink": "https://bsky.app/profile/did:plc:ndqm4sqxiroxdx5aik2dk2ig/post/3n4g6gfrwi22c",
+        "publishedAt": "2026-12-11T19:57:06.582000+00:00",
+        "type": "image"
+      },
+      {
+        "caption": "Começou sessão do Plenário desta sexta-feira (11/12). A criação de medidas para  incentivar uso de tecnologia na solução de problemas sociais será votada diretamente no Plenário [PL 5294/2025]. Acompanhe: youtube.com/live/0ZyGx-5...",
+        "id": "3n4fjo6pq2c2c",
+        "mediaUrl": null,
+        "mediaUrls": [],
+        "permalink": "https://bsky.app/profile/did:plc:ndqm4sqxiroxdx5aik2dk2ig/post/3n4fjo6pq2c2c",
+        "publishedAt": "2026-12-11T13:45:39.030000+00:00",
+        "type": "text"
+      },
+      {
+        "caption": "Passageiros poderão consultar linhas, itinerários, horários, tarifas e integrações do transporte público por aplicativos e sites. Aprovado em comissão, com relatoria de Duda Ramos (Pode-RR), texto continua em análise [PL 2492/2022]. Saiba mais: cd.leg.br/fd60BQmhsT",
+        "id": "3n4fjazmuqc2c",
+        "mediaAspect": 1778,
+        "mediaFingerprint": "e024f1b491d69a72ad66b364f11c912c932e33367336f3369346133632346836",
+        "mediaUrl": "https://video.bsky.app/watch/did%3Aplc%3Andqm4sqxiroxdx5aik2dk2ig/bafkreiaszlslk6aqxqtzchuby6c3nfekgqhipb7kwo3hf3wf7nreqs6u6q/thumbnail.jpg",
+        "mediaUrls": [
+          "https://video.bsky.app/watch/did%3Aplc%3Andqm4sqxiroxdx5aik2dk2ig/bafkreiaszlslk6aqxqtzchuby6c3nfekgqhipb7kwo3hf3wf7nreqs6u6q/thumbnail.jpg"
+        ],
+        "permalink": "https://bsky.app/profile/did:plc:ndqm4sqxiroxdx5aik2dk2ig/post/3n4fjazmuqc2c",
+        "publishedAt": "2026-12-11T13:38:17.485000+00:00",
+        "type": "video"
+      },
+      {
+        "caption": "Para ser detetive particular, vai ser preciso ter curso superior de tecnologia em investigação profissional ou equivalente. Proposta aprovada em comissão, com relatoria de Roberto Monteiro Pai (PL-RJ), traz novas regras para a profissão. Texto segue em análise [PL 1729/2026]: cd.leg.br/J_O63Um1pv",
+        "id": "3n4fhht2e222c",
+        "mediaAspect": 1778,
+        "mediaFingerprint": "309846190c200e2c42ac52a458d6d8d258f2c8b238ba319a099a19aa3b8c048c",
+        "mediaUrl": "https://video.bsky.app/watch/did%3Aplc%3Andqm4sqxiroxdx5aik2dk2ig/bafkreiftt3pku3qxspkmmioecd3ytkq5chm7qcyd2wkgk4ch46nkseulhi/thumbnail.jpg",
+        "mediaUrls": [
+          "https://video.bsky.app/watch/did%3Aplc%3Andqm4sqxiroxdx5aik2dk2ig/bafkreiftt3pku3qxspkmmioecd3ytkq5chm7qcyd2wkgk4ch46nkseulhi/thumbnail.jpg"
+        ],
+        "permalink": "https://bsky.app/profile/did:plc:ndqm4sqxiroxdx5aik2dk2ig/post/3n4fhht2e222c",
+        "publishedAt": "2026-12-11T13:06:17.985000+00:00",
+        "type": "video"
+      },
+      {
+        "caption": "Furto, roubo e receptação de fios, cabos e equipamentos de energia e telecomunicações podem ser considerados crimes hediondos. Aprovado em comissão, com relatoria de Diego Garcia (União-PR), texto continua em análise [PL 4250/2024]. Saiba mais: cd.leg.br/IrsVbLWGWY",
+        "id": "3n4ffkrbquc2c",
+        "mediaAspect": 1778,
+        "mediaFingerprint": "09008d004dd80cc82c148c0c0d0c0930086c48c80cc926c826d824d134d524c2",
+        "mediaUrl": "https://video.bsky.app/watch/did%3Aplc%3Andqm4sqxiroxdx5aik2dk2ig/bafkreiapvdub64oqgjpjflp45shlhe6kdrgce6da4m7q3z2rtpdelmwlta/thumbnail.jpg",
+        "mediaUrls": [
+          "https://video.bsky.app/watch/did%3Aplc%3Andqm4sqxiroxdx5aik2dk2ig/bafkreiapvdub64oqgjpjflp45shlhe6kdrgce6da4m7q3z2rtpdelmwlta/thumbnail.jpg"
+        ],
+        "permalink": "https://bsky.app/profile/did:plc:ndqm4sqxiroxdx5aik2dk2ig/post/3n4ffkrbquc2c",
+        "publishedAt": "2026-12-11T12:32:09.310000+00:00",
+        "type": "video"
+      },
+      {
+        "caption": "Acompanhe a homenagem aos 40 anos da Associação dos Profissionais dos Correios.  Fundada em 1986, a entidade reúne mais de 22 mil associados em todo o território nacional entre dirigentes, especialistas e quadros técnicos: youtube.com/live/BuEKvlJ...",
+        "id": "3n4fezlpzp22c",
+        "mediaUrl": null,
+        "mediaUrls": [],
+        "permalink": "https://bsky.app/profile/did:plc:ndqm4sqxiroxdx5aik2dk2ig/post/3n4fezlpzp22c",
+        "publishedAt": "2026-12-11T12:22:33.060000+00:00",
+        "type": "text"
+      },
+      {
         "caption": "Qual a situação dos empregados e servidores do sistema bancário com Transtorno do Espectro Autista (TEA)? Debate na Câmara analisa as condições do acesso a direitos desse público. Assista ao vivo: www.youtube.com/live/aHSC_Tm...",
         "id": "3n4dion7z222z",
         "mediaUrl": null,
@@ -142,173 +212,118 @@
         "permalink": "https://bsky.app/profile/did:plc:ndqm4sqxiroxdx5aik2dk2ig/post/3n4ba326gq22s",
         "publishedAt": "2026-12-09T20:43:14.105000+00:00",
         "type": "text"
-      },
-      {
-        "caption": "Assista ao debate sobre a criação do Dia Nacional das Locadoras de Veículos e a importância econômica, social e cultural dessa atividade no país: www.youtube.com/live/_dHEuEp...",
-        "id": "3n4b7guvj422s",
-        "mediaUrl": null,
-        "mediaUrls": [],
-        "permalink": "https://bsky.app/profile/did:plc:ndqm4sqxiroxdx5aik2dk2ig/post/3n4b7guvj422s",
-        "publishedAt": "2026-12-09T20:31:57.481000+00:00",
-        "type": "text"
-      },
-      {
-        "caption": "A proposta da ANEEL de enquadramento automático dos consumidores na Tarifa Hora Certa, com consumo superior a 500 kWh/mês, está em debate. Assista à discussão ao vivo: www.youtube.com/live/6SHESYZ...",
-        "id": "3n4b6x5hfo22s",
-        "mediaUrl": null,
-        "mediaUrls": [],
-        "permalink": "https://bsky.app/profile/did:plc:ndqm4sqxiroxdx5aik2dk2ig/post/3n4b6x5hfo22s",
-        "publishedAt": "2026-12-09T20:23:09.585000+00:00",
-        "type": "text"
-      },
-      {
-        "caption": "Como reduzir o chamado Custo Brasil e seu impacto sobre a competitividade da economia nacional? Assista ao debate na Câmara, ao vivo: www.youtube.com/live/MgA_pJm...",
-        "id": "3n4b64fvmsc2s",
-        "mediaUrl": null,
-        "mediaUrls": [],
-        "permalink": "https://bsky.app/profile/did:plc:ndqm4sqxiroxdx5aik2dk2ig/post/3n4b64fvmsc2s",
-        "publishedAt": "2026-12-09T20:08:12.470000+00:00",
-        "type": "text"
-      },
-      {
-        "caption": "Assista ao balanço das ações do Pacto Nacional de Prevenção aos Feminicídios, criado em 2023. Objetivo é analisar as ações governamentais e a articulação nos estados e municípios no enfrentamento da violência contra as mulheres: www.youtube.com/live/XWE0Bzc...",
-        "id": "3n4b5ezdgmk2s",
-        "mediaUrl": null,
-        "mediaUrls": [],
-        "permalink": "https://bsky.app/profile/did:plc:ndqm4sqxiroxdx5aik2dk2ig/post/3n4b5ezdgmk2s",
-        "publishedAt": "2026-12-09T19:55:07.539000+00:00",
-        "type": "text"
-      },
-      {
-        "caption": "Assista ao vivo à entrega da 11ª Edição do Prêmio Lúcio Costa de Mobilidade, Saneamento e Habitação. A homenagem é concedida pela Câmara a pessoas e instituições que se destacam por iniciativas de desenvolvimento urbano : youtube.com/live/zizYhJt...",
-        "id": "3n4b4hablxc2s",
-        "mediaUrl": null,
-        "mediaUrls": [],
-        "permalink": "https://bsky.app/profile/did:plc:ndqm4sqxiroxdx5aik2dk2ig/post/3n4b4hablxc2s",
-        "publishedAt": "2026-12-09T19:38:28.185000+00:00",
-        "type": "text"
-      },
-      {
-        "caption": "Acompanhe a apresentação de experiências exitosas no uso de tecnologias para combater crimes contra as mulheres cometidos na internet: youtube.com/live/_ogWLqy...",
-        "id": "3n4azkinggs2s",
-        "mediaUrl": null,
-        "mediaUrls": [],
-        "permalink": "https://bsky.app/profile/did:plc:ndqm4sqxiroxdx5aik2dk2ig/post/3n4azkinggs2s",
-        "publishedAt": "2026-12-09T18:46:36.400000+00:00",
-        "type": "text"
       }
     ],
     "postsLimited": false,
-    "postsObservedAt": "2026-12-11T03:36:42.500730+00:00"
+    "postsObservedAt": "2026-12-11T20:11:55.401257+00:00"
   },
-  "collectedAt": "2026-12-11T03:36:38.455896+00:00",
+  "collectedAt": "2026-12-11T20:11:52.021010+00:00",
   "errors": {
-    "instagram": "instagram:embed_http_302",
     "x": "x:404,404,404"
   },
   "facebook": {
     "change24h": null,
-    "followers": 666446,
+    "followers": 666438,
     "handle": "@camaradeputados",
-    "observedAt": "2026-12-11T03:36:38.455896+00:00",
+    "observedAt": "2026-12-11T20:11:52.021010+00:00",
     "posts": [
       {
-        "caption": "A Câmara aprovou, em primeiro turno, a proposta de emenda à Constituição que prevê corte de despesas para ajudar a equilibrar as contas públicas [PEC 26/2026]. É mais uma etapa do ajuste fiscal do governo.\n\nEntre as medidas previstas, estão corte de 30% nos gastos com administração pública e no Fundo Eleitoral, diminuição de R$ 5,7 bilhões em emendas parlamentares, limitação no crescimento de gastos públicos e teto para reajuste de servidores.\n\nToda mudança na Constituição precisa ser votada em dois turnos no Plenário. A segunda etapa da votação está prevista para esta sexta-feira (11/12).\n\nConfira no carrossel alguns dos argumentos apresentados durante o debate.\n\n#camaradosdeputados #ajustefiscal #fundoeleitoral #emendaparlamentar #pec26",
-        "id": "1623214076508712",
+        "caption": "2027 chegando e o cinto apertando nas contas públicas.\n\nIsso porque mudanças para cortar gastos estão prontas para entrar na Constituição [PEC 26/2026]. A segunda parte do chamado ajuste fiscal foi aprovada pelos deputados e prevê:\n\n• Corte de 30% nos gastos administrativos (luz, água, aluguel de equipamento etc)\n• Diminuição de R$ 5,7 bilhões em emendas parlamentares\n• Limitação no crescimento de gastos públicos\n• Teto para reajuste com servidores\n• Corte de 30% no Fundo Eleitoral público\n• Retorno do financiamento de empresas às campanhas eleitorais, que estava proibido\n\nLembrando que também já foi aprovado e está prontinho para virar lei aquele projeto que aumenta a arrecadação dos cofres públicos, com cobrança sobre grandes empresas de tecnologia (big techs), bancos e alguns investimentos imobiliários e do agronegócio [PL 6155/2026].\n\nA lógica é a seguinte:\nPlantar equilíbrio nas contas públicas ➡️Colher confiança, redução dos juros, queda do dólar, aumento no investimento e crescimento da economia.\n\nE esse papo de ajuste fiscal não acaba aqui. Trata-se de uma saga maior. A Parte 1 foi aprovada semanas atrás e agora foi a vez da Parte 2. Ano que vem estão previstas as partes 3 e 4.\n\nA gente vai continuar acompanhando de perto e contando tudo pra você. Cola na gente!\n\n#camaradosdeputados #ajustefiscal #fundoeleitoral #emendaparlamentar",
+        "id": "1623963599767093",
         "mediaUrl": null,
         "mediaUrls": [],
-        "permalink": "https://www.facebook.com/camaradeputados/posts/pfbid02bwQRPBiVvZQi9q5X51sU28MMSLFTB6GdGcDyaq23MfvtsB1RjVR3m9RzZ8SWo9bzl",
-        "publishedAt": "2026-12-11T03:35:20+00:00",
-        "type": "video",
-        "videoUrl": "https://video-lga3-2.xx.fbcdn.net/o1/v/t2/f2/m367/AQMaq-0dFpQT3DcGsF-A_wRdny3xok0yWgjs5wKOTqgIAaCJd3FuuZCqtMGIJ15GM2mHAONPK2MgjmZi_TID7prl1jmLUDVWiuS93oAaUw.mp4?_nc_cat=100&_nc_sid=8bf8fe&_nc_ht=video-lga3-2.xx.fbcdn.net&_nc_ohc=ndoHwoYOcUwQ7kNvwEhyXQf&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzIuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoxODM2MTY4MDMwNzE3NDQyNCwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMTQ2LCJkdXJhdGlvbl9zIjoxNSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=9kV6JcRpwCP92EVVTP3Vww&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0U1P3ycbaCafrdAwtn8UeT9mLwj0lCvp0nWSsZ-S3FqiLZ39XcKTXYgHKK0CqJIPNtRfsqU6CBvQRgBYNoomqvEdpx_dDfyPaMGoQ6kn1f2HRQCymvYDv1xMYE&oh=00_AQWJ9ocYSUE8foMlmufzIzOF6leUItgI3s8pqnFX_SoFhg&oe=6B2150EE&bitrate=346856&tag=progressive_h264-basic-gen2_720p"
+        "permalink": "https://www.facebook.com/camaradeputados/posts/pfbid02RDfvWdeeZ7pZBAkxKGLtxBtPADdLFZeDPVqpz53dGUSFSrzMJdTLow9dhahLjAaPl",
+        "publishedAt": "2026-12-11T18:54:54+00:00",
+        "type": "text",
+        "videoUrl": null
       }
     ],
     "postsLimited": false,
-    "postsObservedAt": "2026-12-11T03:36:42.500730+00:00"
+    "postsObservedAt": "2026-12-11T20:11:55.401257+00:00"
   },
   "instagram": {
     "change24h": null,
-    "followers": 408046,
-    "followersObservedAt": "2026-12-11T03:24:10.857871+00:00",
+    "followers": 408839,
+    "followersObservedAt": "2026-12-11T20:11:52.021010+00:00",
     "handle": "@camaradosdeputados",
-    "observedAt": "2026-12-11T03:24:10.857871+00:00",
+    "observedAt": "2026-12-11T20:11:52.021010+00:00",
     "posts": [
       {
+        "caption": "2027 chegando e o cinto apertando nas contas públicas.\n\nIsso porque mudanças para cortar gastos estão prontas para entrar na Constituição [PEC 26/2026]. A segunda parte do chamado ajuste fiscal foi aprovada pelos deputados e prevê:\n\n• Corte de 30% nos gastos administrativos (luz, água, aluguel de equipamento etc)\n• Diminuição de R$ 5,7 bilhões em emendas parlamentares\n• Limitação no crescimento de gastos públicos\n• Teto para reajuste com servidores\n• Corte de 30% no Fundo Eleitoral público\n• Retorno do financiamento de empresas às campanhas eleitorais, que estava proibido\n\nLembrando que também já foi aprovado e está prontinho para virar lei aquele projeto que aumenta a arrecadação dos cofres públicos, com cobrança sobre grandes empresas de tecnologia (big techs), bancos e alguns investimentos imobiliários e do agronegócio [PL 6155/2026].\n\nA lógica é a seguinte:\nPlantar equilíbrio nas contas públicas ➡️Colher confiança, redução dos juros, queda do dólar, aumento no investimento e crescimento da economia.\n\nE esse papo de ajuste fiscal não acaba aqui. Trata-se de uma saga maior. A Parte 1 foi aprovada semanas atrás e agora foi a vez da Parte 2. Ano que vem estão previstas as partes 3 e 4.\n\nA gente vai continuar acompanhando de perto e contando tudo pra você. Cola na gente!\n\n#camaradosdeputados #ajustefiscal #fundoeleitoral #emendaparlamentar",
+        "comments": 65,
+        "id": "4049980231251038988",
+        "likes": 181,
+        "mediaAspect": 750,
+        "mediaFingerprint": "48a9b516b6d6355629562538296c24ce8480e50c2ac229d11338371ac9eb014c",
+        "mediaUrl": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/958183025_18361749226174424_1811206007340879760_n.webp?_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA0OTk3Nzc1NDQxNzU2ODc4NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMi5CZyJ9&_nc_ohc=ivU9NjW-D1wQ7kNvwGMtlD-&_nc_oc=Ado_TW6V012ItZzf8zs-1cA483VYh31-3Nf128u_ASZuoKJbGgQb4VRiM0tDM91cPX0&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=V4s799BUBRR_s86P2Wyffg&_nc_ss=7b70f&_nc_ct=FQQlABUILDwVCBUCJQQAAAA&oh=00_AQX2s023I7Y9S0dV01PMheIk_L6EaZU9cB8i8iI1cBZNWg&oe=6B2219F1",
+        "permalink": "https://www.instagram.com/p/Dg0a5AHEpMM/",
+        "publishedAt": "2026-12-11T18:54:47+00:00",
+        "type": "carousel"
+      },
+      {
+        "caption": "O retorno do financiamento privado de campanhas eleitorais foi aprovado na Câmara dos Deputados. O Plenário da Casa também retirou o trecho da proposta de emenda à Constituição do ajuste fiscal [PEC 26/2026] que determinava um limite para doação de empresas para as campanhas.\n\nAprovado no Senado, o texto enviado à Câmara previa que, nas doações de pessoas jurídicas, o limite global corresponderia a 30% do valor do Fundo Especial de Financiamento de Campanha em 2026, corrigido pela inflação.\n\nCom a mudança aprovada pelos deputados, fica permitido o financiamento de campanhas por meio de doações privadas sem especificar limites na Constituição.\n\nA PEC foi aprovada em dois turnos de votação na Câmara e no Senado e segue para a promulgação em sessão do Congresso Nacional.\n\nVeja como foi o debate no plenário sobre o tema.\n\n#pec26 #ajustefiscal #financiamentoprivadodecampanha #camaradosdeputados",
+        "comments": 44,
+        "id": "4049945636238608244",
+        "likes": 62,
+        "mediaAspect": 750,
+        "mediaFingerprint": "0b8b1acf24c79b159315a31583958cf598f930cd3cc70d91e07c2ae1296041e0",
+        "mediaUrl": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/958141699_18361743367174424_2235718657706447785_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA0OTk0NDg3NjAyMDAyMjUxMw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuNzIwLnNkci52aWRlb19kZWZhdWx0X2NvdmVyX2ZyYW1lLkMyLl9KIn0%3D&_nc_ohc=D8tNwJMW434Q7kNvwE1vjmk&_nc_oc=AdrywCdaLKkZOTU1XHAIrKE77inBSEd04fJHNRsSQyTCDXp4MyAlGisTBna39wsIA94&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=V4s799BUBRR_s86P2Wyffg&_nc_ss=7b70f&_nc_ct=FQQlABUILDwVCBUEJQQAAAA&oh=00_AQXV-MKfi4RH1KltY95ksSaVHVa2xZfkbLKQe9BStHuN8g&oe=6B222700",
+        "permalink": "https://www.instagram.com/p/Dg0TBk_pUd0/",
+        "publishedAt": "2026-12-11T17:46:03+00:00",
+        "type": "carousel"
+      },
+      {
+        "caption": "A proposta que tem o objetivo de aumentar a arrecadação está a um passo de virar lei. Já havia sido aprovada pelos deputados, mas como sofreu alterações no Senado, precisou ser novamente avaliada pela Câmara. [PL 6155/2026] Agora, só falta a sanção  presidencial.\n\nA iniciativa integra o pacote de medidas do Governo para equilibrar as contas públicas, conhecido como ajuste fiscal.\n\nEntre as novidades, está a cobrança de tributos sobre grandes empresas de tecnologia (big techs), bancos e alguns investimentos imobiliários e do agronegócio.\n\nVeja no vídeo as projeções do relator da proposta, deputado Claudio Cajado (PP-BA), de reunir mais de R$ 160 bilhões em 2027 e R$ 650 bilhões em quatro anos.\n\nTodos os detalhes estão no site oficial da Câmara: camara.leg.br.\n\nE continue acompanhando todas as decisões que mudam a sua vida aqui nas redes sociais da Câmara!\n\n#ajustefiscal #contaspublicas #CamaradosDeputados",
+        "comments": 37,
+        "id": "4049524237550261165",
+        "likes": 37,
+        "mediaAspect": 563,
+        "mediaFingerprint": "0128c4c0133c313bc8c88a6ce2fc90dc5874466226f339b430c289e002000000",
+        "mediaUrl": "https://scontent-sea5-2.cdninstagram.com/v/t51.71878-15/951702676_1167238256017179_6504605460998852201_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA0OTUyNDIzNzU1MDI2MTE2NTE3MDU0ODI3MjQ1Njg2MTk%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMyLl9LIn0%3D&_nc_ohc=87cu0WD96wgQ7kNvwEmOMcC&_nc_oc=Adr1bJXo8cz8HKYYUjcgyIK5TdHTBnrBEtHEIGUk-ORAA74xFz8uSmmy_4mJ908c4A4&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_gid=V4s799BUBRR_s86P2Wyffg&_nc_ss=7b70f&_nc_ct=FQQlABUILDwVCBUKJQQAAAA&oh=00_AQWnsjsw3KpJbYAxyVvIEBbiEkFFBU4Rjqb6tGB6iSzaDg&oe=6B2243D1",
+        "permalink": "https://www.instagram.com/p/DgyzNa4hJOt/",
+        "publishedAt": "2026-12-11T03:49:36+00:00",
+        "type": "video"
+      },
+      {
+        "caption": "A Câmara aprovou, em primeiro turno, a proposta de emenda à Constituição que prevê corte de despesas para ajudar a equilibrar as contas públicas [PEC 26/2026]. É mais uma etapa do ajuste fiscal do governo.\n\nEntre as medidas previstas, estão corte de 30% nos gastos com administração pública e no Fundo Eleitoral, diminuição de R$ 5,7 bilhões em emendas parlamentares, limitação no crescimento de gastos públicos e teto para reajuste de servidores.\n\nToda mudança na Constituição precisa ser votada em dois turnos no Plenário. A segunda etapa da votação está prevista para esta sexta-feira (11/12).\n\nConfira no carrossel alguns dos argumentos apresentados durante o debate.\n\n#camaradosdeputados #ajustefiscal #fundoeleitoral #emendaparlamentar #pec26",
+        "comments": 221,
+        "id": "4049517289946769317",
+        "likes": 179,
+        "mediaAspect": 750,
+        "mediaFingerprint": "e8c0cce2db38d0f450f198ddd44cb05c31f3d1ed81eea2b6d001c060060a1600",
+        "mediaUrl": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/952518898_18361680394174424_7407471930979485677_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA0OTUxNzIzNjc1NDIzOTk3NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuNzIwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzIuSiJ9&_nc_ohc=RmqIOnerLrUQ7kNvwHjKVlV&_nc_oc=AdrybDO9tEoWoPpEG9G2u-piXFbl6R8F5UVSpjybgk_IrfQOvIG8gFdeeBO-n8xX2X8&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=V4s799BUBRR_s86P2Wyffg&_nc_ss=7b70f&_nc_ct=FQQlABUILDwVCBUKJQQAAAA&oh=00_AQWWzWHNqHlyJFdz8tXQa1zN-jszY-YK7QZFvZteqjZxvQ&oe=6B222F7C",
+        "permalink": "https://www.instagram.com/p/DgyxoUbFGel/",
+        "publishedAt": "2026-12-11T03:35:00+00:00",
+        "type": "carousel"
+      },
+      {
         "caption": "Os Direitos Humanos vão muito além do que as pessoas imaginam. Acesso à educação. Direito a julgamento imparcial. Merenda nas escolas.\n\nIsso e muito mais é direito humano. A história dos direitos humanos é de evolução da humanidade. Nasce como oposição a reis tiranos que mandavam adversários para o calabouço ou para guilhotina.\n\nA primeira vitória dos direitos humanos foi permitir a cada pessoa dizer o que pensava sobre qualquer assunto, até dos governantes. A possibilidade ir e vir é outro exemplo do que a gente chama de direitos humanos de primeira geração.\n\nSó que aqueles que os filmes chamam de plebeus viviam na miséria. E eles só queriam o básico: comida, educação e saúde. A pressão social fez os governantes se comprometerem a fornecer estes serviços. Esses foram os direitos humanos de segunda geração.\n\nPor fim, a humanidade aprendeu que atos individuais influenciam a vida de todos. A 2ª Guerra Mundial mostrou que a paz era um direito coletivo. O meio ambiente é outro exemplo. A destruição de florestas e a poluição de oceanos cobra o preço em vidas perdidas por causa de enchentes, secas e furações. Você já percebeu que o Brasil começou a ter tornados? O cuidado com o que é coletivo é chamado de direitos humanos de terceira geração.\n\nEsse percurso histórico mostra um avanço evolutivo. Mas nossas mazelas sociais e econômicas são prova que ainda temos a melhorar como civilização.\n\nE é por isso que a data de hoje, Dia Internacional dos Direitos Humanos, existe. Para lembrar que o caminho de um mundo melhor passa necessariamente por essas garantias.\n\n#direitoshumanos #igualdade #liberdade #fraternindade #camaradosdeputados",
-        "comments": 17,
+        "comments": 28,
         "id": "4049339478504391158",
-        "likes": 53,
+        "likes": 79,
         "mediaAspect": 562,
         "mediaFingerprint": "002000d0d523293325bb254b22ab39bb67cf899e107f29cf49cb486214840000",
-        "mediaUrl": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/946193818_1200523889213563_3438121933978755118_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDA0OTMzOTQ3ODUwNDM5MTE1ODEyMDA1MjM4ODU4ODAyMzA%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=lTv25rd0k8QQ7kNvwF8CQy1&_nc_oc=AdqMd1afAmnq4rONqJfb9CtKroKHou7XR-3dhbhAQ7FWNXLvc7CnHR4NYEXnlyWZOxI&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=6LlCFvAQaoMZ-ZksPKEeDA&_nc_ss=7b70f&_nc_ct=FQQlABUKLDwVCBUMJQQAAAA&oh=00_AQVdsoomYhLDye5eUB-6t6bf8NtG1Zn-cKxX_BBECzxO6Q&oe=6B21386D",
+        "mediaUrl": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/946193818_1200523889213563_3438121933978755118_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDA0OTMzOTQ3ODUwNDM5MTE1ODEyMDA1MjM4ODU4ODAyMzA%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzIuSyJ9&_nc_ohc=lTv25rd0k8QQ7kNvwHTyM90&_nc_oc=AdrehkU1_LmmRcOjJ7k45CBP0X8JmeD7pCGlD195YfOHR2wIqAVbPejnxuztfdEN77E&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=V4s799BUBRR_s86P2Wyffg&_nc_ss=7b70f&_nc_ct=FQQlABUILDwVCBUMJQQAAAA&oh=00_AQXaDJBpMCs3LFyVQRpDLbCSY_T616dRBybRdeXrBxfq9w&oe=6B22196D",
         "permalink": "https://www.instagram.com/p/DgyJM0nOEH2/",
         "publishedAt": "2026-12-10T21:42:30+00:00",
         "type": "video"
       },
       {
         "caption": "🐶🐈 Eles têm direitos, sim, e a proteção animal também passa pela Câmara dos Deputados!\n\nNeste 10 de dezembro, Dia Internacional dos Direitos dos Animais, reunimos alguns dos projetos de lei que buscam fortalecer essa proteção. São propostas em análise na Câmara ou já aprovadas pelos deputados e enviadas ao Senado.\n\nE atenção aos temas: reconhecimento e cadastro de protetores, punição mais rigorosa para casos de violência, incentivo à doação para projetos de proteção animal, combate à crueldade na internet e criação de um canal nacional de denúncias.\n\n▶️ Dê o play e conheça essas propostas!\n\n#camaradosdeputados #direitosdosanimais #causaanimal",
-        "comments": 45,
+        "comments": 52,
         "id": "4049159295583092301",
-        "likes": 447,
+        "likes": 578,
         "mediaAspect": 563,
         "mediaFingerprint": "0100e0400d2029d402e81b6e1a1e025953263627662d673764f671e332e37623",
-        "mediaUrl": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/952214711_18361626739174424_3455223442749789057_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA0OTE1OTI5NTU4MzA5MjMwMTE4MzYxNjI2NzM2MTc0NDI0.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYwMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=IzCijXRVwZIQ7kNvwE4vkQE&_nc_oc=Adoc8GWC_jyX3eBoe1hwIltLnraumZzbJI0Z41pQ5n9hTzOvrJHy7KyqyC4wQyNhAS0&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=6LlCFvAQaoMZ-ZksPKEeDA&_nc_ss=7b70f&_nc_ct=FQQlABUKLDwVCBUMJQQAAAA&oh=00_AQWpFcdbqZouPQwWvDuo5MzjMMhMUcCcWL8QU3erjn5Seg&oe=6B213A8B",
+        "mediaUrl": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/952214711_18361626739174424_3455223442749789057_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA0OTE1OTI5NTU4MzA5MjMwMTE4MzYxNjI2NzM2MTc0NDI0.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYwMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzIuSyJ9&_nc_ohc=IzCijXRVwZIQ7kNvwFKuniK&_nc_oc=Adrnp3KDrwAfrbsq1nKxT-PbFem8Mso7W0lNjZ3QG0yR4czjljEpVlsVoNaH7hw8Fpw&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=V4s799BUBRR_s86P2Wyffg&_nc_ss=7b70f&_nc_ct=FQQlABUILDwVCBUMJQQAAAA&oh=00_AQVVhwE1X2ohYdx2e5XfIVmituL4RloiBH7zobZH74jU1g&oe=6B221B8B",
         "permalink": "https://www.instagram.com/p/DgxgO0MM35N/",
         "publishedAt": "2026-12-10T15:45:35+00:00",
         "type": "video"
-      },
-      {
-        "caption": "O Pacto Nacional Brasil contra o Feminicídio completou 300 dias e a proteção às mulheres aumentou no país!\n\nGoverno do Brasil, Congresso Nacional e Judiciário seguem trabalhando juntos. Já são mais de 66 mil prisões de agressores, entre outros avanços. Confira no carrossel!\n\nPrecisa de orientação sobre direitos ou presenciou uma mulher em perigo? Ligue 180. Em casos de emergência, ligue 190.\n\nGoverno do Brasil. Do lado das mulheres brasileiras 🇧🇷",
-        "comments": 405,
-        "id": "4049016741774541698",
-        "likes": 1901,
-        "mediaAspect": 800,
-        "mediaFingerprint": "e0f0c35c837e82568736817e81bed840e078d4440631a33a1b0a952234a23c6a",
-        "mediaUrl": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/950532985_18660234871030080_4197421121376675984_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA0OTAxNjAwNTM0ODgyODk2Mg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5CMSJ9&_nc_ohc=5B-v8skfIpMQ7kNvwGBgzZx&_nc_oc=AdqyAOnDjLicQ3ltdNiC4oDXWuHLWELZreCGSdBvh7zStUBAKI_L8IRJm9vA8G9Rh1Q&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=6LlCFvAQaoMZ-ZksPKEeDA&_nc_ss=7b70f&_nc_ct=FQQlABUKLDwVCBUCJQQAAAA&oh=00_AQUibFA6F3uYCdXdfRvGs50I5qXT_ZJ4r4m__hmRojCW5Q&oe=6B2147AD",
-        "permalink": "https://www.instagram.com/p/Dgw_0YnFMOC/",
-        "publishedAt": "2026-12-10T11:00:30+00:00",
-        "type": "carousel"
-      },
-      {
-        "caption": "Antes da aprovação pela Câmara do [PL 6155/26], que estabelece medidas para aumentar a arrecadação do governo, os deputados debateram o tema por quase quatro horas no Plenário.\n\nA proposta faz parte da segunda etapa do ajuste fiscal proposto pelo governo.\n\nEntre outras medidas, o texto aprovado cria a Cide-Digital, com alíquota de 5% mensais, a ser cobrada sobre os ganhos das big techs no Brasil; aumenta a tributação sobre o lucro dos bancos; e passa a taxar algumas aplicações financeiras hoje isentas.\n\nUm dos pontos mais polêmicos foi a tentativa de legalização e taxação da venda de cigarros eletrônicos (vape) no país, proibida desde 2009. Isso foi derrubado pelo Plenário.\n\nAgora o projeto segue para o Senado.\n\nArraste para o lado e confira um pouco do que foi dito.",
-        "comments": 72,
-        "id": "4048822083304928084",
-        "likes": 154,
-        "mediaAspect": 750,
-        "mediaFingerprint": "1338337e2b956995489d485d68ed6ccd6ccd49cde9cd696829e029a0d04029e0",
-        "mediaUrl": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/946640529_18361561450174424_7504884004069922719_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA0ODgxOTg1NDI1ODI4MzM3MQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuNzIwLnNkci52aWRlb19kZWZhdWx0X2NvdmVyX2ZyYW1lLkMzLl9KIn0%3D&_nc_ohc=8UjruI_NOFcQ7kNvwHICCw5&_nc_oc=AdozbW6aWjcYZf2L-O7ppOEs1EHoqBQOhfGOv1nixtnE1R80mTZfzbA032Ozv7cG3xo&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=6LlCFvAQaoMZ-ZksPKEeDA&_nc_ss=7b70f&_nc_ct=FQQlABUKLDwVCBUEJQQAAAA&oh=00_AQXAqeLdRvUtPQQ0G9rUunlnYEp4FlNjqfqNT4mwubDgpg&oe=6B2132F1",
-        "permalink": "https://www.instagram.com/p/DgwTjuyJbNU/",
-        "publishedAt": "2026-12-10T04:33:45+00:00",
-        "type": "carousel"
-      },
-      {
-        "caption": "Mais uma etapa do ajuste fiscal passou na Câmara. Desta vez, o projeto aprovado trouxe medidas para aumentar o caixa do governo e bancar educação, saúde e programas sociais [PL 6155/2026].\n\nA previsão é conseguir R$ 17,5 bilhões em 2027 e mais de R$ 74 bilhões em quatro anos.\n\nA arrecadação vai subir porque big techs e algumas aplicações financeiras passarão a pagar imposto. Já bancos terão cobrança aumentada sobre lucro.\n\nEntre outros pontos, a proposta cria a Cide-Digital, com alíquota de 5% mensais, a ser cobrada sobre a receita bruta das grandes empresas de tecnologia em relação a seus ganhos no Brasil.\n\nTambém há uma mudança na forma como o dinheiro do Sistema S é distribuído. Mais conhecido por siglas como Sesi, Sesc e Senac, esse sistema é financiado com descontos nas folhas de pagamento das empresas e indústrias. O governo fica com 3,5% do total arrecadado. Com a aprovação do ajuste fiscal, o percentual dobra e vai para 7%.\n\nHouve a tentativa de incluir a liberação - e taxação - dos cigarros eletrônicos no país, proibidos pela Agência Nacional de Vigilância Sanitária (Anvisa) desde 2009. Mas esse trecho do texto acabou sendo rejeitado pelo Plenário.\n\nEste projeto faz parte de um conjunto de medidas proposto pelo governo, que tem o objetivo de equilibrar as contas públicas.\n\nAgora o projeto segue para o Senado.\n\nAutor: deputado Paulo Pimenta (PT-RS) @pimenta13br\nRelator: deputado Claudio Cajado (PP-BA) @deputadocajado\n\n#camaradosdeputados #ajustefiscal #bigtechs #vape",
-        "comments": 401,
-        "id": "4048800625134309314",
-        "likes": 850,
-        "mediaAspect": 750,
-        "mediaFingerprint": "33901b802d70251032922ae816e749273b2630663bc61b0f2b9f0c8b394f3d29",
-        "mediaUrl": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/945400219_18361557571174424_649016822908802859_n.webp?_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA0ODc5NjE2Nzc5NzYzOTQ2MQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5CZyJ9&_nc_ohc=2-5UZXSI25IQ7kNvwGS2J88&_nc_oc=AdryXl-3GJBdaS-4db2MPBmMUKqVjpKksh9HtLR7PSgrVl_pfl884Y22Y4zwa9AWEL8&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=6LlCFvAQaoMZ-ZksPKEeDA&_nc_ss=7b70f&_nc_ct=FQQlABUKLDwVCBUCJQQAAAA&oh=00_AQX5Bqo8bcS6u84cTvADc1iR3cOII-JnQr9puoPtX5t07A&oe=6B215234",
-        "permalink": "https://www.instagram.com/p/DgwOreTgo_C/",
-        "publishedAt": "2026-12-10T03:51:07+00:00",
-        "type": "carousel"
-      },
-      {
-        "caption": "Informações de saúde que acompanham o paciente, não importa onde ele seja atendido. \n \nUm projeto aprovado na Câmara regulamenta em lei a Rede Nacional de Dados em Saúde (RNDS) para permitir a troca segura de dados entre unidades de saúde públicas e privadas de todo o país [PL 5875/2013]. \n\nCom essa integração, a ideia é que as informações necessárias ao cuidado estejam disponíveis ao longo da vida da pessoa, independentemente do local em que for prestada a assistência. \n\nPara o paciente, o resultado esperado é mais agilidade no atendimento e menos repetição de exames, por exemplo. \n\nO texto aprovado prevê que: \n\n● os sistemas de saúde possam compartilhar informações necessárias ao atendimento; \n\n● o histórico relevante acompanhe o paciente entre diferentes unidades; \n\n● os dados permaneçam nas bases de origem, como hospitais e laboratórios; \n\n● o usuário consulte suas informações por plataformas como o Meu SUS Digital; \n\n● o titular acompanhe quem acessou seus dados e possa revogar, a qualquer momento, as autorizações e os acessos concedidos com base em seu consentimento; \n\n● o acesso siga regras de autenticação, finalidade, segurança e auditoria. \n\nO projeto determina ainda que as plataformas digitais tenham interfaces específicas para profissionais de saúde e gestores. \n\nA utilização de dados da RNDS para pesquisa científica, desenvolvimento tecnológico, inovação, gestão pública, vigilância em saúde, ou mesmo prestação de serviços relacionados à saúde com finalidade pública ou assistencial, terá de seguir os limites da Lei Geral de Proteção de Dados Pessoais (LGPD). \n\nMas atenção: como o texto foi alterado na Câmara, volta ao Senado. Para virar lei, ainda precisa passar pela análise dos senadores e seguir para sanção presidencial. \n\nAcompanhe os debates e as votações sobre temas que mexem com a sua vida aqui pelas nossas redes! \n\nAutor: Senado Federal \nRelatora: deputada Adriana Ventura (Novo-SP) @adriventurasp\n\n#sus #susdigital #saúde #CâmadosDeputados",
-        "comments": 21,
-        "id": "4048620191679632771",
-        "likes": 199,
-        "mediaAspect": 750,
-        "mediaFingerprint": "0240c400e28ccfc2cc52f16471e260f2f3609264c7a686cc8b6c26e329e72183",
-        "mediaUrl": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/941142912_18361538857174424_8708154500278184362_n.webp?_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA0ODYyMDE5MTY3OTYzMjc3MQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5CUiJ9&_nc_ohc=c2R3xPDqvn8Q7kNvwGVxMhX&_nc_oc=AdowKRal9llG1LdeIMOcYnEz3wNouEYJ7S2gOK-OVQafmwdeRD-b9wueFB-aYuKlx3Q&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=6LlCFvAQaoMZ-ZksPKEeDA&_nc_ss=7b70f&_nc_ct=FQQlABUKLDwVCBUCJQQAAAA&oh=00_AQVt8WmwD2jbam6slIVTAYvl8dPup-aTTVOcyNaJWx7cSg&oe=6B2125B2",
-        "permalink": "https://www.instagram.com/p/Dgvlp0jidWD/",
-        "publishedAt": "2026-12-09T21:52:43+00:00",
-        "type": "image"
       }
     ],
-    "publicCheckedAt": "2026-12-11T03:24:10.857871+00:00",
-    "publicCountChangedAt": "2026-12-11T03:24:10.857871+00:00",
-    "publicFollowers": 408046,
+    "publicCheckedAt": "2026-12-11T20:11:52.021010+00:00",
+    "publicCountChangedAt": "2026-12-11T20:11:52.021010+00:00",
+    "publicFollowers": 408839,
     "source": "embed_observed"
   },
   "kwai": {
@@ -318,33 +333,33 @@
         "id": "5206874230866869712",
         "mediaAspect": 562,
         "mediaFingerprint": "00000000000100005db740754119071140772139721933f90000001100000000",
-        "mediaUrl": "https://p15-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzExLzAzL0JNakF5TmpFeU1URXdNek0yTWpCZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGM0TXpjM01EQTRObDh5WHpNPV9vdXVfQjMyNGYwYzNkYjM4Y2ExM2I4NTFmNTQ3NGI2NmY3MTI5LndlYnA.webp",
+        "mediaUrl": "https://p16-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzExLzAzL0JNakF5TmpFeU1URXdNek0yTWpCZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGM0TXpjM01EQTRObDh5WHpNPV9vdXVfQjMyNGYwYzNkYjM4Y2ExM2I4NTFmNTQ3NGI2NmY3MTI5LndlYnA.webp",
         "permalink": "https://www.kwai.com/@camaradosdeputados/video/5206874230866869712",
         "publishedAt": "2026-12-10T19:38:49+00:00",
         "type": "video",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/11/03/BMjAyNjEyMTEwMzM2MjBfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc4Mzc3MDA4Nl8yXzM=_b_B9913c5bd58636543f39b62bb89ef8f3f.mp4?tag=1-1796960203-s-0-j1a80eeheh-0b4e02fe5fb53b29"
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/11/03/BMjAyNjEyMTEwMzM2MjBfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc4Mzc3MDA4Nl8yXzM=_b_B9913c5bd58636543f39b62bb89ef8f3f.mp4?tag=1-1797019916-s-0-prwn7o5f0x-dc02781682168e71"
       },
       {
         "caption": "Os bichinhos também têm direitos, viu? Se liga nesses 5 projetos aqui da Câmara pra proteger os animais! #camaradosdeputados #direitosdosanimais #causaanimal",
         "id": "5209688979627239523",
         "mediaAspect": 562,
         "mediaFingerprint": "9c00cc04c856c89e80c0b16165502730c7204602c0d2ce4a8d0a1650464e4490",
-        "mediaUrl": "https://p16-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzEwLzIzL0JNakF5TmpFeU1UQXlNekF5TXpoZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGM0TWpnMk5qSTJNMTh5WHpNPV9vdXVfQjllMTA1OTE0MTA5Mzc2NTVmNTJiMzM3ZTQ2YjRmZWRmLndlYnA.webp",
+        "mediaUrl": "https://p15-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzEwLzIzL0JNakF5TmpFeU1UQXlNekF5TXpoZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGM0TWpnMk5qSTJNMTh5WHpNPV9vdXVfQjllMTA1OTE0MTA5Mzc2NTVmNTJiMzM3ZTQ2YjRmZWRmLndlYnA.webp",
         "permalink": "https://www.kwai.com/@camaradosdeputados/video/5209688979627239523",
         "publishedAt": "2026-12-10T15:14:33+00:00",
         "type": "video",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/10/23/BMjAyNjEyMTAyMzAyMzhfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc4Mjg2NjI2M18yXzM=_b_B2f677943f06feff5bf41276972a9e4dc.mp4?tag=1-1796960203-s-0-3xhzdlprhj-6266272e8e967030"
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/10/23/BMjAyNjEyMTAyMzAyMzhfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc4Mjg2NjI2M18yXzM=_b_B2f677943f06feff5bf41276972a9e4dc.mp4?tag=1-1797019916-s-0-mda1ljzh4a-d5405d4e8d53025d"
       },
       {
         "caption": "A escala 5x2 começa a valer no próximo dia 16 de dezembro! Mas você sabia que os dois dias de folga não precisam necessariamente ser consecutivos? Entenda no vídeo. #camaradosdeputados #escala5x2 #trabalho",
         "id": "5202370632507566356",
         "mediaAspect": 562,
         "mediaFingerprint": "c66dc38fc24a9a7798e7cb3ad876e9ccd98df15eb7facd9e4abcb29134183400",
-        "mediaUrl": "https://p16-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzEwLzAxL0JNakF5TmpFeU1UQXdNVEUxTXpWZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGMzT1RFME1qYzFPRjh5WHpNPV9vdXVfQmJiNDE5MmI1NzQzZDQyMGE5YWUzOGVlNjc4Mzk5YWM3LndlYnA.webp",
+        "mediaUrl": "https://p15-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzEwLzAxL0JNakF5TmpFeU1UQXdNVEUxTXpWZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGMzT1RFME1qYzFPRjh5WHpNPV9vdXVfQmJiNDE5MmI1NzQzZDQyMGE5YWUzOGVlNjc4Mzk5YWM3LndlYnA.webp",
         "permalink": "https://www.kwai.com/@camaradosdeputados/video/5202370632507566356",
         "publishedAt": "2026-12-09T17:22:41+00:00",
         "type": "video",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/10/01/BMjAyNjEyMTAwMTE1MzVfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc3OTE0Mjc1OF8yXzM=_b_Bb72c8a957618f5b4ad25275118b0bef2.mp4?tag=1-1796960203-s-0-vc08oji79y-7c0f924fe8baf280"
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/10/01/BMjAyNjEyMTAwMTE1MzVfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc3OTE0Mjc1OF8yXzM=_b_Bb72c8a957618f5b4ad25275118b0bef2.mp4?tag=1-1797019916-s-0-srkifuninr-724d1cbb208434e7"
       },
       {
         "caption": "A proposta que reduz a maioridade penal de 18 para 16 anos foi aprovada na comissão especial. Confira o que disse o deputado Tadeu Veneri (PT-PR). #camaradosdeputados #maioridadepenal #maioridade",
@@ -355,37 +370,51 @@
         "permalink": "https://www.kwai.com/@camaradosdeputados/video/5214474054443466955",
         "publishedAt": "2026-12-09T15:41:58+00:00",
         "type": "video",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/09/23/BMjAyNjEyMDkyMzM3MTNfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc3ODc5Nzk0MF8yXzM=_b_B48fbe198795a4294a9e1869e588b2082.mp4?tag=1-1796960203-s-0-5asgw1iyqb-3db9107d40399238"
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/09/23/BMjAyNjEyMDkyMzM3MTNfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc3ODc5Nzk0MF8yXzM=_b_B48fbe198795a4294a9e1869e588b2082.mp4?tag=1-1797019916-s-0-cxp6ztg5tk-7781e53e170c0db9"
       },
       {
         "caption": "A proposta que reduz a maioridade penal de 18 para 16 anos foi aprovada na comissão especial criada para analisar o tema e já está pronta para votação no Plenário da Câmara [PEC 32/2015]. Confira o que disse o relator da comissão, Dep. Mendonça Filho (PL-PE). #camaradosdeputados #maioridadepenal #maioridade",
         "id": "5201526205530679241",
         "mediaAspect": 562,
         "mediaFingerprint": "00000004c11028ee2e368c7088f20873061fcc2fb57134e32edc396802000000",
-        "mediaUrl": "https://ak-br-pic.kwai.net/upic/2026/12/09/23/BMjAyNjEyMDkyMzI4NDNfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc3ODc2NDM0NV8yXzM=_oscn2_B9909fe38ca5c6de21d8124ea2662fc4c.webp",
+        "mediaUrl": "https://aws-br-pic.kwai.net/upic/2026/12/09/23/BMjAyNjEyMDkyMzI4NDNfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc3ODc2NDM0NV8yXzM=_oscn2_B9909fe38ca5c6de21d8124ea2662fc4c.webp",
         "permalink": "https://www.kwai.com/@camaradosdeputados/video/5201526205530679241",
         "publishedAt": "2026-12-09T15:33:41+00:00",
         "type": "video",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/09/23/BMjAyNjEyMDkyMzI4NDNfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc3ODc2NDM0NV8yXzM=_b_Bc95121b0932a9806c2033873310d653b.mp4?tag=1-1796960203-s-0-jjms1snjnp-6bed0ae5c9a886a7"
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/09/23/BMjAyNjEyMDkyMzI4NDNfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc3ODc2NDM0NV8yXzM=_b_Bc95121b0932a9806c2033873310d653b.mp4?tag=1-1797019916-s-0-j57wq7nj5m-deee5f88afe3a85c"
       },
       {
         "caption": "#CopadoMundoFeminina será no Brasil e teve um tempo em que mulher era proibida de jogar futebol, sabia? Foi graças a uma comissão mista da Câmara e do Senado que elas puderam voltar a jogar. Vem conhecer essa história. #camaradosdeputados #futebolfeminino",
         "id": "5213911106634866221",
         "mediaAspect": 562,
         "mediaFingerprint": "9139a74b94f3c4124f59299835ccf1a5e61b03331333136c536391899303b043",
-        "mediaUrl": "https://p15-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzA5LzA0L0JNakF5TmpFeU1Ea3dOREk1TWpGZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGMzTlRRNE9EWTNPRjh5WHpNPV9vdXVfQjE4ZGNlZDhkYTE1NmU5Zjg2ZmVkZmJjNDRlZThhYTQ4LndlYnA.webp",
+        "mediaUrl": "https://p16-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzA5LzA0L0JNakF5TmpFeU1Ea3dOREk1TWpGZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGMzTlRRNE9EWTNPRjh5WHpNPV9vdXVfQjE4ZGNlZDhkYTE1NmU5Zjg2ZmVkZmJjNDRlZThhYTQ4LndlYnA.webp",
         "permalink": "https://www.kwai.com/@camaradosdeputados/video/5213911106634866221",
         "publishedAt": "2026-12-08T20:43:13+00:00",
         "type": "video",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/09/04/BMjAyNjEyMDkwNDI5MjFfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc3NTQ4ODY3OF8yXzM=_b_B1764f339a09f500a1d45c539779ad990.mp4?tag=1-1796960203-s-0-1eshnqjibx-29d0798a737d468c"
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/09/04/BMjAyNjEyMDkwNDI5MjFfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc3NTQ4ODY3OF8yXzM=_b_B1764f339a09f500a1d45c539779ad990.mp4?tag=1-1797019916-s-0-drvkwvxwhn-a0f1930800106897"
       }
     ],
     "postsLimited": false,
-    "postsObservedAt": "2026-12-11T03:36:42.500730+00:00"
+    "postsObservedAt": "2026-12-11T20:11:55.401257+00:00"
   },
   "linkedin": {
-    "observedAt": "2026-12-11T03:36:42.500730+00:00",
+    "observedAt": "2026-12-11T20:11:55.401257+00:00",
     "posts": [
+      {
+        "caption": "A escala 5x2 começa a valer no dia 16 de dezembro! Mas você sabia que os dois dias de folga não precisam necessariamente ser consecutivos? \n\nA jornada semanal de trabalho passa de 44 para 42 horas, com direito a dois dias de repouso remunerado, sem redução salarial. \n\nMas como ficam as horas extras? E quem trabalha aos domingos? O que muda para quem trabalha na escala 12x36? E se a empresa não cumprir as novas regras? \n\nRecebemos mais de dois mil comentários nas nossas redes sociais e convidamos o consultor legislativo Thiago Laporte para esclarecer as principais dúvidas de vocês sobre o fim da escala 6x1. \n\nConfira o episódio completo do Me Conta+ no YouTube da Câmara dos Deputados!",
+        "id": "7537124219847938048",
+        "mediaAspect": 750,
+        "mediaFingerprint": "4e47ce777699d59bc60e6d1a3d3647244f39c84cd800144c345c2a3a39442810",
+        "mediaUrl": "https://media.licdn.com/dms/image/v2/D4D05AQH3LTuG1suFpg/videocover-high/B4DaJhLIvhH8BM-/0/1796926644486?e=2147483647&v=beta&t=WeoAK6yOxTJl_-9iuG_Jjak6vIPNux9IH0CATYPuvj4",
+        "mediaUrls": [
+          "https://media.licdn.com/dms/image/v2/D4D05AQH3LTuG1suFpg/videocover-high/B4DaJhLIvhH8BM-/0/1796926644486?e=2147483647&v=beta&t=WeoAK6yOxTJl_-9iuG_Jjak6vIPNux9IH0CATYPuvj4"
+        ],
+        "permalink": "https://pt.linkedin.com/posts/camaradosdeputados_a-escala-5x2-come%C3%A7a-a-valer-no-dia-16-de-activity-7537124219847938048-RA6a",
+        "publishedAt": "2026-12-11T12:00:47.007000+00:00",
+        "type": "video",
+        "videoUrl": "https://dms.licdn.com/playlist/vid/v2/D4D05AQH3LTuG1suFpg/mp4-640p-30fp-crf28/B4DaJhLIvhH8B4-/0/1796926649860?e=2147483647&v=beta&t=8wCosBeOTCGkFsbnNfMDKyieqbFxQLWs5tdXuZ5qTOo"
+      },
       {
         "caption": "O que os documentos do Parlamento revelam sobre 200 anos da história do Brasil?\n\nA publicação 200 anos de Brasil: o Arquivo da Câmara dos Deputados como fonte para a história, da Edições Câmara, convida o leitor a descobrir diferentes momentos da trajetória nacional a partir de documentos preservados no Arquivo Histórico da Casa.\n\nOrganizada por Debora Bithiah de Azevedo, Marcio Nuno Rabat, Renato Gilioli, Thiago Almeida Rodrigues Borges e Vânia Lucia Alheiro Rosa, a obra reúne 16 estudos que exploram fontes históricas e revelam personagens, debates e transformações da sociedade brasileira.\n\nEntre os registros estão petições de pessoas escravizadas e libertas que recorreram ao Parlamento para reivindicar liberdade e direitos, trazendo à tona histórias que ajudam a compreender a formação do país.\n\nMais do que celebrar o bicentenário da Câmara dos Deputados, o livro valoriza a memória documental como fonte de conhecimento, pesquisa e reflexão sobre a democracia brasileira.\n\n📚 Conheça a obra e descubra como os registros do Parlamento ajudam a contar a história do Brasil.\n\nBaixe gratuitamente a versão digital na Biblioteca Digital da Câmara: https://lnkd.in/dY_m7vH8",
         "id": "7536761968767000576",
@@ -503,29 +532,14 @@
         "publishedAt": "2026-11-30T12:10:58.782000+00:00",
         "type": "image",
         "videoUrl": null
-      },
-      {
-        "caption": "🏛️ Voto distrital misto: como funcionariam os dois votos?\n\nUma das propostas em discussão no Congresso prevê que o eleitor tenha dois votos para escolher seus representantes na Câmara dos Deputados: um para um candidato de sua região e outro para uma lista de candidatos apresentada por um partido.\n\nNo Bora Entender, programa da TV Câmara, o consultor legislativo Clay Teles explica que, no modelo aprovado pelo Senado, os estados seriam divididos em distritos correspondentes à metade das vagas em disputa. A outra parte seria preenchida a partir das listas partidárias, respeitando a lógica proporcional do sistema.\n\nA proposta busca combinar a representação regional com a representação dos partidos, permitindo que o eleitor escolha tanto alguém ligado à sua localidade quanto uma legenda com a qual se identifica.\n\nParticiparam desta edição:\n➡️ Robert Carlos Pontes, consultor legislativo da Câmara dos Deputados em Direito Constitucional e Eleitoral\n➡️ Clay Souza e Teles, consultor legislativo do Senado Federal em Direito Constitucional e Eleitoral\n➡️ Arlindo Fernandes, consultor legislativo do Senado Federal em Direito Constitucional e Eleitoral\n\n👉 Você prefere votar em um candidato da sua região ou em alguém que defenda causas com as quais você se identifica?\n\nAssista ou ouça o programa completo nos nossos canais!\n📺 cd.leg.br/youtube\n📺 camara.leg.br/tv",
-        "id": "7532051818630115328",
-        "mediaAspect": 562,
-        "mediaFingerprint": "8b032e9910dc80cc608d091b0f5222a322434e46c48cb19ad9361239166a24d7",
-        "mediaUrl": "https://media.licdn.com/dms/image/v2/D4D05AQExNT1UbCs-Yg/videocover-high/B4DaIPhwKQIcBM-/0/1795556843794?e=2147483647&v=beta&t=mD-9v_amGGqLsnILNC-ra7zcSusZRJOl16VUoBo9sxE",
-        "mediaUrls": [
-          "https://media.licdn.com/dms/image/v2/D4D05AQExNT1UbCs-Yg/videocover-high/B4DaIPhwKQIcBM-/0/1795556843794?e=2147483647&v=beta&t=mD-9v_amGGqLsnILNC-ra7zcSusZRJOl16VUoBo9sxE"
-        ],
-        "permalink": "https://pt.linkedin.com/posts/camaradosdeputados_voto-distrital-misto-como-funcionariam-activity-7532051818630115328-zMLd",
-        "publishedAt": "2026-11-27T12:04:52.316000+00:00",
-        "type": "video",
-        "videoUrl": "https://dms.licdn.com/playlist/vid/v2/D4D05AQExNT1UbCs-Yg/mp4-640p-30fp-crf28/B4DaIPhwKQIcB4-/0/1795556848489?e=2147483647&v=beta&t=T0gidf15VsqHWJMo-eYBmfsAq51EHzz4BghytFld2ug"
       }
     ],
     "postsLimited": false,
-    "postsObservedAt": "2026-12-11T03:36:42.500730+00:00"
+    "postsObservedAt": "2026-12-11T20:11:55.401257+00:00"
   },
   "pinterest": null,
   "postErrors": {
     "pinterest": "public_posts_unavailable:pinterest_public_posts_unavailable",
-    "threads": "public_posts_unavailable:HTTPError",
     "x": "timeline_unavailable_original_links_only"
   },
   "telegram": {
@@ -596,6 +610,26 @@
   "threads": {
     "posts": [
       {
+        "caption": "Começou sessão do Plenário desta sexta-feira (11/12). A criação de medidas para  incentivar uso de tecnologia na solução de problemas sociais será votada diretamente no Plenário [PL 5294/2025]. Acompanhe: https://youtube.com/live/0ZyGx-5BEsE?feature=share",
+        "id": "4049823860895698330",
+        "mediaUrl": null,
+        "mediaUrls": [],
+        "permalink": "https://www.threads.com/@camaradosdeputados/post/Dgz3Vg3ls2a",
+        "publishedAt": "2026-12-11T13:44:07+00:00",
+        "type": "text",
+        "videoUrl": null
+      },
+      {
+        "caption": "Acompanhe a homenagem aos 40 anos da Associação dos Profissionais dos Correios.  Fundada em 1986, a entidade reúne mais de 22 mil associados em todo o território nacional entre dirigentes, especialistas e quadros técnicos: https://youtube.com/live/BuEKvlJOE8M?feature=share",
+        "id": "4049782768443758340",
+        "mediaUrl": null,
+        "mediaUrls": [],
+        "permalink": "https://www.threads.com/@camaradosdeputados/post/Dgzt_iilpcE",
+        "publishedAt": "2026-12-11T12:22:28+00:00",
+        "type": "text",
+        "videoUrl": null
+      },
+      {
         "caption": "Começou a sessão do Plenário de hoje (10). No momento, os deputados realizam discursos: https://www.youtube.com/watch?v=7JjlV2NwZfM",
         "id": "4049315239057318521",
         "mediaUrl": null,
@@ -614,47 +648,63 @@
         "publishedAt": "2026-12-10T18:22:36+00:00",
         "type": "text",
         "videoUrl": null
-      },
-      {
-        "caption": "Celebrado anualmente no segundo domingo de dezembro, Dia da Bíblia é homenageado na Câmara. Assista ao vivo: https://www.youtube.com/watch?v=pDFILTjkb1Q",
-        "id": "4049209019575177523",
-        "mediaUrl": null,
-        "mediaUrls": [],
-        "permalink": "https://www.threads.com/@camaradosdeputados/post/DgxriZRFhEz",
-        "publishedAt": "2026-12-10T17:22:32+00:00",
-        "type": "text",
-        "videoUrl": null
-      },
-      {
-        "caption": "Resultado do diálogo e do entendimento entre parlamentares. Foi assim que o presidente @hugomottapb destacou a aprovação da proposta de ajuste fiscal do governo na Câmara que pretende contribuir para a estabilidade econômica do país [PL 6155/2026]: https://cd.leg.br/jjDtCoeaGo",
-        "id": "4049134959818321055",
-        "mediaAspect": 1624,
-        "mediaFingerprint": "787178f16ce660e319e588752937a127c46b8edf5a935d234c225c6364676467",
-        "mediaUrl": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/948743477_17996893341119126_3482782516777681566_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA0OTEzNDk1OTgxODMyMTA1NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNzY4LnNkci5yZWd1bGFyX3Bob3RvLkMzLl8wIn0%3D&_nc_ohc=vK99CDIIVZcQ7kNvwEC1Fz6&_nc_oc=AdpL7u9JwmzKJ4CAfecJfZwGWyPVLmjRpHYRAhvL9IfdqroIOwpS2qU6pG8PqRk-c5w&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=RIVmu8W0VPHCUFHLfMCWuQ&_nc_ss=7b30f&_nc_ct=FQQlABUKLDwVCBUCJQQAAAA&oh=00_AQV1x5xfN0izcfRVsea_P6MsFpHyFWDunChPY7P7zdji1g&oe=6B215A4F",
-        "mediaUrls": [
-          "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/948743477_17996893341119126_3482782516777681566_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA0OTEzNDk1OTgxODMyMTA1NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNzY4LnNkci5yZWd1bGFyX3Bob3RvLkMzLl8wIn0%3D&_nc_ohc=vK99CDIIVZcQ7kNvwEC1Fz6&_nc_oc=AdpL7u9JwmzKJ4CAfecJfZwGWyPVLmjRpHYRAhvL9IfdqroIOwpS2qU6pG8PqRk-c5w&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=RIVmu8W0VPHCUFHLfMCWuQ&_nc_ss=7b30f&_nc_ct=FQQlABUKLDwVCBUCJQQAAAA&oh=00_AQV1x5xfN0izcfRVsea_P6MsFpHyFWDunChPY7P7zdji1g&oe=6B215A4F"
-        ],
-        "permalink": "https://www.threads.com/@camaradosdeputados/post/Dgxasrvliyf",
-        "publishedAt": "2026-12-10T14:55:23+00:00",
-        "type": "image",
-        "videoUrl": null
       }
     ],
     "postsLimited": false,
-    "postsObservedAt": "2026-12-11T03:24:14.828505+00:00"
+    "postsObservedAt": "2026-12-11T20:11:55.401257+00:00"
   },
   "tiktok": {
     "change24h": null,
-    "followers": 153500,
+    "followers": 153800,
     "handle": "@camaradosdeputados",
-    "observedAt": "2026-12-11T03:36:38.455896+00:00",
+    "observedAt": "2026-12-11T20:11:52.021010+00:00",
     "posts": [
+      {
+        "caption": "O retorno do financiamento privado de campanhas eleitorais foi aprovado na Câmara dos Deputados. O Plenário da Casa também retirou o trecho da proposta de emenda à Constituição do ajuste fiscal [PEC 26/2026] que determinava um limite para doação de empresas para as campanhas. Aprovado no Senado, o texto enviado à Câmara previa que, nas doações de pessoas jurídicas, o limite global corresponderia a 30% do valor do Fundo Especial de Financiamento de Campanha em 2026, corrigido pela inflação. Com a mudança aprovada pelos deputados, fica permitido o financiamento de campanhas por meio de doações privadas sem especificar limites na Constituição. A PEC foi aprovada em dois turnos de votação na Câmara e no Senado e segue para a promulgação em sessão do Congresso Nacional. Veja como foi o debate no plenário sobre o tema. #pec26 #ajustefiscal #financiamentoprivadodecampanha #camaradosdeputados ",
+        "id": "7718108885441056006",
+        "mediaAspect": 562,
+        "mediaFingerprint": "0882c4340acb28c7bcca90e949ef89e61901c943e075179615c0c9e201000000",
+        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ocYXPVZIAzJis7w3EOBLxUadiDZmcIArBI9BB~tplv-tiktokx-origin.image?dr=9636&x-expires=1797192000&x-signature=ooLmXZ6eAMSbbs0OKpceagvvyXA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7718108885441056006",
+        "publishedAt": null,
+        "type": "video"
+      },
+      {
+        "caption": "O retorno do financiamento privado de campanhas eleitorais foi aprovado na Câmara dos Deputados. O Plenário da Casa também retirou o trecho da proposta de emenda à Constituição do ajuste fiscal [PEC 26/2026] que determinava um limite para doação de empresas para as campanhas. Aprovado no Senado, o texto enviado à Câmara previa que, nas doações de pessoas jurídicas, o limite global corresponderia a 30% do valor do Fundo Especial de Financiamento de Campanha em 2026, corrigido pela inflação. Com a mudança aprovada pelos deputados, fica permitido o financiamento de campanhas por meio de doações privadas sem especificar limites na Constituição. A PEC foi aprovada em dois turnos de votação na Câmara e no Senado e segue para a promulgação em sessão do Congresso Nacional. Veja como foi o debate no plenário sobre o tema. #pec26 #ajustefiscal #financiamentoprivadodecampanha #camaradosdeputados ",
+        "id": "7718108789957807378",
+        "mediaAspect": 562,
+        "mediaFingerprint": "0882c4340acb28c771a351bb5339531b5317563d563931463348c9e001000000",
+        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o0xhIBjWIAuKiqAC8AOisz227IMIwSid1cAl9f~tplv-tiktokx-origin.image?dr=9636&x-expires=1797192000&x-signature=Q%2F2lSpjpbrOhqEmb0gdXin6ZEW8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7718108789957807378",
+        "publishedAt": null,
+        "type": "video"
+      },
+      {
+        "caption": "O retorno do financiamento privado de campanhas eleitorais foi aprovado na Câmara dos Deputados. O Plenário da Casa também retirou o trecho da proposta de emenda à Constituição do ajuste fiscal [PEC 26/2026] que determinava um limite para doação de empresas para as campanhas. Aprovado no Senado, o texto enviado à Câmara previa que, nas doações de pessoas jurídicas, o limite global corresponderia a 30% do valor do Fundo Especial de Financiamento de Campanha em 2026, corrigido pela inflação. Com a mudança aprovada pelos deputados, fica permitido o financiamento de campanhas por meio de doações privadas sem especificar limites na Constituição. A PEC foi aprovada em dois turnos de votação na Câmara e no Senado e segue para a promulgação em sessão do Congresso Nacional. Veja como foi o debate no plenário sobre o tema. #pec26 #ajustefiscal #financiamentoprivadodecampanha #camaradosdeputados ",
+        "id": "7718108620403117318",
+        "mediaAspect": 562,
+        "mediaFingerprint": "0882c4300acb28c72d147cddf066833c4e6e8cf688f207452d68c9c200000000",
+        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oUSc0G1iETIQBIyIVAi1AOABwOugHAWvfhjCZ2~tplv-tiktokx-origin.image?dr=9636&x-expires=1797192000&x-signature=r6s26LC7%2F%2F5knXxxoFAzBc%2BbEKM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7718108620403117318",
+        "publishedAt": null,
+        "type": "video"
+      },
+      {
+        "caption": "O retorno do financiamento privado de campanhas eleitorais foi aprovado na Câmara dos Deputados. O Plenário da Casa também retirou o trecho da proposta de emenda à Constituição do ajuste fiscal [PEC 26/2026] que determinava um limite para doação de empresas para as campanhas. Aprovado no Senado, o texto enviado à Câmara previa que, nas doações de pessoas jurídicas, o limite global corresponderia a 30% do valor do Fundo Especial de Financiamento de Campanha em 2026, corrigido pela inflação. Com a mudança aprovada pelos deputados, fica permitido o financiamento de campanhas por meio de doações privadas sem especificar limites na Constituição. A PEC foi aprovada em dois turnos de votação na Câmara e no Senado e segue para a promulgação em sessão do Congresso Nacional. Veja como foi o debate no plenário sobre o tema. #pec26 #ajustefiscal #financiamentoprivadodecampanha #camaradosdeputados ",
+        "id": "7718108508004109574",
+        "mediaAspect": 562,
+        "mediaFingerprint": "0882c4300acb28c73335b315a1958cb598dd10c73793c0cc2862c1e000000000",
+        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ocYiwOHtIy2Cu4jArczBfApIwjAiBAhwARg1Iy~tplv-tiktokx-origin.image?dr=9636&x-expires=1797192000&x-signature=wb0bCIDD4BM3n5nGAwLDJVXe7q0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7718108508004109574",
+        "publishedAt": null,
+        "type": "video"
+      },
       {
         "caption": "Direitos Humanos para quê? E de onde saiu isso?  No Dia Internacional dos Direitos Humanos (10/12) a gente resume para você um pouco de história e mostra que o caminho de um mundo melhor passa necessariamente por essas garantias.  #direitoshumanos  #igualdade #liberdade  #fraternidade #camaradosdeputados ",
         "id": "7717795968225119494",
         "mediaAspect": 562,
         "mediaFingerprint": "88d91f4163c6d39f970f65cf4b13990f1d441ab07078f0d070e3353336133699",
-        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oAHjiXHEiC8RTAbBYEAB7MapsBIHPlIxYIqdx~tplv-tiktokx-origin.image?dr=9636&x-expires=1797130800&x-signature=jEhLKX5yigCTMCTLBWeJ5g%2FEUn8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oAHjiXHEiC8RTAbBYEAB7MapsBIHPlIxYIqdx~tplv-tiktokx-origin.image?dr=9636&x-expires=1797192000&x-signature=BbzTlFNaocI3TIb9K1TyL88Hns8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7717795968225119494",
         "publishedAt": null,
         "type": "video"
@@ -664,7 +714,7 @@
         "id": "7717764646102387969",
         "mediaAspect": 562,
         "mediaFingerprint": "00000000000100005db76075491903114877203964212c010000000100000000",
-        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o8f0EBAFzIqpwRAgmDEGEFIwU8AyDfKBci2rXb~tplv-tiktokx-origin.image?dr=9636&x-expires=1797130800&x-signature=sYe%2FcJ90vOIr44dAtXR1iIgi5q4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o8f0EBAFzIqpwRAgmDEGEFIwU8AyDfKBci2rXb~tplv-tiktokx-origin.image?dr=9636&x-expires=1797192000&x-signature=BNkteW83%2FPXbMqBJKqVIIp0KsM0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7717764646102387969",
         "publishedAt": null,
         "type": "video"
@@ -674,7 +724,7 @@
         "id": "7717690805850262790",
         "mediaAspect": 562,
         "mediaFingerprint": "493ce8b874fac0b8031e1a6081810d9373e1e7b01e60b658545c244c6060d224",
-        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/osBlRZDvGwrf5PSraf64cMYEBZgFIEr0BIgAvO~tplv-tiktokx-origin.image?dr=9636&x-expires=1797130800&x-signature=luGChzoK6V5fUh2NRaz5fjQGbgk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/osBlRZDvGwrf5PSraf64cMYEBZgFIEr0BIgAvO~tplv-tiktokx-origin.image?dr=9636&x-expires=1797192000&x-signature=5Q8C7rinWRBkc24Sx1Frg3iGfFQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7717690805850262790",
         "publishedAt": null,
         "type": "video"
@@ -684,7 +734,7 @@
         "id": "7717353974352989446",
         "mediaAspect": 562,
         "mediaFingerprint": "c62dc2cfc26a9a739a76cb3a9b76d1c4d98df15db7facd9e4abdb280b4183400",
-        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o4iZ8n8NpXvEExPim8Kc9bYjBBIaAi9MTBRAI~tplv-tiktokx-origin.image?dr=9636&x-expires=1797130800&x-signature=5jrrNDhIUJX%2ByL9jOaRW%2Fj%2BduCE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o4iZ8n8NpXvEExPim8Kc9bYjBBIaAi9MTBRAI~tplv-tiktokx-origin.image?dr=9636&x-expires=1797192000&x-signature=F85AKuzF66HT%2BJylE2qW3x37S%2Fc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7717353974352989446",
         "publishedAt": null,
         "type": "video"
@@ -694,7 +744,7 @@
         "id": "7717328657630514433",
         "mediaAspect": 562,
         "mediaFingerprint": "00000004c11128ee28e7d0f972d912b499611b6e3b66936529eed1600a000000",
-        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oMABCzvy7JrQfBtTmwDXgQOJcG6REWFgjeZEs8~tplv-tiktokx-origin.image?dr=9636&x-expires=1797130800&x-signature=n2SL5%2F%2FICXDLjN2GeSQGx%2Bz9jlw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oMABCzvy7JrQfBtTmwDXgQOJcG6REWFgjeZEs8~tplv-tiktokx-origin.image?dr=9636&x-expires=1797192000&x-signature=7draojBcaf69dHZtqo8RXukxRVA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7717328657630514433",
         "publishedAt": null,
         "type": "video"
@@ -704,54 +754,14 @@
         "id": "7717326478647594292",
         "mediaAspect": 562,
         "mediaFingerprint": "00000004c11128ee2e36843388628d328c9ec26dc964c1892ede896902000000",
-        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o8D5ZAesXcB3KEIrYGFfBBgaTcyROZI0RTD1EQ~tplv-tiktokx-origin.image?dr=9636&x-expires=1797130800&x-signature=sK2QVLuNfEcubDvFOkqqvfvOQ%2Bs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o8D5ZAesXcB3KEIrYGFfBBgaTcyROZI0RTD1EQ~tplv-tiktokx-origin.image?dr=9636&x-expires=1797192000&x-signature=FsWpIZgWOZkGe7wJIlA2kRJGARo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7717326478647594292",
-        "publishedAt": null,
-        "type": "video"
-      },
-      {
-        "caption": "#copadomundofeminina será no Brasil e teve um tempo em que mulher era proibida de jogar futebol, sabia? Foi graças a uma comissão mista da Câmara e do Senado que elas puderam voltar a jogar. Vem conhecer essa história.  #camaradosdeputados  #futebolfeminino ",
-        "id": "7717032038355848466",
-        "mediaAspect": 562,
-        "mediaFingerprint": "9139a74b94e3c5324f192b19358cf189f19b01323232166c56639589b303b343",
-        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ogAABEBrcEMCcRxIgjYfBFaGQDy0OGIvdpfbQg~tplv-tiktokx-origin.image?dr=9636&x-expires=1797130800&x-signature=jgLZp%2FYAsk2wTHiKXsHXO3jHEKA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-        "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7717032038355848466",
-        "publishedAt": null,
-        "type": "video"
-      },
-      {
-        "caption": "Algumas coisas sobre a Câmara que talvez você ainda não saiba. E com bichinhos fofinhos, porque a gente gosta!                                         #camaradosdeputados #congressonacional  #politica #animaisfofinhos  #trend ",
-        "id": "7717000161569885441",
-        "mediaAspect": 749,
-        "mediaFingerprint": "d501bb075a0b3410b7323f2339a32973279327830f077b23f9716fe06782778e",
-        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-i-photomode-sg/241d67adf0ec479baeec167bf64a4477~tplv-photomode-image.jpeg?dr=9616&x-expires=1797130800&x-signature=VhnURuufKKWOaAP4F%2F2Tyc2qCWc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
-        "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7717000161569885441",
-        "publishedAt": null,
-        "type": "video"
-      },
-      {
-        "caption": "A escala 5x2 começa a valer no dia 16 de dezembro!  A jornada semanal passa de 44 para 42 horas, sem redução salarial. Mas as duas folgas precisam ser consecutivas? No Me Conta+, o consultor legislativo Thiago Laporte responde às dúvidas enviadas por vocês sobre as novas regras. Confira! #escala5x2 #reducaojornadadetrabalho",
-        "id": "7716945801284603188",
-        "mediaAspect": 1778,
-        "mediaFingerprint": "0000000000000000000000000000000000000000000000000000000000000000",
-        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/og1NuIYOOAhIAAiK7AnIpVuADjBuwGfUanGBiz~tplv-tiktokx-origin.image?dr=9636&x-expires=1797130800&x-signature=dFIgBEBmWBaU0yMXDzTaz8H1Xlk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-        "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7716945801284603188",
-        "publishedAt": null,
-        "type": "video"
-      },
-      {
-        "caption": "16 anos já é idade pra responder como adulto por um crime? Fomos às ruas ouvir a galera. E você, o que acha? #camaradosdeputados  #maioridadepenal  #crimes ",
-        "id": "7716631257379114260",
-        "mediaAspect": 562,
-        "mediaFingerprint": "f941e80d8999eb213d94b9958534421c12cbbcc873361be70ec706c507610735",
-        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o8vBUvAfAtBrFBAsQr1CRevDgEGEcdCUDnFmQl~tplv-tiktokx-origin.image?dr=9636&x-expires=1797130800&x-signature=zWi6kb057bCrFzpAswzXbK1X7%2F0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-        "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7716631257379114260",
         "publishedAt": null,
         "type": "video"
       }
     ],
     "postsLimited": false,
-    "postsObservedAt": "2026-12-11T03:36:42.500730+00:00"
+    "postsObservedAt": "2026-12-11T20:11:55.401257+00:00"
   },
   "x": {
     "change24h": null,
@@ -883,6 +893,6 @@
     "change24h": null,
     "followers": 1510000,
     "handle": "@camaradosdeputadosoficial",
-    "observedAt": "2026-12-11T03:36:38.455896+00:00"
+    "observedAt": "2026-12-11T20:11:52.021010+00:00"
   }
 }
