@@ -1,66 +1,6 @@
 {
   "samples": [
     {
-      "collectedAt": "2026-12-08T08:17:56.708242+00:00",
-      "followers": 1085519,
-      "network": "x"
-    },
-    {
-      "collectedAt": "2026-12-08T08:17:56.708242+00:00",
-      "followers": 1500000,
-      "network": "youtube"
-    },
-    {
-      "collectedAt": "2026-12-08T08:17:56.708242+00:00",
-      "followers": 150300,
-      "network": "tiktok"
-    },
-    {
-      "collectedAt": "2026-12-08T20:56:01.690774+00:00",
-      "followers": 405184,
-      "network": "instagram"
-    },
-    {
-      "collectedAt": "2026-12-08T20:56:01.690774+00:00",
-      "followers": 1085518,
-      "network": "x"
-    },
-    {
-      "collectedAt": "2026-12-08T20:56:01.690774+00:00",
-      "followers": 1500000,
-      "network": "youtube"
-    },
-    {
-      "collectedAt": "2026-12-08T20:56:01.690774+00:00",
-      "followers": 150400,
-      "network": "tiktok"
-    },
-    {
-      "collectedAt": "2026-12-08T20:56:01.690774+00:00",
-      "followers": 666300,
-      "network": "facebook"
-    },
-    {
-      "collectedAt": "2026-12-08T21:56:17.252742+00:00",
-      "followers": 1085520,
-      "network": "x"
-    },
-    {
-      "collectedAt": "2026-12-08T21:56:17.252742+00:00",
-      "followers": 1500000,
-      "network": "youtube"
-    },
-    {
-      "collectedAt": "2026-12-08T21:56:17.252742+00:00",
-      "followers": 150400,
-      "network": "tiktok"
-    },
-    {
-      "collectedAt": "2026-12-08T21:56:17.252742+00:00",
-      "followers": 666307,
-      "network": "facebook"
-    },
-    {
       "collectedAt": "2026-12-09T05:57:11.086826+00:00",
       "followers": 1085512,
       "network": "x"
@@ -338,6 +278,31 @@
     {
       "collectedAt": "2026-12-15T07:39:10.707887+00:00",
       "followers": 666429,
+      "network": "facebook"
+    },
+    {
+      "collectedAt": "2026-12-15T23:54:02.645178+00:00",
+      "followers": 409912,
+      "network": "instagram"
+    },
+    {
+      "collectedAt": "2026-12-15T23:54:02.645178+00:00",
+      "followers": 1085371,
+      "network": "x"
+    },
+    {
+      "collectedAt": "2026-12-15T23:54:02.645178+00:00",
+      "followers": 1510000,
+      "network": "youtube"
+    },
+    {
+      "collectedAt": "2026-12-15T23:54:02.645178+00:00",
+      "followers": 154500,
+      "network": "tiktok"
+    },
+    {
+      "collectedAt": "2026-12-15T23:54:02.645178+00:00",
+      "followers": 666400,
       "network": "facebook"
     }
   ],
