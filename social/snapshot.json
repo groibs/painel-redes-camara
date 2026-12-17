@@ -199,48 +199,75 @@
       }
     ],
     "postsLimited": false,
-    "postsObservedAt": "2026-12-17T20:01:58.456010+00:00"
+    "postsObservedAt": "2026-12-17T23:40:35.513551+00:00"
   },
-  "collectedAt": "2026-12-17T20:01:53.770275+00:00",
+  "collectedAt": "2026-12-17T23:40:29.844629+00:00",
   "errors": {
-    "facebook": "ValueError",
     "x": "x:404,404,404"
   },
   "facebook": {
     "change24h": null,
-    "followers": 666363,
+    "followers": 666353,
     "handle": "@camaradeputados",
-    "observedAt": "2026-12-17T15:25:06.299923+00:00",
+    "observedAt": "2026-12-17T23:40:29.844629+00:00",
     "posts": [
       {
-        "caption": "Começou a sessão do Plenário desta quinta-feira (17/12). Deputados iniciam com seus discursos: ",
-        "id": "1630441802452606",
-        "mediaUrl": null,
-        "mediaUrls": [],
-        "permalink": "https://www.facebook.com/camaradeputados/posts/pfbid0sjuCGK7EneLSocT5gwJo52gtArsAQ3jRbFMNqEHYxuqjoMEPCtNnzZUDQca3rxKnl",
-        "publishedAt": "2026-12-17T14:16:02+00:00",
-        "type": "text",
+        "caption": "Tem jovem que começa a trabalhar cedo para aprender uma profissão na prática e, ao mesmo tempo, continua estudando. Esse é o aprendiz: é contratado por uma empresa e faz um curso de aprendizagem, que ensina a teoria daquela profissão. É como um primeiro emprego, com sala de aula incluída.\n\nA Câmara dos Deputados aprovou o Estatuto do Aprendiz, que reúne e amplia os direitos de quem tem entre 14 e 24 anos ou é pessoa com deficiência.\n\nPelo texto [PL 6461/2019], os aprendizes passam a ter direitos mais claros, como:\n\n- Vale-transporte garantido;\n- Aprendiz gestante tem garantia de emprego desde a confirmação da gravidez até cinco meses após o parto;\n- Quem sofre acidente de trabalho também tem garantia de emprego por 12 meses após o fim do auxílio;\n- Férias devem coincidir com as férias escolares para menores de 18 anos e podem ser divididas em partes, se o aprendiz quiser;\n- O salário do aprendiz não entra no cálculo da renda familiar para o Bolsa Família;\n- O jovem tem direito a fazer o curso de aprendizagem em uma instituição parceira, com prioridade para o Sistema S.\n\nA contratação de aprendizes é obrigatória para empresas que têm mais de sete funcionários e funções que exigem formação profissional. Mas foram colocadas exceções. Em alguns casos, como micro e pequenas empresas e empregador rural, a contratação é facultativa.\n\nO texto também trata de situações como serviço militar do aprendiz, afastamentos e adaptação do posto de trabalho depois de um acidente.\n\nAgora, o projeto segue para sanção presidencial. Se for sancionado, passa a valer como lei.💼📚\n\nRelatora: Flávia Morais \nAutoria: André de Paula  e outros 24 parlamentares\n\n#EstatutoDoAprendiz #JovemAprendiz #CâmaraDosDeputados #DireitosDosTrabalhadores\n#PrimeiroEmprego",
+        "id": "1630879825742137",
+        "mediaAspect": 750,
+        "mediaFingerprint": "c4001bd409d02cad22cd20cd2d922d982d862657366f5d2cb8d4bca11ce12642",
+        "mediaUrl": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.99422-6/936179215_4870436733184717_5086110378266077186_n.png?stp=dst-jpg_tt6&cstp=mx1080x1440&ctp=p526x296&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=uNWoq1JvLS8Q7kNvwHvtDHq&_nc_oc=AdqlktVR4w0lw3jPtflyqWHDDz51fLy6eppvudtXAH48lzStwBVc2K0u_UcPsu5SB9Y&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=pyELdjvczhGOubCCzqddlQ&_nc_ss=7b30f&oh=00_AQUpmp2h9kkdGZ9vsXqD42-WLQhfvlQk1SdcvNHnFMlfhg&oe=6B2A4734",
+        "mediaUrls": [
+          "https://scontent-ord5-2.xx.fbcdn.net/v/t39.99422-6/936179215_4870436733184717_5086110378266077186_n.png?stp=dst-jpg_tt6&cstp=mx1080x1440&ctp=p526x296&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=uNWoq1JvLS8Q7kNvwHvtDHq&_nc_oc=AdqlktVR4w0lw3jPtflyqWHDDz51fLy6eppvudtXAH48lzStwBVc2K0u_UcPsu5SB9Y&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=pyELdjvczhGOubCCzqddlQ&_nc_ss=7b30f&oh=00_AQUpmp2h9kkdGZ9vsXqD42-WLQhfvlQk1SdcvNHnFMlfhg&oe=6B2A4734"
+        ],
+        "permalink": "https://www.facebook.com/camaradeputados/posts/pfbid023GHXveCQKaRkG8meCHTpZ6RPktgQ2NTXRTjn9346XUQThjzEXv2VfhXSeLN5tA5Jl",
+        "publishedAt": "2026-12-17T23:26:09+00:00",
+        "type": "image",
         "videoUrl": null
       }
     ],
     "postsLimited": false,
-    "postsObservedAt": "2026-12-17T15:25:10.956713+00:00"
+    "postsObservedAt": "2026-12-17T23:40:35.513551+00:00"
   },
   "instagram": {
     "change24h": null,
     "followers": 410931,
-    "followersObservedAt": "2026-12-17T20:01:53.770275+00:00",
+    "followersObservedAt": "2026-12-17T23:40:29.844629+00:00",
     "handle": "@camaradosdeputados",
-    "observedAt": "2026-12-17T20:01:53.770275+00:00",
+    "observedAt": "2026-12-17T23:40:29.844629+00:00",
     "posts": [
       {
+        "caption": "Tem jovem que começa a trabalhar cedo para aprender uma profissão na prática e, ao mesmo tempo, continua estudando. Esse é o aprendiz: é contratado por uma empresa e faz um curso de aprendizagem, que ensina a teoria daquela profissão. É como um primeiro emprego, com sala de aula incluída.\n\nA Câmara dos Deputados aprovou o Estatuto do Aprendiz, que reúne e amplia os direitos de quem tem entre 14 e 24 anos ou é pessoa com deficiência.\n\nPelo texto [PL 6461/2019], os aprendizes passam a ter direitos mais claros, como:\n\n- Vale-transporte garantido;\n- Aprendiz gestante tem garantia de emprego desde a confirmação da gravidez até cinco meses após o parto;\n- Quem sofre acidente de trabalho também tem garantia de emprego por 12 meses após o fim do auxílio;\n- Férias devem coincidir com as férias escolares para menores de 18 anos e podem ser divididas em partes, se o aprendiz quiser;\n- O salário do aprendiz não entra no cálculo da renda familiar para o Bolsa Família;\n- O jovem tem direito a fazer o curso de aprendizagem em uma instituição parceira, com prioridade para o Sistema S.\n\nA contratação de aprendizes é obrigatória para empresas que têm mais de sete funcionários e funções que exigem formação profissional. Mas foram colocadas exceções. Em alguns casos, como micro e pequenas empresas e empregador rural, a contratação é facultativa.\n\nO texto também trata de situações como serviço militar do aprendiz, afastamentos e adaptação do posto de trabalho depois de um acidente.\n\nAgora, o projeto segue para sanção presidencial. Se for sancionado, passa a valer como lei.💼📚\n\nRelatora: @flaviamorais1515\nAutoria: @andredepaula55 e outros 24 parlamentares\n\n#EstatutoDoAprendiz #JovemAprendiz #CâmaraDosDeputados #DireitosDosTrabalhadores\n#PrimeiroEmprego",
+        "comments": 4,
+        "id": "4054465478995799043",
+        "likes": 46,
+        "mediaAspect": 800,
+        "mediaFingerprint": "1a801bc00ce822ad22cd29ec2d902d982d842e57364f1d27b8ccb8a05ca13c42",
+        "mediaUrl": "https://scontent-ord5-2.cdninstagram.com/v/t39.30808-6/935197552_1630877175742402_1957637523295389725_n.jpg?stp=c0.45.1080.1350a_dst-jpg_e35_sh2.08_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NDQ2NTQ3ODk5NTc5OTA0Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5IaiJ9&_nc_ohc=dY95oP_06QMQ7kNvwG9Jkim&_nc_oc=AdqI6E1IA1-oXfcX6MQY598kp1aHWZ8JEwkMrD6Atpvy7AV_xN2vBx0J-Qkm3RxxpjI&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=0T87EiSpG2Tp9T4gPIysyA&_nc_ss=7b70f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQVZO-ePsoBI1BoJ1K_rbCY9KWG9tW2RWodp_N6KAZ920w&oe=6B2A3B7A",
+        "permalink": "https://www.instagram.com/p/DhEWt8loOwD/",
+        "publishedAt": "2026-12-17T23:26:11+00:00",
+        "type": "image"
+      },
+      {
+        "caption": "O sistema dizia que a profissão deles era “inexistente”. Nesta madrugada, a Câmara fez justiça: aprovamos o PL 3.485/2024, que regulamenta e valoriza a atividade do brigadista florestal. \n\nParabéns ao autor, deputado Weliton Prado, ao relator, deputado Airton Faleiro, e a cada brigadista que não desistiu dessa luta.\n\nAgora, o texto segue para o Senado.\nAos brigadistas de todo o Brasil: essa vitória é de vocês.\n\n#HugoMotta",
+        "comments": 69,
+        "id": "4054347619489747418",
+        "likes": 261,
+        "mediaAspect": 562,
+        "mediaFingerprint": "01430007301b1b27215bc66c7465319369c0e99b8f176eb664f86a98688f62c0",
+        "mediaUrl": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/958682971_2092065221464131_9199626209502998499_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NDM0NzYxOTQ4OTc0NzQxODIwOTIwNjUyMTE0NjQxMzI%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjkwMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=hEZVVmkNYQAQ7kNvwGnV-g8&_nc_oc=Ado7Qc6Dph53_3DSptVXUYRnHE7uEzmzjSzUQs-Z0KuFEIFHcxSiwtP4CFjXm7v8j-4&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=0T87EiSpG2Tp9T4gPIysyA&_nc_ss=7b70f&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQWitTzFBsNWSQT47AQyFcgY_KnhEKMK8rxtmElM4M97Uw&oe=6B2A40DB",
+        "permalink": "https://www.instagram.com/p/DhD763XoxHa/",
+        "publishedAt": "2026-12-17T19:33:02+00:00",
+        "type": "video"
+      },
+      {
         "caption": "Eles entram na mata para prevenir e enfrentar o fogo e proteger as florestas. São os brigadistas florestais, e a Câmara dos Deputados acaba de aprovar uma proposta que reconhece essa profissão e  estabelece regras de formação, carreira e contratação para esses trabalhadores.\n\nO trabalho do brigadista é essencial para proteger as matas, os animais e também as pessoas que vivem perto dessas áreas.\n\nPelo texto aprovado, esses profissionais passam a ter direito a:\n\n- Equipamentos de proteção para trabalhar com segurança;\n- Seguro de vida e para acidentes pessoais;\n- Adicional de periculosidade ou insalubridade, que é um valor extra por trabalharem em condições de risco;\n- Assistência médica e psicológica.\n\nOs brigadistas terão que fazer um curso específico de formação sobre prevenção e combate aos incêndios florestais e manejo integrado do fogo.\n\nEm terras indígenas, quilombolas e demais comunidades tradicionais, as brigadas florestais serão preferencialmente formadas por membros das comunidades, levando em consideração seus saberes específicos sobre manejo do fogo e conservação ambiental dessas áreas.\n\nA proposta foi construída a partir de dois projetos de lei: o [PL 3485/2024] e o [PL 3621/2024].\n\nO texto segue agora para análise do Senado.\n\nCompartilhe esta informação com quem precisa saber que proteger as florestas também é uma profissão. 🌳🔥\n\nRelator: @airtonfaleiropt (PT-PA)\nAutores: @weliton.prado (PSD-MG) e @celia.xakriaba (Psol-MG)\n\n#BrigadistaFlorestal #IncêndiosFlorestais #MeioAmbiente #Sustentabilidade\n#CâmaraDosDeputados",
-        "comments": 9,
+        "comments": 33,
         "id": "4054329291261902475",
-        "likes": 133,
+        "likes": 446,
         "mediaAspect": 800,
         "mediaFingerprint": "13a01b8b35672ae7270c123de83a043c061a03190c1ac4533b1323992c993859",
-        "mediaUrl": "https://scontent-sea5-1.cdninstagram.com/v/t39.30808-6/935428147_1630688469094606_1688413382928390682_n.jpg?stp=c0.45.1080.1350a_dst-jpg_e35_sh2.08_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NDMyOTI5MTI2MTkwMjQ3NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5IaiJ9&_nc_ohc=bKwvkrxJ-zgQ7kNvwGsBYGH&_nc_oc=AdrAnHMbEPhjseTN2LtHuQCpQ3FVU2dLs4YYz24zinXoEZhr47P-0XwRQrMhIdZa5Xo&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=fBR9wvn0CXHqmGuTaCD3Ig&_nc_ss=7b70f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQVVfNug82ZZu188dx7jKN1Jh3aKTFJepjWFOLqLcmEEdQ&oe=6B29FB8E",
+        "mediaUrl": "https://scontent-ord5-1.cdninstagram.com/v/t39.30808-6/935428147_1630688469094606_1688413382928390682_n.jpg?stp=c0.45.1080.1350a_dst-jpg_e35_sh2.08_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NDMyOTI5MTI2MTkwMjQ3NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5IaiJ9&_nc_ohc=bKwvkrxJ-zgQ7kNvwEC1cqR&_nc_oc=Adr5vNHZUl4lEGSAFG_AwUdG0CD4idaGHUw5Lja8QRDByf-3fRAxmsr4QfyUV0KjDg8&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=0T87EiSpG2Tp9T4gPIysyA&_nc_ss=7b70f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQVZPvBAKPBCxmB0I5KU8PsN8Ui68itA85cdWPm4i6OjaA&oe=6B2A33CE",
         "permalink": "https://www.instagram.com/p/DhD3wJ4IH6L/",
         "publishedAt": "2026-12-17T18:55:37+00:00",
         "type": "image"
@@ -252,61 +279,37 @@
         "likes": 0,
         "mediaAspect": 1000,
         "mediaFingerprint": "27716837062b705aae1b61896c2d9725d0546e39cbacd924dc1407be92f2312e",
-        "mediaUrl": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/958901288_18404857048206702_1167370524596761011_n.jpg?stp=c0.176.1088.1088a_dst-jpg_e35_s1080x1080_sh2.08_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NDMwNTQxNzA0MzE5NzYwMA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4OC5zZHIucmVndWxhcl9waG90by5DMy5feSJ9&_nc_ohc=g3Qw_darmpYQ7kNvwG88Ynz&_nc_oc=AdqVKyS8CnGJzfy-orOSeGz6PCueCiBCgIuaOrRAj92pc7MyfclW81iFPcbneD0kdXw&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=fBR9wvn0CXHqmGuTaCD3Ig&_nc_ss=7b70f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQWNGDXKNG1NQQSfuUiEpTVgSa4f6iuNPu37S4LEmoKDtg&oe=6B2A1119",
+        "mediaUrl": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/958901288_18404857048206702_1167370524596761011_n.jpg?stp=c0.176.1088.1088a_dst-jpg_e35_s1080x1080_sh2.08_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NDMwNTQxNzA0MzE5NzYwMA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4OC5zZHIucmVndWxhcl9waG90by5DMy5feSJ9&_nc_ohc=g3Qw_darmpYQ7kNvwHemQM8&_nc_oc=AdpidDzaTidxoQZMNDfDxJmRsxkQAoH67dzU8FUaCxmleY00X9o6C2IF7RY7bC2I9jo&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=0T87EiSpG2Tp9T4gPIysyA&_nc_ss=7b70f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQVSY6e68HhzDkeO9tAhQScX3t0fZ4_lPGOao91gnQh3ug&oe=6B2A4959",
         "permalink": "https://www.instagram.com/p/DhDyUvRzT6g/",
         "publishedAt": "2026-12-17T18:09:15+00:00",
         "type": "image"
       },
       {
         "caption": "Na pauta do Plenário desta quinta-feira (17/12), os parlamentares vão analisar propostas sobre inteligência artificial, limites para microempreendedores, regras para registro de documentos eletrônicos de imóveis e monetização de conteúdos na internet de perfis de órgãos públicos\n\nAcompanhe as votações pelas redes da Câmara!",
-        "comments": 12,
+        "comments": 17,
         "id": "4054236580452061586",
-        "likes": 64,
+        "likes": 73,
         "mediaAspect": 563,
         "mediaFingerprint": "b4720c7c32503352f532e9487441e98469847032649268d86a10de049c001e20",
-        "mediaUrl": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/958778056_18362264788174424_4750671967348695776_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NDIzNjU4MDQ1MjA2MTU4NjE4MzYyMjY0Nzg1MTc0NDI0.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYwMC5zZHIudmlkZW9fZGVmYXVsdF9jb3Zlcl9mcmFtZS5DMy5fSyJ9&_nc_ohc=aVB9WneU7HQQ7kNvwFglJct&_nc_oc=AdocwHlG8E3uM0WDpECEmSNHHI4A1zO0SiNRPvXHAuh3T2riYVnRfGbrnVCNul6bHpk&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_gid=fBR9wvn0CXHqmGuTaCD3Ig&_nc_ss=7b70f&_nc_ct=FQQlBhUKLDwVCBUEJQQAAAA&oh=00_AQWU1mtlmtlh57fmcD46fB3V1o2w7KelbzE2dheR9VAr8w&oe=6B2A17FB",
+        "mediaUrl": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958778056_18362264788174424_4750671967348695776_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NDIzNjU4MDQ1MjA2MTU4NjE4MzYyMjY0Nzg1MTc0NDI0.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYwMC5zZHIudmlkZW9fZGVmYXVsdF9jb3Zlcl9mcmFtZS5DMy5fSyJ9&_nc_ohc=aVB9WneU7HQQ7kNvwGF0opb&_nc_oc=AdobmNuS0MH9Db9cy66M0_zAbeztHR7u8uEfZLkdvL-kyzqEreStr5y5FqI2oUxyZhs&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=0T87EiSpG2Tp9T4gPIysyA&_nc_ss=7b70f&_nc_ct=FQQlBhUKLDwVCBUEJQQAAAA&oh=00_AQUVRgaTDVx8QopfFYxoJrdbAnywgY3L4GouGPZNijcreQ&oe=6B2A503B",
         "permalink": "https://www.instagram.com/p/DhDirCNPVGS/",
         "publishedAt": "2026-12-17T15:52:19+00:00",
         "type": "video"
       },
       {
         "caption": "Vai poder dirigir aos 16 anos? Sim, apenas veículos enquadrados da categoria B, com restrições de horário entre as 5h e as 23h59, circulação apenas em vias urbanas e acompanhamento de um motorista habilitado. \n\nA Câmara dos Deputados aprovou essa e várias outras mudanças no Código de Trânsito Brasileiro (CTB). Entre as novidades, novas regras para obter a Carteira de Habilitação e para transitar com patinetes e outros veículos elétricos. \n\nAvançar o sinal vermelho de madrugada também vai ser permitido, entre 23h e 5h, respeitando a velocidade máxima de 30km/h. \n\nAo completar 18 anos, o jovem poderá receber a CNH definitiva gratuitamente e de forma automática, desde que não tenha cometido infrações graves ou gravíssimas nem reincidido em infrações médias. \n\nA proposta também prevê: \n\n• Aumento da carga horária mínima de aulas práticas para obtenção da CNH \n\n• Avaliação psicológica obrigatória em todas as renovações da habilitação \n\nVeículos autopropelidos, bicicletas elétricas e patinetes devem ser conduzidos preferencialmente em: \n\n- ciclovias, ciclofaixas e ciclorrotas \n\n- quando não houver via ou faixa própria, em áreas de circulação de pedestres, com velocidade máxima limitada a 6 km/h \n\n- em último caso, em vias com velocidade máxima regulamentada de até 60 km/h (sessenta quilômetros por hora), pela direita da pista \n\n- proibida a circulação nas vias de trânsito rápido e nas rodovias, salvo no acostamento \n\nTriciclos e quadriciclos autopropelidos ficam proibidos de circular em vias de trânsito rápido e em rodovias, salvo no acostamento. \n\nO texto aprovado também cria um programa emergencial de apoio financeiro às autoescolas, com auxílio mensal de R$ 1 mil por instrutor vinculado, durante seis meses. \n\nMas atenção: as mudanças ainda não estão valendo! O projeto agora retorna para análise do Senado. \n\nFica ligado aqui nas nossas redes para acompanhar os próximos passos e entender o que pode mudar no seu dia a dia! \n\nPL 8085/2014 \n\nAutor: Senado Federal @senadofederal\nRelator: Dep. Aureo Ribeiro (Solidariedade-RJ) @aureo.ribeiro",
-        "comments": 306,
+        "comments": 381,
         "id": "4054159144504934434",
-        "likes": 11106,
+        "likes": 18113,
         "mediaAspect": 750,
         "mediaFingerprint": "13933bac2d312d372ccc24d936d32d9b2ebb509b0a59095c15b733313a643ce7",
-        "mediaUrl": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/958141315_18362252371174424_4310846155801201707_n.webp?_nc_cat=1&ig_cache_key=NDA1NDE1NjUyMDQ2NjA0OTQ0OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5CZyJ9&_nc_ohc=C86ewI_5DdUQ7kNvwGdFP2F&_nc_oc=AdoAO2o-Wt_tzLH7G63TC-Rs7YQ88xOMdVbGepw4FGD6GYty5JpRsaaNfy7SdJaIcw8&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=fBR9wvn0CXHqmGuTaCD3Ig&_nc_ss=7b70f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQWQ5PuaH__3c9tV0LR3xL5FVGHu4x-ivGmZQ1SC9gL4dw&oe=6B2A1FFE",
+        "mediaUrl": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/958141315_18362252371174424_4310846155801201707_n.webp?_nc_cat=1&ig_cache_key=NDA1NDE1NjUyMDQ2NjA0OTQ0OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5CZyJ9&_nc_ohc=C86ewI_5DdUQ7kNvwGqYH48&_nc_oc=AdqBVt6RHAiZ-Q8u1HKSFgg2G57aikrqx2bngfIYqjV0iZS3tJmszsY_u8DRKbAvqqI&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=0T87EiSpG2Tp9T4gPIysyA&_nc_ss=7b70f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXy96eRWjhzK31Y0EIrYQW8fALvMpK__HQHBXTf53gC_Q&oe=6B2A583E",
         "permalink": "https://www.instagram.com/p/DhDREMXHkAi/",
         "publishedAt": "2026-12-17T13:17:33+00:00",
         "type": "carousel"
-      },
-      {
-        "caption": "O Natal chegou ao Congresso Nacional! 🎄✨ \n\nNossa Cantata de Natal terá duas apresentações: nesta quinta (17), às 14h30, no Hall da Taquigrafia; e no sábado (19), a partir das 17h30, no Salão Negro, que vai receber você com uma decoração natalina especial. \n\nQuem canta é o Coral Esplanada, que reúne os corais da Câmara, do Itamaraty e da CGU, com regência do maestro Deyvison Miranda. No sábado, a programação conta ainda com uma orquestra infantil de violinos e visitas às cúpulas da Câmara e do Senado, com 20 minutos de duração, nos horários de 17h30, 17h50, 18h10, 18h30, 18h50 e 19h10. \n\nE olha que legal: entre 20h e 20h10, a tradicional caravana de caminhões iluminados passa em frente ao Congresso e faz uma paradinha por aqui. Dá para chegar pertinho e aproveitar para registrar o momento. 🚚 \n\nSó um detalhe importante: para acompanhar as apresentações, é só chegar, mas para visitar as cúpulas, é preciso fazer reserva antecipadamente, pelo endereço: cd.leg.br/cantata. \n\nEspalha essa notícia para quem você já sabe que adora um programa de Natal! 🎅 \n\n \n\n#NatalNoCongresso #CantataDeNatal #CâmaraDosDeputados #Natal2026",
-        "comments": 16,
-        "id": "4054059776140398369",
-        "likes": 175,
-        "mediaAspect": 800,
-        "mediaFingerprint": "d199c030f4f41b38633be69367140e9c4d491e84fcc8db21392222d8c1ecc5cc",
-        "mediaUrl": "https://scontent-sea5-1.cdninstagram.com/v/t39.30808-6/936173263_1629888782507908_8363910121458941734_n.jpg?stp=c0.45.1080.1350a_dst-jpg_e35_sh2.08_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NDA1OTc3NjE0MDM5ODM2OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5IaiJ9&_nc_ohc=ETm2945JyLIQ7kNvwH-Cw-c&_nc_oc=Ado3836fuhihOj4BJtSYAXZTgbf8pxrdv7t_3GOKx9MlmOidexJtCkAXvEgBwfgs7VA&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=fBR9wvn0CXHqmGuTaCD3Ig&_nc_ss=7b70f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQXjcx5NsAMEHTVBQtoSKHslHEvHXkOd1C5hJjKyK6jCbw&oe=6B2A1705",
-        "permalink": "https://www.instagram.com/p/DhC6eMXDE8h/",
-        "publishedAt": "2026-12-17T10:00:07+00:00",
-        "type": "image"
-      },
-      {
-        "caption": "Você sabe o que realmente tem no suplemento que consome?\n\nComprar whey protein e levar farinha, consumir creatina adulterada ou cair em promessas milagrosas nas redes sociais são situações que um projeto aprovado pela Câmara dos Deputados  busca combater.\n\nO texto [PL 5229/2025] estabelece regras mais rígidas para a fabricação, a comercialização, a rotulagem, a publicidade e a fiscalização de suplementos alimentares no Brasil.\n\nEntre as principais medidas estão:\n\n- Testes laboratoriais obrigatórios em cada lote de suplementos;\n- Código de leitura rápida nas embalagens para verificar a autenticidade e consultar informações sobre a qualidade do produto;\n- Regras mais rigorosas para a publicidade, inclusive nas redes sociais;\n- Maior responsabilidade das plataformas de comércio eletrônico no combate à venda de produtos irregulares;\n- Transformação da falsificação ou adulteração que provocar lesão grave, gravíssima ou morte em crime hediondo;\n- Penas de 10 a 20 anos de prisão e multa para quem adulterar suplementos, tornando-os nocivos à saúde ou reduzindo seu valor nutritivo.\n\nA proposta também prevê a criação de um programa de monitoramento da qualidade dos suplementos alimentares pela Anvisa.\n\nO objetivo é combater fraudes, ampliar a transparência e oferecer mais segurança aos consumidores.\n\nMas atenção: as novas regras ainda não estão valendo! O projeto segue para análise do Senado Federal.\n\nFica ligado aqui nas redes da Câmara para acompanhar os próximos passos!\n\nAutor: deputado @rio.pedropaulo (PSD-RJ)\nRelator: deputado @felipecarreras (PSB-PE)\n\n#suplemento #whey #saúde",
-        "comments": 6,
-        "id": "4053817093451544763",
-        "likes": 137,
-        "mediaAspect": 800,
-        "mediaFingerprint": "2498271a259a249ae664236b629b5dc4570b7323d69be22b7aa33b443b9b380b",
-        "mediaUrl": "https://scontent-sea5-1.cdninstagram.com/v/t39.30808-6/937195718_1629884489175004_4509949017777328536_n.jpg?stp=c0.45.1080.1350a_dst-jpg_e35_sh2.08_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzgxNzA3MjIxOTk0NjM3Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5KNyJ9&_nc_ohc=ezRZugkx93YQ7kNvwHj_wPg&_nc_oc=AdqslXuz-IxnOzw6W5RHDCuNSM4PUp1-YOPjhF2bgqSIEky9CRagFLFQlTsRG240H54&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=fBR9wvn0CXHqmGuTaCD3Ig&_nc_ss=7b70f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQWVpUb1DFo2bF0TFtDvyr1QEl-HDDxqRruHIcoH3u_Lcg&oe=6B2A0068",
-        "permalink": "https://www.instagram.com/p/DhCDSsflfi7/",
-        "publishedAt": "2026-12-17T01:57:57+00:00",
-        "type": "carousel"
       }
     ],
-    "publicCheckedAt": "2026-12-17T20:01:53.770275+00:00",
+    "publicCheckedAt": "2026-12-17T23:40:29.844629+00:00",
     "publicCountChangedAt": "2026-12-17T15:25:06.299923+00:00",
     "publicFollowers": 410931,
     "source": "embed_observed"
@@ -322,7 +325,7 @@
         "permalink": "https://www.kwai.com/@camaradosdeputados/video/5220385030764320149",
         "publishedAt": "2026-12-17T14:21:49+00:00",
         "type": "video",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/17/22/BMjAyNjEyMTcyMjE5MDBfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTgxMjAyODkzNF8yXzM=_b_Be79aa52d910767c896f9ed178333f909.mp4?tag=1-1797537719-s-0-qjwoe784uc-2503eb6fac3ae999"
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/17/22/BMjAyNjEyMTcyMjE5MDBfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTgxMjAyODkzNF8yXzM=_b_Be79aa52d910767c896f9ed178333f909.mp4?tag=1-1797550836-s-0-b8qoz26at6-69a0294f8b90ba4c"
       },
       {
         "caption": "A redução da maioridade penal para 16 anos não será decidida pela Câmara neste ano [PEC 32/2015]. Também não será votado o projeto que equipara a misoginia ao crime de racismo [PL 896/23]. O presidente da Câmara, deputado Hugo Motta, anunciou que os líderes partidários decidiram não colocar as duas propostas na pauta do Plenário ainda em 2026. #camaradosdeputados #maioridadepenal #misoginia",
@@ -333,7 +336,7 @@
         "permalink": "https://www.kwai.com/@camaradosdeputados/video/5250784328533986691",
         "publishedAt": "2026-12-16T20:23:34+00:00",
         "type": "video",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/17/04/BMjAyNjEyMTcwNDE4NTZfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTgwOTAwODY3Nl8yXzM=_b_B3bbf70ac2ed80d78a5bb77c255fb9704.mp4?tag=1-1797537719-s-0-f1ipprl4dw-88d086d5ade7f8f4"
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/17/04/BMjAyNjEyMTcwNDE4NTZfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTgwOTAwODY3Nl8yXzM=_b_B3bbf70ac2ed80d78a5bb77c255fb9704.mp4?tag=1-1797550836-s-0-gs2quuzlsb-7c82104ec9aa73f3"
       },
       {
         "caption": "O presidente da Câmara, Hugo Motta, fez um balanço dos dois anos em que está no comando da Casa. Motta tomou posse em fevereiro de 2025. A eleição para a nova Mesa Diretora da Câmara, que inclui a escolha do presidente, acontece no dia 1º de fevereiro de 2027. Confira no vídeo! a #CâmaradosDeputados #ProduçãoLegislativa #BalançoPresidênciadaCâmara",
@@ -344,18 +347,18 @@
         "permalink": "https://www.kwai.com/@camaradosdeputados/video/5211659303569106515",
         "publishedAt": "2026-12-16T18:45:28+00:00",
         "type": "video",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/17/02/BMjAyNjEyMTcwMjM2MzZfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTgwODY4NTQwOV8yXzM=_b_B1a614f0fe0516edc19fcdbb80577e484.mp4?tag=1-1797537719-s-0-ma3mc1nfde-394f815df392145b"
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/17/02/BMjAyNjEyMTcwMjM2MzZfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTgwODY4NTQwOV8yXzM=_b_B1a614f0fe0516edc19fcdbb80577e484.mp4?tag=1-1797550836-s-0-luwlmqkwv4-51da5f6715c00e6c"
       },
       {
         "caption": "Fim da 6x1!! Quem trabalha por escala vai ter 5x2? Bora resolver essa dúvida ai! 😂 Dá o play! #camaradosdeputados #escala5x2 #fimda6x1 #clt",
         "id": "5236992053459194321",
         "mediaAspect": 562,
         "mediaFingerprint": "9e5ffe7cbe49a2189664e746614ed32ed27e2619e5df71ac31ae339e339c36e0",
-        "mediaUrl": "https://p16-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzE2LzIxL0JNakF5TmpFeU1UWXlNVEl4TlRoZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGd3TnpVME5Ua3pNbDh5WHpNPV9vdXVfQjFkY2U3MWM4NzcwYTM1OWViODMwNDkyYzQ0MWQ4OWE2LndlYnA.webp",
+        "mediaUrl": "https://p15-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzE2LzIxL0JNakF5TmpFeU1UWXlNVEl4TlRoZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGd3TnpVME5Ua3pNbDh5WHpNPV9vdXVfQjFkY2U3MWM4NzcwYTM1OWViODMwNDkyYzQ0MWQ4OWE2LndlYnA.webp",
         "permalink": "https://www.kwai.com/@camaradosdeputados/video/5236992053459194321",
         "publishedAt": "2026-12-16T13:28:40+00:00",
         "type": "video",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/16/21/BMjAyNjEyMTYyMTIxNThfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTgwNzU0NTkzMl8yXzM=_b_B34979c99ef1e1fb48f5939fa15ffddaf.mp4?tag=1-1797537719-s-0-b8qgl6uvwx-7c370adf729918e5"
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/16/21/BMjAyNjEyMTYyMTIxNThfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTgwNzU0NTkzMl8yXzM=_b_B34979c99ef1e1fb48f5939fa15ffddaf.mp4?tag=1-1797550836-s-0-9eurfuaulq-79f2744c2c1e7ffa"
       },
       {
         "caption": "O ano tá quase acabando e a gente BRI-LHOU! Pega esse recap. #camaradosdeputados #trend #2026 #recap #retrospectiva",
@@ -366,25 +369,25 @@
         "permalink": "https://www.kwai.com/@camaradosdeputados/video/5200118829528806720",
         "publishedAt": "2026-12-15T23:01:31+00:00",
         "type": "video",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/16/06/BMjAyNjEyMTYwNjU0NTRfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTgwNTI0NTQxMl8yXzM=_b_B57045ccfb242e9fbb2d2a6dad9f37db3.mp4?tag=1-1797537719-s-0-zasp3k6hqc-85e7e77482d45aff"
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/16/06/BMjAyNjEyMTYwNjU0NTRfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTgwNTI0NTQxMl8yXzM=_b_B57045ccfb242e9fbb2d2a6dad9f37db3.mp4?tag=1-1797550836-s-0-wpvnfqqfaj-90a51e4c19c472ed"
       },
       {
         "caption": "Final do ano cheio de compromissos? Por aqui também. Isso tudo só nesta semana. Acompanhe tudo por aqui. #camaradosdeputados #agendadasemana #trend",
         "id": "5258665628247000476",
         "mediaAspect": 562,
         "mediaFingerprint": "c35111c08cce2392186019781b5c122c127d193028b28cb324b7fcb625a49c5c",
-        "mediaUrl": "https://p15-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzE1LzA2L0JNakF5TmpFeU1UVXdOalF6TXpCZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGd3TURreU5qSTRNRjh5WHpNPV9vdXVfQmRiZjVmMjQwMjNkYTZlMGNmMzIxMTRkMTJhZDU5ZDIxLndlYnA.webp",
+        "mediaUrl": "https://p16-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzE1LzA2L0JNakF5TmpFeU1UVXdOalF6TXpCZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGd3TURreU5qSTRNRjh5WHpNPV9vdXVfQmRiZjVmMjQwMjNkYTZlMGNmMzIxMTRkMTJhZDU5ZDIxLndlYnA.webp",
         "permalink": "https://www.kwai.com/@camaradosdeputados/video/5258665628247000476",
         "publishedAt": "2026-12-14T22:47:33+00:00",
         "type": "video",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/15/06/BMjAyNjEyMTUwNjQzMzBfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTgwMDkyNjI4MF8yXzM=_b_B3921f3b7d992648ac75a851ce4f68f06.mp4?tag=1-1797537719-s-0-zkdfjkjkvu-c6501670e7dd7d62"
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/15/06/BMjAyNjEyMTUwNjQzMzBfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTgwMDkyNjI4MF8yXzM=_b_B3921f3b7d992648ac75a851ce4f68f06.mp4?tag=1-1797550836-s-0-rlcijzonv2-efec8e3280aa0543"
       }
     ],
     "postsLimited": false,
-    "postsObservedAt": "2026-12-17T20:01:58.456010+00:00"
+    "postsObservedAt": "2026-12-17T23:40:35.513551+00:00"
   },
   "linkedin": {
-    "observedAt": "2026-12-17T20:01:58.456010+00:00",
+    "observedAt": "2026-12-17T23:40:35.513551+00:00",
     "posts": [
       {
         "caption": "Práticas criminosas que utilizam a internet, aplicativos, redes sociais e outros meios eletrônicos para enganar pessoas e obter vantagens indevidas são o tema da nova edição do +Contexto.\n\nO infográfico apresenta um panorama dos golpes digitais no Brasil, incluindo as modalidades mais frequentes, os canais utilizados pelos fraudadores, os prejuízos financeiros e o uso da inteligência artificial na sofisticação dessas práticas.\n\nSegundo o Fórum Brasileiro de Segurança Pública, foram registrados 346,7 mil casos de estelionato eletrônico no Brasil em 2025. Pesquisa do Cetic.br também revela que 32% dos usuários de internet com 16 anos ou mais relataram tentativas de fraude envolvendo seus dados pessoais, enquanto 20% afirmaram ter sido vítimas.\n\nCom o intuito de subsidiar a atuação parlamentar e o debate público sobre a prevenção e o enfrentamento das fraudes e dos golpes digitais, a publicação reúne informações sobre proposições em tramitação na Câmara, legislação brasileira e internacional, eventos legislativos, dados estatísticos e referências bibliográficas relacionados ao tema,\n\nAcesse o material completo em https://lnkd.in/dAq-jpQH\n\n\nSobre o +Contexto\n\nElaborada a pelo Centro de Documentação e Informação (Cedi) da Câmara, a cada mês a publicação aborda um tema em discussão na Casa, reunindo, em um único lugar, informações selecionadas de diferentes fontes para facilitar o acesso a dados, legislação, proposições e referências sobre o assunto.\n\nEdições anteriores abordaram temas como Igualdade Racial no Trabalho, Envelhecimento e Qualidade de Vida, Transporte Público, Saúde Mental e Inteligência Artificial nas Eleições, entre outros. Confira: https://lnkd.in/dMKdhd2D",
@@ -516,7 +519,7 @@
       }
     ],
     "postsLimited": false,
-    "postsObservedAt": "2026-12-17T20:01:58.456010+00:00"
+    "postsObservedAt": "2026-12-17T23:40:35.513551+00:00"
   },
   "pinterest": {
     "posts": [
@@ -635,8 +638,8 @@
     "postsObservedAt": "2026-12-17T15:25:10.956713+00:00"
   },
   "postErrors": {
-    "facebook": "public_posts_unavailable:facebook_public_posts_unavailable",
-    "pinterest": "public_posts_unavailable:pinterest_public_posts_unavailable"
+    "pinterest": "public_posts_unavailable:pinterest_public_posts_unavailable",
+    "x": "timeline_unavailable_original_links_only"
   },
   "telegram": {
     "observedAt": "2026-12-16T19:55:01.469883+00:00",
@@ -730,9 +733,9 @@
         "id": "4054315681432657027",
         "mediaAspect": 1624,
         "mediaFingerprint": "d397d20f588518c7b8d92dc5a5b585b3c8f2c8c620d8a4c8d89ad59ba4f7a436",
-        "mediaUrl": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/966320624_17997748005119126_6399024013862543081_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NDMxNTY4MTQzMjY1NzAyNw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNzY4LnNkci5yZWd1bGFyX3Bob3RvLkMzLl8wIn0%3D&_nc_ohc=30wZIFTCxrkQ7kNvwEY07Bz&_nc_oc=AdoCupxi1ekEDfB_aU1_KwPRrP9AsRS3bvEgI_JItjODAlJbjhQj-upkiGxluVZRGW4&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=2M4Z7vnY3qWHStMNFICsNw&_nc_ss=7b30f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQVlz_2n609oBS-YuO-xiXO_W2PSFHhShIYXJlFO4SKWtA&oe=6B2A1EEA",
+        "mediaUrl": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/966320624_17997748005119126_6399024013862543081_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NDMxNTY4MTQzMjY1NzAyNw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNzY4LnNkci5yZWd1bGFyX3Bob3RvLkMzLl8wIn0%3D&_nc_ohc=30wZIFTCxrkQ7kNvwE5VT0i&_nc_oc=AdohmLUe3RGZW7TpHrJIyCaSFpF5zyuftD6CYn-JMkOixkuXqMAWNTy1uuJd5je3vN0&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=PvJSn8msrn2CQaLZzsf1ww&_nc_ss=7b30f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQUYB_7ncV7RrFxyTfqw-KdzbYe7rg4FibwgOeZaho9ZNw&oe=6B2A572A",
         "mediaUrls": [
-          "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/966320624_17997748005119126_6399024013862543081_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NDMxNTY4MTQzMjY1NzAyNw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNzY4LnNkci5yZWd1bGFyX3Bob3RvLkMzLl8wIn0%3D&_nc_ohc=30wZIFTCxrkQ7kNvwEY07Bz&_nc_oc=AdoCupxi1ekEDfB_aU1_KwPRrP9AsRS3bvEgI_JItjODAlJbjhQj-upkiGxluVZRGW4&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=2M4Z7vnY3qWHStMNFICsNw&_nc_ss=7b30f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQVlz_2n609oBS-YuO-xiXO_W2PSFHhShIYXJlFO4SKWtA&oe=6B2A1EEA"
+          "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/966320624_17997748005119126_6399024013862543081_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NDMxNTY4MTQzMjY1NzAyNw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNzY4LnNkci5yZWd1bGFyX3Bob3RvLkMzLl8wIn0%3D&_nc_ohc=30wZIFTCxrkQ7kNvwE5VT0i&_nc_oc=AdohmLUe3RGZW7TpHrJIyCaSFpF5zyuftD6CYn-JMkOixkuXqMAWNTy1uuJd5je3vN0&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=PvJSn8msrn2CQaLZzsf1ww&_nc_ss=7b30f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQUYB_7ncV7RrFxyTfqw-KdzbYe7rg4FibwgOeZaho9ZNw&oe=6B2A572A"
         ],
         "permalink": "https://www.threads.com/@camaradosdeputados/post/DhD0qGvFtyD",
         "publishedAt": "2026-12-17T18:28:33+00:00",
@@ -751,20 +754,20 @@
       }
     ],
     "postsLimited": false,
-    "postsObservedAt": "2026-12-17T20:01:58.456010+00:00"
+    "postsObservedAt": "2026-12-17T23:40:35.513551+00:00"
   },
   "tiktok": {
-    "change24h": 1100,
-    "followers": 156100,
+    "change24h": null,
+    "followers": 156400,
     "handle": "@camaradosdeputados",
-    "observedAt": "2026-12-17T20:01:53.770275+00:00",
+    "observedAt": "2026-12-17T23:40:29.844629+00:00",
     "posts": [
       {
         "caption": "Deputados, avante! A nova formação da Câmara entra em ação em fevereiro de 2027! E aí, preparado pra acompanhar os próximos quatro anos?  #camaradosdeputados #vingadoresdoomsday  #eleicoes2026 #vingadores ",
         "id": "7720277123902016820",
         "mediaAspect": 562,
         "mediaFingerprint": "2639383820db68df305e24ba287024e5c0ef3ca70dcf13070247668739733e47",
-        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ogbIBf65Ei5cIz7WyBrgiBzjIgRfAHlR0BHqTp~tplv-tiktokx-origin.image?dr=9636&x-expires=1797710400&x-signature=CVHWOAdgjvIL8ixSG6yXqzAskzE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ogbIBf65Ei5cIz7WyBrgiBzjIgRfAHlR0BHqTp~tplv-tiktokx-origin.image?dr=9636&x-expires=1797721200&x-signature=DD3nNoMGJ%2F7f905yR7I%2FDi%2Fh0Xs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7720277123902016820",
         "publishedAt": null,
         "type": "video"
@@ -774,7 +777,7 @@
         "id": "7719998658304904449",
         "mediaAspect": 562,
         "mediaFingerprint": "9924516430746075d0399259ce994293209e349633672c8face79cf08e9115d9",
-        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oYBHA4nIjFxoKEvCQrEDvefUQvzxgGkGBcFasR~tplv-tiktokx-origin.image?dr=9636&x-expires=1797710400&x-signature=kUqK4cKdiGHzufUm35YPtfU9KqU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oYBHA4nIjFxoKEvCQrEDvefUQvzxgGkGBcFasR~tplv-tiktokx-origin.image?dr=9636&x-expires=1797721200&x-signature=Ea7gf1OL%2B4Ww3n0zq2ub8rC2zWs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7719998658304904449",
         "publishedAt": null,
         "type": "video"
@@ -784,7 +787,7 @@
         "id": "7719972266716581172",
         "mediaAspect": 562,
         "mediaFingerprint": "5ad65adc6377335b21cb20d9365131fe24f832fc98d6317c195c9b19d691d891",
-        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o08WQEjpIcMRLFiQpsXMvgfeDIFCgAClbfG4dA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797710400&x-signature=l7uxYvjkP3rwGcu9QmlaHTnCAOA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o08WQEjpIcMRLFiQpsXMvgfeDIFCgAClbfG4dA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797721200&x-signature=L4Ur%2FkHM1O%2BocLUl06dKYoS%2Bp9E%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7719972266716581172",
         "publishedAt": null,
         "type": "video"
@@ -794,7 +797,7 @@
         "id": "7719891179122314548",
         "mediaAspect": 562,
         "mediaFingerprint": "9e5ffe7cbe49a2189664e746614ed2eed27eb619f53f79ac318e339e339c36e0",
-        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o8hfIhCWDAAIJgjlIEsDfB1AijsDRFueR4Ek6I~tplv-tiktokx-origin.image?dr=9636&x-expires=1797710400&x-signature=oIvYZH1XMai8NlNuWMYm4IjHViE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o8hfIhCWDAAIJgjlIEsDfB1AijsDRFueR4Ek6I~tplv-tiktokx-origin.image?dr=9636&x-expires=1797721200&x-signature=L5OoD7s1z6RvTPVUPIVeMtib95Y%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7719891179122314548",
         "publishedAt": null,
         "type": "video"
@@ -804,7 +807,7 @@
         "id": "7719886631243042068",
         "mediaAspect": 1778,
         "mediaFingerprint": "4001400140014001400140014001400140014001400140014001400140014001",
-        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oEBWiBfVA0AU1iJBSG8AABuIikIAjIiwK4gVwt~tplv-tiktokx-origin.image?dr=9636&x-expires=1797710400&x-signature=xrUiQkIABlCJ00rEJvlGZEt%2F3qQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oEBWiBfVA0AU1iJBSG8AABuIikIAjIiwK4gVwt~tplv-tiktokx-origin.image?dr=9636&x-expires=1797721200&x-signature=ObtYuOwfT5NzKK7oYGtQd3q7LCo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7719886631243042068",
         "publishedAt": null,
         "type": "video"
@@ -814,7 +817,7 @@
         "id": "7719667802721848577",
         "mediaAspect": 562,
         "mediaFingerprint": "f83200617ef231dbe9f0890e33ec8d965cded4ce45c66c548ced8d4f8b9c37b9",
-        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/owQe4RBrDIDiKFVj8sRDhgEEcVBfAOUXrQC1Ec~tplv-tiktokx-origin.image?dr=9636&x-expires=1797710400&x-signature=vkAhCETlYhGY1aT0vq7%2Fm1jKZNY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/owQe4RBrDIDiKFVj8sRDhgEEcVBfAOUXrQC1Ec~tplv-tiktokx-origin.image?dr=9636&x-expires=1797721200&x-signature=T3bI%2ByQN3SWhxlyhue9rwefv0ok%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7719667802721848577",
         "publishedAt": null,
         "type": "video"
@@ -824,7 +827,7 @@
         "id": "7719293094272748821",
         "mediaAspect": 562,
         "mediaFingerprint": "c35201408c442390196019601e5c1d8c1641197029b285b314b7fcb225a89c5c",
-        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o0g3KJUCVIuADc7ff4IBXmDrJ14FEByGBgA8cI~tplv-tiktokx-origin.image?dr=9636&x-expires=1797710400&x-signature=dO84%2FjYWdJTmZAKBdiuy52s%2Bbs8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o0g3KJUCVIuADc7ff4IBXmDrJ14FEByGBgA8cI~tplv-tiktokx-origin.image?dr=9636&x-expires=1797721200&x-signature=P4ISCmV8D9%2BZk5oV5s1lQZNxyQ0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7719293094272748821",
         "publishedAt": null,
         "type": "video"
@@ -834,7 +837,7 @@
         "id": "7719259152840805638",
         "mediaAspect": 749,
         "mediaFingerprint": "48a9b516b6d6355629562538296c24ce8480e50c2ac228d11338361ac9eb014c",
-        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-i-photomode-sg/cac443c7e1974affb1d64c65c3e540b7~tplv-photomode-image.jpeg?dr=9616&x-expires=1797710400&x-signature=eQtcyo9OmIgR0KGW2JgV7GhqETg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-i-photomode-sg/cac443c7e1974affb1d64c65c3e540b7~tplv-photomode-image.jpeg?dr=9616&x-expires=1797721200&x-signature=H%2FfGxkHqp3koMRhlF%2FtfnzWQ6ao%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7719259152840805638",
         "publishedAt": null,
         "type": "video"
@@ -844,7 +847,7 @@
         "id": "7718146277598317832",
         "mediaAspect": 562,
         "mediaFingerprint": "50d9d8d981d534cc9469863c869d8c8d233f6033769370f363b2679258d34d92",
-        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ocfrsGRoEeDHn48EUuF0hQxmBGroQgB9FXDcGA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797710400&x-signature=PeNrsa9Air0CzKZZkkP4E9hJUM8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ocfrsGRoEeDHn48EUuF0hQxmBGroQgB9FXDcGA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797721200&x-signature=UjDuVXbfdM147BH1q0KPF9gSuwA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7718146277598317832",
         "publishedAt": null,
         "type": "video"
@@ -854,14 +857,14 @@
         "id": "7718108885441056006",
         "mediaAspect": 562,
         "mediaFingerprint": "0882c4340acb28c7bcca90e949ef89e61901c943e075179615c0c9e201000000",
-        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ocYXPVZIAzJis7w3EOBLxUadiDZmcIArBI9BB~tplv-tiktokx-origin.image?dr=9636&x-expires=1797710400&x-signature=3yvO7TqnArXverDFcvJ0A3jPNhk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ocYXPVZIAzJis7w3EOBLxUadiDZmcIArBI9BB~tplv-tiktokx-origin.image?dr=9636&x-expires=1797721200&x-signature=8ZuwjXwNK74F8EFdYSrh9p5w6u8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7718108885441056006",
         "publishedAt": null,
         "type": "video"
       }
     ],
     "postsLimited": false,
-    "postsObservedAt": "2026-12-17T20:01:58.456010+00:00"
+    "postsObservedAt": "2026-12-17T23:40:35.513551+00:00"
   },
   "x": {
     "change24h": null,
@@ -985,6 +988,6 @@
     "change24h": null,
     "followers": 1510000,
     "handle": "@camaradosdeputadosoficial",
-    "observedAt": "2026-12-17T20:01:53.770275+00:00"
+    "observedAt": "2026-12-17T23:40:29.844629+00:00"
   }
 }
