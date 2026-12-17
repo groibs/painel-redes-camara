@@ -211,111 +211,117 @@
       }
     ],
     "postsLimited": false,
-    "postsObservedAt": "2026-12-16T21:12:43.465507+00:00"
+    "postsObservedAt": "2026-12-17T01:48:55.088615+00:00"
   },
-  "collectedAt": "2026-12-16T21:12:41.420988+00:00",
-  "errors": {},
+  "collectedAt": "2026-12-17T01:48:50.092870+00:00",
+  "errors": {
+    "x": "x:404,404,404"
+  },
   "facebook": {
     "change24h": null,
-    "followers": 666388,
+    "followers": 666365,
     "handle": "@camaradeputados",
-    "observedAt": "2026-12-16T21:12:41.420988+00:00",
+    "observedAt": "2026-12-17T01:48:50.092870+00:00",
     "posts": [
       {
-        "caption": "Monitoramento detalhado de dados sobre estudantes com deficiência no ensino superior [PL 3433/2025]. Proposta passou em comissão, com relatoria de Alessandra Haber (Pode-PA), e segue para o Senado. Entenda: ",
-        "id": "1627578002738986",
-        "mediaUrl": null,
-        "mediaUrls": [],
-        "permalink": "https://www.facebook.com/camaradeputados/posts/pfbid0o8t315ryQZGYBw6K7Nnv3N8RM7CA5hAPcKLWt2UCSUJqJGWE3SSo2GZQdupkBE2Pl",
-        "publishedAt": "2026-12-14T23:55:35+00:00",
-        "type": "text",
+        "caption": "Bancos e outras instituições financeiras serão proibidos de recusar a abertura ou a manutenção de conta apenas pelo fato de o cliente ser uma pessoa politicamente exposta, como presidente da República, governadores, prefeitos, deputados, senadores, ministros do STF e outros ocupantes de cargos ou funções públicas de destaque.\n\nTambém não será permitido negar a concessão de crédito sem motivo. As regras incluem familiares, colaboradores próximos e empresas ligadas a essas pessoas.\n\nAs medidas estão previstas em proposta aprovada pela Câmara [PL 2720/2023]. O texto segue para sanção presidencial.\n\nNa prática, o que muda?\n\n- Justificativa obrigatória: em caso de recusa, o banco terá até 5 dias úteis para apresentar um motivo escrito, técnico e objetivo.\n\n- Direito de recurso: o cliente poderá recorrer em até 30 dias úteis, e uma instância superior do banco terá 15 dias úteis para responder.\n\n- Multa: o descumprimento dos prazos pode gerar multa diária de R$ 10 mil.\n\nOs bancos continuam autorizados a negar serviços com base em análise individual de risco e a adotar medidas previstas nas  normas de prevenção à lavagem de dinheiro.\n\nAcompanhe as redes sociais da Câmara!\n\nAutora: Dani Cunha  (PL-RJ)\nRelator: Elmar Nascimento  (União-BA)",
+        "id": "1629861325843987",
+        "mediaAspect": 750,
+        "mediaFingerprint": "a680b4efad879c909c14a41818dc32bd34ba945acc7c5d1f2533260c94c2a6c0",
+        "mediaUrl": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.99422-6/935986931_1171265382455193_5097350813986746656_n.png?stp=dst-jpg_tt6&cstp=mx1080x1440&ctp=p526x296&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=wJdjxq2DxeEQ7kNvwFI6j_F&_nc_oc=Adp5MhqLRT-h_atCVzGQ7QZdS1RYFpxKHlI3eV3Z8wCFW2UowamVs26xXZGJpjw8m_4&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=eRbLni6HHIyhZ9iCPmB98w&_nc_ss=7b30f&oh=00_AQVYNS-CC2tXHGLbdmkqS12bhzsGN_IHh3ZfAcqpgeIqHA&oe=6B28FB04",
+        "mediaUrls": [
+          "https://scontent-iad3-1.xx.fbcdn.net/v/t39.99422-6/935986931_1171265382455193_5097350813986746656_n.png?stp=dst-jpg_tt6&cstp=mx1080x1440&ctp=p526x296&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=wJdjxq2DxeEQ7kNvwFI6j_F&_nc_oc=Adp5MhqLRT-h_atCVzGQ7QZdS1RYFpxKHlI3eV3Z8wCFW2UowamVs26xXZGJpjw8m_4&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=eRbLni6HHIyhZ9iCPmB98w&_nc_ss=7b30f&oh=00_AQVYNS-CC2tXHGLbdmkqS12bhzsGN_IHh3ZfAcqpgeIqHA&oe=6B28FB04"
+        ],
+        "permalink": "https://www.facebook.com/camaradeputados/posts/pfbid0hb3GBXaT21v12bp8P5U5U299AsWgjvkFyoJrdbow99z1Co9Rk98cLfxaco4QSxgtl",
+        "publishedAt": "2026-12-17T01:18:33+00:00",
+        "type": "image",
         "videoUrl": null
       }
     ],
     "postsLimited": false,
-    "postsObservedAt": "2026-12-15T07:39:12.937903+00:00"
+    "postsObservedAt": "2026-12-17T01:48:55.088615+00:00"
   },
   "instagram": {
     "change24h": null,
     "followers": 410519,
-    "followersObservedAt": "2026-12-16T21:12:41.420988+00:00",
+    "followersObservedAt": "2026-12-17T01:48:50.092870+00:00",
     "handle": "@camaradosdeputados",
-    "observedAt": "2026-12-16T21:12:41.420988+00:00",
+    "observedAt": "2026-12-17T01:48:50.092870+00:00",
     "posts": [
       {
+        "caption": "Bancos e outras instituições financeiras serão proibidos de recusar a abertura ou a manutenção de conta apenas pelo fato de o cliente ser uma pessoa politicamente exposta, como presidente da República, governadores, prefeitos, deputados, senadores, ministros do STF e outros ocupantes de cargos ou funções públicas de destaque.\n\nTambém não será permitido negar a concessão de crédito sem motivo. As regras incluem familiares, colaboradores próximos e empresas ligadas a essas pessoas.\n\nAs medidas estão previstas em proposta aprovada pela Câmara [PL 2720/2023]. O texto segue para sanção presidencial.\n\nNa prática, o que muda?\n\n- Justificativa obrigatória: em caso de recusa, o banco terá até 5 dias úteis para apresentar um motivo escrito, técnico e objetivo.\n\n- Direito de recurso: o cliente poderá recorrer em até 30 dias úteis, e uma instância superior do banco terá 15 dias úteis para responder.\n\n- Multa: o descumprimento dos prazos pode gerar multa diária de R$ 10 mil.\n\nOs bancos continuam autorizados a negar serviços com base em análise individual de risco e a adotar medidas previstas nas  normas de prevenção à lavagem de dinheiro.\n\nAcompanhe as redes sociais da Câmara!\n\nAutora: @danicunhario (PL-RJ)\nRelator: @deputadoelmarnascimento (União-BA)",
+        "comments": 8,
+        "id": "4053797272848528462",
+        "likes": 26,
+        "mediaAspect": 800,
+        "mediaFingerprint": "acefa46faf909c929504a41a18dc32bd34ba94588c7c5c5d2d330623a6c0a4c0",
+        "mediaUrl": "https://scontent-iad6-1.cdninstagram.com/v/t39.30808-6/936173123_1629858875844232_1605811967693477751_n.jpg?stp=c0.45.1080.1350a_dst-jpg_e35_sh2.08_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA1Mzc5NzI3Mjg0ODUyODQ2Mg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5IaiJ9&_nc_ohc=1KmCkQ9aHPQQ7kNvwFJkgCU&_nc_oc=AdqIk6-v45kVhowTADp9CyqFHmvP37DrdKomOCjq0gS2E2ZF1PTNzA7LQunGw4DkITc&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=Bq_aYN3YTq-YKTlKkZ0VkQ&_nc_ss=7b70f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQXuksg5BmAiTgrVnVLmKgBQnZWpKvFcHrHpK9zp9T2I7A&oe=6B29142D",
+        "permalink": "https://www.instagram.com/p/DhB-yRHlXRO/",
+        "publishedAt": "2026-12-17T01:18:35+00:00",
+        "type": "image"
+      },
+      {
+        "caption": "Todos os anos, União, estados e municípios vão sentar para negociar questões trabalhistas com sindicatos, associações ou federações de servidores públicos. É o que prevê o [PL1893/26], aprovado pela Câmara.\n\nAs negociações podem tratar de:\n\n- reajuste salarial;\n- condições de trabalho;\n- prevenção a assédio;\n- teletrabalho;\n- saúde e segurança no trabalho; e\n- duração da jornada.\n\nEm caso de impasse, um mediador pode ser chamado para tentar avanços nas conversas.\n\nAs datas de abertura das negociações anuais serão definidas em leis, a serem aprovadas pelo Congresso Nacional, assembleias estaduais e câmaras municipais. Enquanto isso não for feito, a negociação está prevista para ocorrer entre janeiro e março.\n\nA aprovação do projeto era uma reivindicação de entidades representativas do funcionalismo público.\n\nAgora, a proposta vai ser analisada pelo Senado.\n\nQuer ficar por dentro de tudo o que seus representantes federais fazem? Acompanhe as redes da Câmara!\n\nAutor: Poder Executivo\nRelator: Deputado @depandrefigueiredo (PDT-CE)\n\n#servidores #sindicatos #camaradosdeputados",
+        "comments": 15,
+        "id": "4053736050397291108",
+        "likes": 212,
+        "mediaAspect": 800,
+        "mediaFingerprint": "1bb31b843aa7353712db0835273429a004c3a44f0de4e8e134cc332d316cc9c0",
+        "mediaUrl": "https://scontent-iad6-1.cdninstagram.com/v/t39.30808-6/961466614_1629782375851882_4504561709191105184_n.jpg?stp=c0.45.1080.1350a_dst-jpg_e35_sh2.08_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzczNjA1MDM5NzI5MTEwOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5IaiJ9&_nc_ohc=wvsk799nR-IQ7kNvwFoVDA3&_nc_oc=AdpRhRpn9KETswlPnFP5VRDU8fC3nr4FGDac9rGikgdZCC53bIOWUOeihCUz9l24fyc&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=Bq_aYN3YTq-YKTlKkZ0VkQ&_nc_ss=7b70f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQV16pz4y-Uk-2_dnW3PNaVazedtOczPBT2yGOUCyxM4qw&oe=6B290F83",
+        "permalink": "https://www.instagram.com/p/DhBw3XRICJk/",
+        "publishedAt": "2026-12-16T23:16:56+00:00",
+        "type": "image"
+      },
+      {
         "caption": "A redução da maioridade penal para 16 anos não será decidida pela Câmara neste ano [PEC 32/2015]. Também não será votado o projeto que equipara a misoginia ao crime de racismo [PL 896/23].\n\nO presidente da Câmara, deputado @hugomottapb, anunciou que os líderes partidários decidiram não  colocar as duas propostas na pauta do Plenário ainda em 2026. Segundo Motta, são temas polêmicos que precisam ser amadurecidos.\n\nEsta é a última semana de votações do ano.\n\nDê o play e confira o que falou o presidente.\n\n#maioridadepenal #misoginia #CamaradosDeputados",
-        "comments": 35,
+        "comments": 122,
         "id": "4053641816007511973",
-        "likes": 112,
+        "likes": 328,
         "mediaAspect": 562,
         "mediaFingerprint": "c02426cbd124c934e890b8d8f058d45a58eaa57ec43cd101c632061800400000",
-        "mediaUrl": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/957129120_18362196544174424_5770099743144832533_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzY0MTgxNjAwNzUxMTk3MzE4MzYyMTk2NTQxMTc0NDI0.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuQSJ9&_nc_ohc=dvzljFlNf5UQ7kNvwEaTHp2&_nc_oc=AdrBY0-o_hBJCsdikdapH9sgXo_LVxS4_--HZ-dfTZqX9GV2xfIH2yndowJJuP8Cqgk&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_gid=tuBaidEusz4xqE-iOUpHPA&_nc_ss=7b70f&_nc_ct=FQQlBhUKLDwVCBUEJQQAAAA&oh=00_AQVlwc05C8Np6GSgOT75lwnNtxHZrpWXzDCpu1_QYwfEUQ&oe=6B28C457",
+        "mediaUrl": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/957129120_18362196544174424_5770099743144832533_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzY0MTgxNjAwNzUxMTk3MzE4MzYyMTk2NTQxMTc0NDI0.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuQSJ9&_nc_ohc=dvzljFlNf5UQ7kNvwGKYRTc&_nc_oc=AdrysKceOQSY69WVLzYBvNmi8LqLjX9qqohDmjAduH43UYpVjriCHPFtaP2hfb-ctYw&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=Bq_aYN3YTq-YKTlKkZ0VkQ&_nc_ss=7b70f&_nc_ct=FQQlBhUKLDwVCBUEJQQAAAA&oh=00_AQUZrgWiGHpDLv-YrZBLafLGWRmTRaTFJ5KLe8mR5Q43Iw&oe=6B28FC97",
         "permalink": "https://www.instagram.com/p/DhBbcEpzA-l/",
         "publishedAt": "2026-12-16T20:10:02+00:00",
         "type": "video"
       },
       {
         "caption": "🎭 Confira a programação de férias no Congresso Nacional e faça seu agendamento por meio do link da bio.\n\n🚨Atenção! Os espetáculos do Visite Encena acontecem nos tours das 10h, 11h30, 14h e 15h30. Já os do Visita 360, nos tours entre 10h e 15h30, nos dias indicados.\n\nFOTOS:\n1 e 7: Carolina Curi/Agência Senado\n2: Jefferson Rudy/Agência Senado\n3: “O Sonho de Abdias”: Caixote\n4: “Encontro com Darcy”: Caixote\n5: “Eunice – a primeira senadora”: Jean Copetti/RP/Senado Federal\n6: Relações Públicas/Senado Federal\n8: Kayo Magalhães/Câmara dos Deputados",
-        "comments": 3,
+        "comments": 5,
         "id": "4053629590211618126",
-        "likes": 27,
+        "likes": 0,
         "mediaAspect": 1000,
         "mediaFingerprint": "0b6809382135ab34ab76ab272b6e8b3b8b36b336333ec71ac4bdd23fe0fbd4fb",
-        "mediaUrl": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/954687011_18404731174206702_919996162281459413_n.jpg?stp=c0.180.1081.1081a_dst-jpg_e35_s1080x1080_sh2.08_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzYyODk0NjEyMTI3NjQ1NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MS5zZHIucmVndWxhcl9waG90by5DMy5fXyJ9&_nc_ohc=8UPWZz0IqqEQ7kNvwG90Axf&_nc_oc=AdrEVLDso1olkeV-Q-jw3yY1fqpminlguYDBbiPzrjxvHau1RiAUvQGFFBSdyiNsVZc&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=tuBaidEusz4xqE-iOUpHPA&_nc_ss=7b70f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXFEkIgQ74KhAHImW5vz7xi2FIvonN5441OpVpsu45xBA&oe=6B28C155",
+        "mediaUrl": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/954687011_18404731174206702_919996162281459413_n.jpg?stp=c0.180.1081.1081a_dst-jpg_e35_s1080x1080_sh2.08_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzYyODk0NjEyMTI3NjQ1NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MS5zZHIucmVndWxhcl9waG90by5DMy5fXyJ9&_nc_ohc=8UPWZz0IqqEQ7kNvwEL_4t6&_nc_oc=Ado9V--v8kANHAPLIFjhYvG7U1c9dpqWtipxqIeGERBUvZK2Zx9L0CkB6sMU3wnaK1E&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=Bq_aYN3YTq-YKTlKkZ0VkQ&_nc_ss=7b70f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXPIXz16OMINCzJ0fWYIrBE2HKgBQBpfco1jY1-PUHsSA&oe=6B28F995",
         "permalink": "https://www.instagram.com/p/DhBYqKfk2VO/",
         "publishedAt": "2026-12-16T19:45:25+00:00",
         "type": "carousel"
       },
       {
         "caption": "A pauta do Plenário desta quarta-feira (16/12) tem 39 propostas para análise. Entre os temas que podem ser votados estão as regras para o uso da Inteligência Artificial, novos limites para enquadramento dos Microempreendedores Individuais, e dispensa de laudo médico para que estudantes tenham acesso à educação especial. Acompanhe as votações pelas redes da Câmara!",
-        "comments": 7,
+        "comments": 8,
         "id": "4053611776157794294",
-        "likes": 38,
+        "likes": 46,
         "mediaAspect": 563,
         "mediaFingerprint": "b4730c6c30503b52b520646c7580689068d265846da064807b889a20bc003c00",
-        "mediaUrl": "https://scontent-sea5-1.cdninstagram.com/v/t51.71878-15/955322090_1384853626986190_571816702915248305_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzYxMTc3NjE1Nzc5NDI5NDEwMDY4ODQzOTg3Mzk2NTI%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=4S7BBKU01oEQ7kNvwGmgDXD&_nc_oc=AdrnYxgVIkGpX6HQ4ygsosIT85csJBes1lqKP2l6Eryo2PDdLf05JAHD1gvxjKt5b_Q&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=tuBaidEusz4xqE-iOUpHPA&_nc_ss=7b70f&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQWjrKlXWMhjS0rT54r5MBxs3mRhJBlqQWuTMsKoIPaLcw&oe=6B28BEA3",
+        "mediaUrl": "https://scontent-iad6-1.cdninstagram.com/v/t51.71878-15/955322090_1384853626986190_571816702915248305_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzYxMTc3NjE1Nzc5NDI5NDEwMDY4ODQzOTg3Mzk2NTI%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=4S7BBKU01oEQ7kNvwEhGzgg&_nc_oc=AdqH7O5YJDMlVUuRlAWjuQdJRxeSHXc2hJSqlGaeehf6nc26G3C8pQwDCJTrOxexKi0&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=Bq_aYN3YTq-YKTlKkZ0VkQ&_nc_ss=7b70f&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQWF5DW69bO5lscpfWpUpfhzuhmGBmc8n3hZSY1zl4xDbA&oe=6B28F6E3",
         "permalink": "https://www.instagram.com/p/DhBUm73Ob_2/",
         "publishedAt": "2026-12-16T19:10:52+00:00",
         "type": "video"
       },
       {
         "caption": "O presidente da Câmara, @hugomottapb, fez um balanço dos dois anos em que está no comando da Casa. Motta tomou posse em fevereiro de 2025. A eleição para a nova Mesa Diretora da Câmara, que inclui a escolha do presidente, acontece no dia 1º de fevereiro de 2027.\n\nO deputado destacou o volume de propostas analisadas e aprovadas nos últimos dois anos. Segundo ele, a Câmara não havia registrado, em anos legislativos anteriores, uma produção semelhante à do período de sua gestão.\n\nEntre os temas que destacou estão projetos relacionados à defesa dos direitos das mulheres, à segurança pública, à assistência social, ao agronegócio, à inovação e à tecnologia. Motta também mencionou propostas de interesse das bancadas feminina, negra e evangélica.\n\nConfira no vídeo!\n\n#CâmaradosDeputados\n#ProduçãoLegislativa\n#BalançoPresidênciadaCâmara",
-        "comments": 138,
+        "comments": 222,
         "id": "4053557655951021091",
-        "likes": 155,
+        "likes": 226,
         "mediaAspect": 563,
         "mediaFingerprint": "0002c94832b6229e5248cec498ef776962e1b360f3102b282b4dc9e026000000",
-        "mediaUrl": "https://scontent-sea5-1.cdninstagram.com/v/t51.71878-15/958295307_1679930507165465_1563194854250110973_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzU1NzY1NTk1MTAyMTA5MTMzODc1NTA5NjQ3ODA4NDU%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=7Knb12h8e2wQ7kNvwHJsfvs&_nc_oc=AdqVu2v-Wr21jJM3QLUFExysOwcQHUdpQ58BJcmNEIrfVyLBqIfF2eUzonXddrirOwE&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=tuBaidEusz4xqE-iOUpHPA&_nc_ss=7b70f&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQUv20awBd6AaOYxMhvat7VPr_QpY1rOUxU2wpDDPELNFg&oe=6B28E271",
+        "mediaUrl": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/958295307_1679930507165465_1563194854250110973_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzU1NzY1NTk1MTAyMTA5MTMzODc1NTA5NjQ3ODA4NDU%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=7Knb12h8e2wQ7kNvwHnqzjf&_nc_oc=AdoG9lLbTEkKXW7EBiwmFXmMcNRbjAyEjUEXd7VoLhxR5qgzG4IWgeQFtAqrJIUQSGM&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=Bq_aYN3YTq-YKTlKkZ0VkQ&_nc_ss=7b70f&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQXmjMvYkhurBipcSL8rgRHkChekPKYT_qRcKAhZNqwm7g&oe=6B291AB1",
         "permalink": "https://www.instagram.com/p/DhBITYfhpQj/",
         "publishedAt": "2026-12-16T17:23:22+00:00",
         "type": "video"
-      },
-      {
-        "caption": "A escala 5x2 começou a valer. Uma mudança histórica para os trabalhadores, que nasceu da sociedade, passou pela Câmara e agora vira realidade.\n\nMas o aumento de um dia de folga semanal divide opiniões.\n\nEmpresários argumentam que seus negócios correm risco de não sobreviver. Justificam que será necessário optar por duas medidas que consideraram negativas. A primeira, é passar menos tempo funcionando, o que pode diminuir o faturamento. A outra saída é contratar mais gente, o que aumenta os custos e isso seria repassado para o preço final dos produtos.\n\nJá os trabalhadores comemoram o que chamam de ganho de qualidade de vida. Eles projetam mais tempo com a família, para os estudos e mais momentos de lazer em suas vidas.\n\nE você, o que acha da nova escala de trabalho? Como foi a adaptação por aí?\n\nSe ainda resta alguma dúvida, a gente fez uma entrevista respondendo as principais perguntas práticas: o que pode e não pode, como fica a distribuição de folgas e para quem vale a nova escala. Não fique com dúvidas, é só ir no site: cd.leg.br/mecontamais.\n\n#5x2 #fimdaescala6x1 #camaradosdeputados",
-        "comments": 48,
-        "id": "4053383768969623394",
-        "likes": 276,
-        "mediaAspect": 563,
-        "mediaFingerprint": "4f8603f8d0ffc10fcb30eb74c754d554cd54d554d554d54c1c4b01d0e0328e08",
-        "mediaUrl": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/958686491_18362160856174424_8965794703116671740_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzM4Mzc2ODk2OTYyMzM5NDE4MzYyMTYwODUzMTc0NDI0.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYwMC5zZHIudmlkZW9fZGVmYXVsdF9jb3Zlcl9mcmFtZS5DMy5fSyJ9&_nc_ohc=BFv8mRUFnHYQ7kNvwH5eS4K&_nc_oc=Adoy8fN_mjEptJ8E0j7uoyAI5LvL2THaTQrui_rSRnUZhzSXXD8EjW5wdkIMVrJJASM&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=tuBaidEusz4xqE-iOUpHPA&_nc_ss=7b70f&_nc_ct=FQQlBhUKLDwVCBUEJQQAAAA&oh=00_AQUGjVoY3regDschep_z4t68Y0SwPGgfTCraPjj2WbWrkg&oe=6B28E333",
-        "permalink": "https://www.instagram.com/p/DhAgw_nxLdi/",
-        "publishedAt": "2026-12-16T11:38:06+00:00",
-        "type": "video"
-      },
-      {
-        "caption": "O Desenrola 3.0 foi aprovado na Câmara, com a inclusão dos microempreendedores individuais (MEIs)! 💰💰💰\n\nEsta é a terceira edição do programa de renegociação de dívidas criado pelo governo federal. O texto original beneficiava apenas as pessoas físicas.\n\nO programa funciona por meio da compra de carteiras de dívidas pelo governo, com desconto mínimo de 90%. Foram reservados R$ 15 bilhões para esta etapa.\n\nPara o devedor, o desconto na dívida pode chegar até o percentual alcançado pelo governo na compra da carteira. Ou seja, pode ser maior que 90%. Ele pode quitar o saldo restante à vista ou em parcelas, com acréscimo de juros.\n\nMas há algumas regras para aderir ao programa. O valor original da dívida tem que ser inferior a R$ 10 mil. O tempo de atraso no pagamento deve ser entre 2 anos e 4 anos e meio.\n\nA lógica do Desenrola é permitir que as famílias se livrem das dívidas e possam aumentar o consumo, fazendo a economia girar.\n\nTexto segue para o Senado.\n\nAcompanhe as redes da Câmara!\n\n#DesenrolaBrasil #MEI #Microempreendedor #Dívida #CâmaraDosDeputados",
-        "comments": 9,
-        "id": "4053099358220359604",
-        "likes": 225,
-        "mediaAspect": 800,
-        "mediaFingerprint": "13c01b88279039243319b209131038647242e341c160c372f3326a336c307c31",
-        "mediaUrl": "https://scontent-sea5-1.cdninstagram.com/v/t39.30808-6/930356301_1628793202617466_379075572107087096_n.jpg?stp=c0.45.1080.1350a_dst-jpg_e35_sh2.08_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzA5OTM1ODIyMDM1OTYwNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5IaiJ9&_nc_ohc=iPmJ9k4LogIQ7kNvwHIjyf0&_nc_oc=AdrxlTslhRDWwRnkTFOC0F_19qzJt-9wb-BQTVTow0DQvoveik-d4WdVtIbhLepUv-0&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=tuBaidEusz4xqE-iOUpHPA&_nc_ss=7b70f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQV8KowBcYMG8OuM8fSkILYsD2CL7fYLK7NKkpFLGFUgVw&oe=6B28DCAB",
-        "permalink": "https://www.instagram.com/p/Dg_gGReFpe0/",
-        "publishedAt": "2026-12-16T02:11:57+00:00",
-        "type": "image"
       }
     ],
-    "publicCheckedAt": "2026-12-16T21:12:41.420988+00:00",
+    "publicCheckedAt": "2026-12-17T01:48:50.092870+00:00",
     "publicCountChangedAt": "2026-12-16T21:12:41.420988+00:00",
     "publicFollowers": 410519,
     "source": "embed_observed"
@@ -331,7 +337,7 @@
         "permalink": "https://www.kwai.com/@camaradosdeputados/video/5250784328533986691",
         "publishedAt": "2026-12-16T20:23:34+00:00",
         "type": "video",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/17/04/BMjAyNjEyMTcwNDE4NTZfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTgwOTAwODY3Nl8yXzM=_b_B3bbf70ac2ed80d78a5bb77c255fb9704.mp4?tag=1-1797455564-s-0-0pakrtdgjv-2b25ad0944df01d3"
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/17/04/BMjAyNjEyMTcwNDE4NTZfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTgwOTAwODY3Nl8yXzM=_b_B3bbf70ac2ed80d78a5bb77c255fb9704.mp4?tag=1-1797472136-s-0-33kb7opcjh-d86c5e479e9c6773"
       },
       {
         "caption": "O presidente da Câmara, Hugo Motta, fez um balanço dos dois anos em que está no comando da Casa. Motta tomou posse em fevereiro de 2025. A eleição para a nova Mesa Diretora da Câmara, que inclui a escolha do presidente, acontece no dia 1º de fevereiro de 2027. Confira no vídeo! a #CâmaradosDeputados #ProduçãoLegislativa #BalançoPresidênciadaCâmara",
@@ -342,18 +348,18 @@
         "permalink": "https://www.kwai.com/@camaradosdeputados/video/5211659303569106515",
         "publishedAt": "2026-12-16T18:45:28+00:00",
         "type": "video",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/17/02/BMjAyNjEyMTcwMjM2MzZfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTgwODY4NTQwOV8yXzM=_b_B1a614f0fe0516edc19fcdbb80577e484.mp4?tag=1-1797455564-s-0-k6ope301zd-b7240196ac6284d7"
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/17/02/BMjAyNjEyMTcwMjM2MzZfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTgwODY4NTQwOV8yXzM=_b_B1a614f0fe0516edc19fcdbb80577e484.mp4?tag=1-1797472136-s-0-mhnfh1pwok-9a3317891624db2e"
       },
       {
         "caption": "Fim da 6x1!! Quem trabalha por escala vai ter 5x2? Bora resolver essa dúvida ai! 😂 Dá o play! #camaradosdeputados #escala5x2 #fimda6x1 #clt",
         "id": "5236992053459194321",
         "mediaAspect": 562,
         "mediaFingerprint": "9e5ffe7cbe49a2189664e746614ed32ed27e2619e5df71ac31ae339e339c36e0",
-        "mediaUrl": "https://p15-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzE2LzIxL0JNakF5TmpFeU1UWXlNVEl4TlRoZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGd3TnpVME5Ua3pNbDh5WHpNPV9vdXVfQjFkY2U3MWM4NzcwYTM1OWViODMwNDkyYzQ0MWQ4OWE2LndlYnA.webp",
+        "mediaUrl": "https://p16-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzE2LzIxL0JNakF5TmpFeU1UWXlNVEl4TlRoZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGd3TnpVME5Ua3pNbDh5WHpNPV9vdXVfQjFkY2U3MWM4NzcwYTM1OWViODMwNDkyYzQ0MWQ4OWE2LndlYnA.webp",
         "permalink": "https://www.kwai.com/@camaradosdeputados/video/5236992053459194321",
         "publishedAt": "2026-12-16T13:28:40+00:00",
         "type": "video",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/16/21/BMjAyNjEyMTYyMTIxNThfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTgwNzU0NTkzMl8yXzM=_b_B34979c99ef1e1fb48f5939fa15ffddaf.mp4?tag=1-1797455564-s-0-pjb8tntoqk-05e6eb4b8466b718"
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/16/21/BMjAyNjEyMTYyMTIxNThfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTgwNzU0NTkzMl8yXzM=_b_B34979c99ef1e1fb48f5939fa15ffddaf.mp4?tag=1-1797472136-s-0-ag7e5aaxfb-391fa5dc0024d07c"
       },
       {
         "caption": "O ano tá quase acabando e a gente BRI-LHOU! Pega esse recap. #camaradosdeputados #trend #2026 #recap #retrospectiva",
@@ -364,36 +370,36 @@
         "permalink": "https://www.kwai.com/@camaradosdeputados/video/5200118829528806720",
         "publishedAt": "2026-12-15T23:01:31+00:00",
         "type": "video",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/16/06/BMjAyNjEyMTYwNjU0NTRfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTgwNTI0NTQxMl8yXzM=_b_B57045ccfb242e9fbb2d2a6dad9f37db3.mp4?tag=1-1797455564-s-0-queflzfi9i-955b67d81318f805"
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/16/06/BMjAyNjEyMTYwNjU0NTRfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTgwNTI0NTQxMl8yXzM=_b_B57045ccfb242e9fbb2d2a6dad9f37db3.mp4?tag=1-1797472136-s-0-ihpimf7gbs-6d5fa7a0f6b0211a"
       },
       {
         "caption": "Final do ano cheio de compromissos? Por aqui também. Isso tudo só nesta semana. Acompanhe tudo por aqui. #camaradosdeputados #agendadasemana #trend",
         "id": "5258665628247000476",
         "mediaAspect": 562,
         "mediaFingerprint": "c35111c08cce2392186019781b5c122c127d193028b28cb324b7fcb625a49c5c",
-        "mediaUrl": "https://p16-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzE1LzA2L0JNakF5TmpFeU1UVXdOalF6TXpCZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGd3TURreU5qSTRNRjh5WHpNPV9vdXVfQmRiZjVmMjQwMjNkYTZlMGNmMzIxMTRkMTJhZDU5ZDIxLndlYnA.webp",
+        "mediaUrl": "https://p15-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzE1LzA2L0JNakF5TmpFeU1UVXdOalF6TXpCZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGd3TURreU5qSTRNRjh5WHpNPV9vdXVfQmRiZjVmMjQwMjNkYTZlMGNmMzIxMTRkMTJhZDU5ZDIxLndlYnA.webp",
         "permalink": "https://www.kwai.com/@camaradosdeputados/video/5258665628247000476",
         "publishedAt": "2026-12-14T22:47:33+00:00",
         "type": "video",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/15/06/BMjAyNjEyMTUwNjQzMzBfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTgwMDkyNjI4MF8yXzM=_b_B3921f3b7d992648ac75a851ce4f68f06.mp4?tag=1-1797455564-s-0-xqge3cjuwg-1bd32f6e4ca0f083"
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/15/06/BMjAyNjEyMTUwNjQzMzBfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTgwMDkyNjI4MF8yXzM=_b_B3921f3b7d992648ac75a851ce4f68f06.mp4?tag=1-1797472136-s-0-ltajjgb0ln-bc5083ba60c08224"
       },
       {
         "caption": "Uma viagem pro Nordeste, segredos de família e um passado cheio de coisas pra resolver. Marilene Felinto conta essa história em Corsária. #camaradosdeputados #booktok #literatura #livros",
         "id": "5244591876070245829",
         "mediaAspect": 562,
         "mediaFingerprint": "50d9d8dd81d534cc9469863c869d8c8d033f603364d3661b6333669258d24d92",
-        "mediaUrl": "https://p16-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzEyLzA0L0JNakF5TmpFeU1USXdORE14TUROZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGM0T0RNeE5qUXlPRjh5WHpNPV9vdXVfQjdiMWFkMzg4Zjc2NmQ4NzEwZjk5MjI1OTdmOTE2Mjg0LndlYnA.webp",
+        "mediaUrl": "https://p1-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzEyLzA0L0JNakF5TmpFeU1USXdORE14TUROZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGM0T0RNeE5qUXlPRjh5WHpNPV9vdXVfQjdiMWFkMzg4Zjc2NmQ4NzEwZjk5MjI1OTdmOTE2Mjg0LndlYnA.webp",
         "permalink": "https://www.kwai.com/@camaradosdeputados/video/5244591876070245829",
         "publishedAt": "2026-12-11T20:42:52+00:00",
         "type": "video",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/12/04/BMjAyNjEyMTIwNDMxMDNfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc4ODMxNjQyOF8yXzM=_b_Bb15c264f49259c48209e5a63e12a5ed2.mp4?tag=1-1797455564-s-0-dk3ru7zyxy-608e0e2723cc0436"
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/12/04/BMjAyNjEyMTIwNDMxMDNfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTc4ODMxNjQyOF8yXzM=_b_Bb15c264f49259c48209e5a63e12a5ed2.mp4?tag=1-1797472136-s-0-i5kcupe4rt-0c0c246728777cb1"
       }
     ],
     "postsLimited": false,
-    "postsObservedAt": "2026-12-16T21:12:43.465507+00:00"
+    "postsObservedAt": "2026-12-17T01:48:55.088615+00:00"
   },
   "linkedin": {
-    "observedAt": "2026-12-16T21:12:43.465507+00:00",
+    "observedAt": "2026-12-17T01:48:55.088615+00:00",
     "posts": [
       {
         "caption": "Por trás de cada mandato existe uma engrenagem de apoio que quase ninguém vê. \n\nNo episódio de hoje do Por Trás da Câmara, apresentamos o Deapa, o Departamento de Apoio Parlamentar, que atende deputados, gabinetes e lideranças e conecta suas demandas ao restante da Casa.\n\nDo cadastro e da biometria à gráfica e à cota postal, o Deapa está no meio do caminho de serviços que fazem a rotina parlamentar funcionar. \n\n⏯️ Assista e conheça o departamento por dentro.\n\n#PorTrásDaCâmara #CâmaraDosDeputados #ApoioParlamentar #GestãoPública",
@@ -525,7 +531,7 @@
       }
     ],
     "postsLimited": false,
-    "postsObservedAt": "2026-12-16T21:12:43.465507+00:00"
+    "postsObservedAt": "2026-12-17T01:48:55.088615+00:00"
   },
   "pinterest": {
     "posts": [
@@ -644,7 +650,6 @@
     "postsObservedAt": "2026-12-13T01:59:40.847427+00:00"
   },
   "postErrors": {
-    "facebook": "public_posts_unavailable:facebook_public_posts_unavailable",
     "pinterest": "public_posts_unavailable:pinterest_public_posts_unavailable",
     "tiktok": "public_posts_unavailable:HTTPError",
     "x": "timeline_unavailable_original_links_only"
@@ -721,14 +726,14 @@
         "id": "4053642466070211382",
         "mediaAspect": 563,
         "mediaFingerprint": "c02426cbd124d93cea50b859f0c9d4515863a57ec474d881c612061800400000",
-        "mediaUrl": "https://scontent-sea5-2.cdninstagram.com/v/t51.71878-15/960440944_3350285225360443_9112771874902627883_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzY0MjQ2NjA3MDIxMTM4Mg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuTiJ9&_nc_ohc=usQ_S2IgAYUQ7kNvwHhz03M&_nc_oc=AdoDo1RSZVN_VesFRnMFhoQc4U9xvliQjLc0rCVHwkygL4v0uWLi_RcFjnnqrMx1nKY&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_gid=LBMyddwZ0iEop-VBJ7HX3g&_nc_ss=7b30f&_nc_ct=FQQlAhUKLDwVCBUKJQQAAAA&oh=00_AQWhS_XK_8xh7q38OPg5h0Md_KbrXKA0afjWEJK_rPBTAg&oe=6B28D768",
+        "mediaUrl": "https://scontent-iad3-2.cdninstagram.com/v/t51.71878-15/960440944_3350285225360443_9112771874902627883_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzY0MjQ2NjA3MDIxMTM4Mg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuTiJ9&_nc_ohc=usQ_S2IgAYUQ7kNvwFu0Udn&_nc_oc=AdoUmMk8-Js4XEMjPK-LlIfjr3MxJ17yTmNJZ6BHIR1GgdHszSpcZkzEzrxapuDba-M&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=zrBe1jUVIVz_zP7evH8raw&_nc_ss=7b30f&_nc_ct=FQQlAhUKLDwVCBUKJQQAAAA&oh=00_AQXeJj7w3FT2HJ5KRuTL3xpLCJhCj6LM8ZPq7f57VoyrFw&oe=6B290FA8",
         "mediaUrls": [
-          "https://scontent-sea5-2.cdninstagram.com/v/t51.71878-15/960440944_3350285225360443_9112771874902627883_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzY0MjQ2NjA3MDIxMTM4Mg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuTiJ9&_nc_ohc=usQ_S2IgAYUQ7kNvwHhz03M&_nc_oc=AdoDo1RSZVN_VesFRnMFhoQc4U9xvliQjLc0rCVHwkygL4v0uWLi_RcFjnnqrMx1nKY&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_gid=LBMyddwZ0iEop-VBJ7HX3g&_nc_ss=7b30f&_nc_ct=FQQlAhUKLDwVCBUKJQQAAAA&oh=00_AQWhS_XK_8xh7q38OPg5h0Md_KbrXKA0afjWEJK_rPBTAg&oe=6B28D768"
+          "https://scontent-iad3-2.cdninstagram.com/v/t51.71878-15/960440944_3350285225360443_9112771874902627883_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzY0MjQ2NjA3MDIxMTM4Mg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuTiJ9&_nc_ohc=usQ_S2IgAYUQ7kNvwFu0Udn&_nc_oc=AdoUmMk8-Js4XEMjPK-LlIfjr3MxJ17yTmNJZ6BHIR1GgdHszSpcZkzEzrxapuDba-M&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=zrBe1jUVIVz_zP7evH8raw&_nc_ss=7b30f&_nc_ct=FQQlAhUKLDwVCBUKJQQAAAA&oh=00_AQXeJj7w3FT2HJ5KRuTL3xpLCJhCj6LM8ZPq7f57VoyrFw&oe=6B290FA8"
         ],
         "permalink": "https://www.threads.com/@camaradosdeputados/post/DhBbliEjas2",
         "publishedAt": "2026-12-16T20:11:24+00:00",
         "type": "video",
-        "videoUrl": "https://scontent-sea5-1.cdninstagram.com/o1/v/t16/f2/m84/AQOfyG4DJ2o3csE2-Ct5oAr3L6Ux46HImfLz_9jTRdPAV3ffC6w5baq9rrdZ401nAWsjxX4R2sFKjZJs1Q638km6Hte2W2s-c_IGTuA.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ohc=jm5mSzhG-sQQ7kNvwHJ-54U&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy43MjAuZGFzaF9iYXNlbGluZV8xX3YxIiwieHB2X2Fzc2V0X2lkIjoxNzk5NzY0NzkwMTExOTEyNiwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMTY0LCJkdXJhdGlvbl9zIjo0OCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=b16171cd5d54abab&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC8wNUIzRDFDQzMwQTc0RkRCOTdDRUVGOTg5MzM0NzQwOV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzY1NDRENkUwQTkzNjRBRDE5RUVFQTZFMzIxRjcxNjlEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACasyoKf_rD4PxUCKAJDMywXQEgVP3ztkWgYEmRhc2hfYmFzZWxpbmVfMV92MREAdeoHZeieAQA&_nc_gid=LBMyddwZ0iEop-VBJ7HX3g&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U99eaQoPjL1xH1yYXPpyEFi9Fh7aXIDtUHz8v04ihYuvGY0iyRdVTRXnMCYZ2Q7uGh62F5TTZSkWQRt6UrP4CSYXFfnx71jJbSeBwqP9ycUO6gXQaNy2xt0c8v0&oh=00_AQWcOEgK0jiZ6BXJiloUBf_JywcIwFa5RP3k2SdW-2jPLw&oe=6B24CF55"
+        "videoUrl": "https://scontent-iad3-1.cdninstagram.com/o1/v/t16/f2/m84/AQOfyG4DJ2o3csE2-Ct5oAr3L6Ux46HImfLz_9jTRdPAV3ffC6w5baq9rrdZ401nAWsjxX4R2sFKjZJs1Q638km6Hte2W2s-c_IGTuA.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_ohc=jm5mSzhG-sQQ7kNvwFZlWCz&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy43MjAuZGFzaF9iYXNlbGluZV8xX3YxIiwieHB2X2Fzc2V0X2lkIjoxNzk5NzY0NzkwMTExOTEyNiwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMTY0LCJkdXJhdGlvbl9zIjo0OCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=b16171cd5d54abab&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC8wNUIzRDFDQzMwQTc0RkRCOTdDRUVGOTg5MzM0NzQwOV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzY1NDRENkUwQTkzNjRBRDE5RUVFQTZFMzIxRjcxNjlEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACasyoKf_rD4PxUCKAJDMywXQEgVP3ztkWgYEmRhc2hfYmFzZWxpbmVfMV92MREAdeoHZeieAQA&_nc_gid=zrBe1jUVIVz_zP7evH8raw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U4S-eCS-LjEQkgsRF2xU6QUoJpKW82ORIIXW5w1TIynrdiLXVTv-FqCSmFUSXrGUgd165pLLmO1oNiIw8qFkeSFaKRRzwSzIExS8L7oGgRgy4pZJHzs8K8-GRwU&oh=00_AQVTrAPLHV7BOg3_j0ZD4q_FsTiaupeDLCii4Agjmgmcpg&oe=6B250795"
       },
       {
         "caption": "Está aberta a sessão do Plenário desta quarta-feira (16/12). Deputados iniciam com seus discursos: https://youtube.com/live/EafBTiWmMLU?feature=share",
@@ -755,9 +760,9 @@
         "id": "4053420094130681928",
         "mediaAspect": 1619,
         "mediaFingerprint": "cc9b6c9366536433e2bc8cdf1177256f095f48c748eb41ce79c119ce62d1669f",
-        "mediaUrl": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/966321538_17997609399119126_776600840915740471_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzQyMDA5NDEzMDY4MTkyOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMzE5LnNkci5yZWd1bGFyX3Bob3RvLkMzLl8wIn0%3D&_nc_ohc=N1npVb71vMcQ7kNvwEgzXEO&_nc_oc=AdplXt6sF-4Waljy7qSbZgq5D7r1Gcnky1h4d1n_choKq565KAD-n_01L4T22OWNFEM&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=LBMyddwZ0iEop-VBJ7HX3g&_nc_ss=7b30f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQUXp4LPT2wH9zlJx6LaY6-mbAmLcDP2LgRfEtki7V71kA&oe=6B28BE97",
+        "mediaUrl": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/966321538_17997609399119126_776600840915740471_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzQyMDA5NDEzMDY4MTkyOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMzE5LnNkci5yZWd1bGFyX3Bob3RvLkMzLl8wIn0%3D&_nc_ohc=N1npVb71vMcQ7kNvwFFaGPX&_nc_oc=Adoh8soAIBaQk28ITSVfpd0yrhfEylSi0dA2huxFAfnuQfe4xpxczzIkQOf8rtu7QOQ&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=zrBe1jUVIVz_zP7evH8raw&_nc_ss=7b30f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQXu1ylwgUUBwIg47scjTL3pT-jlzNKcWlgfGXTH_KI9MA&oe=6B28F6D7",
         "mediaUrls": [
-          "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/966321538_17997609399119126_776600840915740471_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzQyMDA5NDEzMDY4MTkyOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMzE5LnNkci5yZWd1bGFyX3Bob3RvLkMzLl8wIn0%3D&_nc_ohc=N1npVb71vMcQ7kNvwEgzXEO&_nc_oc=AdplXt6sF-4Waljy7qSbZgq5D7r1Gcnky1h4d1n_choKq565KAD-n_01L4T22OWNFEM&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=LBMyddwZ0iEop-VBJ7HX3g&_nc_ss=7b30f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQUXp4LPT2wH9zlJx6LaY6-mbAmLcDP2LgRfEtki7V71kA&oe=6B28BE97"
+          "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/966321538_17997609399119126_776600840915740471_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzQyMDA5NDEzMDY4MTkyOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMzE5LnNkci5yZWd1bGFyX3Bob3RvLkMzLl8wIn0%3D&_nc_ohc=N1npVb71vMcQ7kNvwFFaGPX&_nc_oc=Adoh8soAIBaQk28ITSVfpd0yrhfEylSi0dA2huxFAfnuQfe4xpxczzIkQOf8rtu7QOQ&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=zrBe1jUVIVz_zP7evH8raw&_nc_ss=7b30f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQXu1ylwgUUBwIg47scjTL3pT-jlzNKcWlgfGXTH_KI9MA&oe=6B28F6D7"
         ],
         "permalink": "https://www.threads.com/@camaradosdeputados/post/DhApBmEFvhI",
         "publishedAt": "2026-12-16T12:49:11+00:00",
@@ -766,13 +771,13 @@
       }
     ],
     "postsLimited": false,
-    "postsObservedAt": "2026-12-16T21:12:43.465507+00:00"
+    "postsObservedAt": "2026-12-17T01:48:55.088615+00:00"
   },
   "tiktok": {
     "change24h": null,
-    "followers": 155100,
+    "followers": 155500,
     "handle": "@camaradosdeputados",
-    "observedAt": "2026-12-16T21:12:41.420988+00:00",
+    "observedAt": "2026-12-17T01:48:50.092870+00:00",
     "posts": [
       {
         "caption": "O presidente da Câmara, @Hugo Motta , fez um balanço dos dois anos em que está no comando da Casa. Motta tomou posse em fevereiro de 2025. A eleição para a nova Mesa Diretora da Câmara, que inclui a escolha do presidente, acontece no dia 1º de fevereiro de 2027. Confira no vídeo! #CâmaradosDeputados #ProduçãoLegislativa #BalançoPresidênciadaCâmara",
@@ -1000,6 +1005,6 @@
     "change24h": null,
     "followers": 1510000,
     "handle": "@camaradosdeputadosoficial",
-    "observedAt": "2026-12-16T21:12:41.420988+00:00"
+    "observedAt": "2026-12-17T01:48:50.092870+00:00"
   }
 }
