@@ -464,6 +464,31 @@
       "collectedAt": "2026-12-19T11:04:43.388734+00:00",
       "followers": 666322,
       "network": "facebook"
+    },
+    {
+      "collectedAt": "2026-12-19T15:27:50.327939+00:00",
+      "followers": 414213,
+      "network": "instagram"
+    },
+    {
+      "collectedAt": "2026-12-19T15:27:50.327939+00:00",
+      "followers": 1085363,
+      "network": "x"
+    },
+    {
+      "collectedAt": "2026-12-19T15:27:50.327939+00:00",
+      "followers": 1510000,
+      "network": "youtube"
+    },
+    {
+      "collectedAt": "2026-12-19T15:27:50.327939+00:00",
+      "followers": 156600,
+      "network": "tiktok"
+    },
+    {
+      "collectedAt": "2026-12-19T15:27:50.327939+00:00",
+      "followers": 666326,
+      "network": "facebook"
     }
   ],
   "schemaVersion": 1
