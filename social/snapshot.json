@@ -215,61 +215,63 @@
       }
     ],
     "postsLimited": false,
-    "postsObservedAt": "2026-12-23T02:33:16.146131+00:00"
+    "postsObservedAt": "2026-12-23T09:12:07.348354+00:00"
   },
-  "collectedAt": "2026-12-23T02:33:13.754056+00:00",
-  "errors": {},
+  "collectedAt": "2026-12-23T09:12:01.831831+00:00",
+  "errors": {
+    "x": "x:404,404,404"
+  },
   "facebook": {
-    "change24h": -33,
-    "followers": 666227,
+    "change24h": -39,
+    "followers": 666214,
     "handle": "@camaradeputados",
-    "observedAt": "2026-12-23T02:33:13.754056+00:00",
+    "observedAt": "2026-12-23T09:12:01.831831+00:00",
     "posts": [
       {
         "caption": "Medidas de apoio a iniciativas inovadoras na Amazônia Legal preveem incentivo para projetos de tecnologia, ciência, impacto social e meio ambiente. Aprovado em comissão, com relatoria de Erika Kokay (PT-DF), texto segue em análise [PL 6946/2025]. Veja: https://cd.leg.br/tSOCyQ3w1_",
         "id": "1636135301883256",
         "mediaAspect": 1624,
         "mediaFingerprint": "1e873e031f11379316813ec13f1136133e862331231e469c468d469b9335112d",
-        "mediaUrl": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.99422-6/976372310_2565490373977490_1905469251332491123_n.png?stp=dst-jpg_tt6&cstp=mx768x473&ctp=s768x473&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=4eEJ3r1mx0wQ7kNvwHWm5cH&_nc_oc=AdoMKpXeGd7qIBZ-j3DCRavyCHhOrYWqDNekiyX5xXROX1Jd8O8RGCHHfDoOLCNnyAU&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=i1YB4Tb_qEsBJLM2eeFSJQ&_nc_ss=7b30f&oh=00_AQU1o-4SIDxzqlA4PnvGbzlh-sZFJMoasXLdrGBz8M9jfA&oe=6B30E984",
+        "mediaUrl": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.99422-6/976372310_2565490373977490_1905469251332491123_n.png?stp=dst-jpg_tt6&cstp=mx768x473&ctp=s768x473&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=4eEJ3r1mx0wQ7kNvwHUIBlQ&_nc_oc=AdqwjxmydSaxPlCFnW9z0l4SWwYVEef1JzSAuPSjVCZB_kQi_DQdG5orghewItvdyVE&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=YbFq0Z0-XR6nMBSrDHDaOg&_nc_ss=7b30f&oh=00_AQX3f_qw7QkcF7XbCbo-BfEn8JA41uZR8f6WQDOViaYm8Q&oe=6B315A04",
         "mediaUrls": [
-          "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.99422-6/976372310_2565490373977490_1905469251332491123_n.png?stp=dst-jpg_tt6&cstp=mx768x473&ctp=s768x473&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=4eEJ3r1mx0wQ7kNvwHWm5cH&_nc_oc=AdoMKpXeGd7qIBZ-j3DCRavyCHhOrYWqDNekiyX5xXROX1Jd8O8RGCHHfDoOLCNnyAU&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=i1YB4Tb_qEsBJLM2eeFSJQ&_nc_ss=7b30f&oh=00_AQU1o-4SIDxzqlA4PnvGbzlh-sZFJMoasXLdrGBz8M9jfA&oe=6B30E984"
+          "https://scontent-ord5-2.xx.fbcdn.net/v/t39.99422-6/976372310_2565490373977490_1905469251332491123_n.png?stp=dst-jpg_tt6&cstp=mx768x473&ctp=s768x473&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=4eEJ3r1mx0wQ7kNvwHUIBlQ&_nc_oc=AdqwjxmydSaxPlCFnW9z0l4SWwYVEef1JzSAuPSjVCZB_kQi_DQdG5orghewItvdyVE&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=YbFq0Z0-XR6nMBSrDHDaOg&_nc_ss=7b30f&oh=00_AQX3f_qw7QkcF7XbCbo-BfEn8JA41uZR8f6WQDOViaYm8Q&oe=6B315A04"
         ],
-        "permalink": "https://www.facebook.com/camaradeputados/posts/pfbid02hJ7YzJXpj7di422ZnxmfzTzttEuYe4mPFnvw3BZdzFo286jQzbDqP2mTHLQ9J3Pol",
+        "permalink": "https://www.facebook.com/camaradeputados/posts/pfbid0dGWqWVLG4Fn6dn6bMySytWJKrdQqmn5ciCXr2YwprY9vmUPTHGGfbRVykvjhZJivl",
         "publishedAt": "2026-12-22T20:37:25+00:00",
         "type": "image",
         "videoUrl": null
       }
     ],
     "postsLimited": false,
-    "postsObservedAt": "2026-12-23T02:33:16.146131+00:00"
+    "postsObservedAt": "2026-12-23T09:12:07.348354+00:00"
   },
   "instagram": {
     "change24h": null,
     "followers": 415203,
-    "followersObservedAt": "2026-12-23T02:33:13.754056+00:00",
+    "followersObservedAt": "2026-12-23T09:12:01.831831+00:00",
     "handle": "@camaradosdeputados",
-    "observedAt": "2026-12-23T02:33:13.754056+00:00",
+    "observedAt": "2026-12-23T09:12:01.831831+00:00",
     "posts": [
       {
         "caption": "O verão já começou! Com os dias mais ensolarados, você deve se cuidar mais também. \n\nA recomendação é usar protetor solar diariamente, lembra?! E se for tomar sol diretamente, não se esqueça de usar chapéu, óculos e roupas de proteção com filtro UV. \n\nNão dê bobeira porque o câncer de pele é o mais comum no Brasil, mas também é uma doença que pode ser prevenida. ☀️ \n\nO Dezembro Laranja, campanha da Sociedade Brasileira de Dermatologia, reforça o tema “Cuide dos Sinais”. \n\nPor conta disso, rolou uma ação na Câmara que reuniu especialistas para levantar a discussão sobre proteção solar, diagnóstico precoce e acesso ao protetor solar pelo SUS, com foco em políticas públicas. Dá o play aí pra ver! \n\nE compartilhe este vídeo com quem passa muito tempo ao sol. 💛 \n\n#DezembroLaranja #verão #ProteçãoSolar #CâncerDePele #CâmaraDosDeputados",
-        "comments": 29,
+        "comments": 30,
         "id": "4057810933312833828",
-        "likes": 56,
+        "likes": 58,
         "mediaAspect": 562,
         "mediaFingerprint": "01b36a48be7014f343782dbf23d319d325da2ebb024b291ebc873f1680200004",
-        "mediaUrl": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/956254776_18362677894174424_8493722998385122730_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NzgxMDkzMzMxMjgzMzgyODE4MzYyNjc3ODkxMTc0NDI0.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuIUFiQ1FwQU5XZm9XIn0%3D&_nc_ohc=NDdgvRVvmAEQ7kNvwE6mzpB&_nc_oc=Adr93X2f1uL4tW6D6QXnP39o3fGPQ8XnZt_iXGDQ8VfOk9_HSOKT53GBU8DNEuy7wtc&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=NbvWKv0jIzZ42z8V5jpJ1g&_nc_ss=7b70f&_nc_ct=FQQlBhUKLDwVCBUEJQQAAAA&oh=00_AQWxf2T6FvnexkiCbODaYSq5TwkicXVdU3liyvcY7s0dgQ&oe=6B30FB53",
+        "mediaUrl": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/956254776_18362677894174424_8493722998385122730_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NzgxMDkzMzMxMjgzMzgyODE4MzYyNjc3ODkxMTc0NDI0.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuIUFiQ1FwQU5XZm9XIn0%3D&_nc_ohc=NDdgvRVvmAEQ7kNvwH9mTS1&_nc_oc=AdoScAiLTklJrqBvibfaT4Si0-6COcNLdicHmZjUmTojkkNtJzxgssZcJDrPKcekRhY&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=Tmi4rKpuk5lWSBO_eJzRrw&_nc_ss=7b70f&_nc_ct=FQQlBhUKLDwVCBUEJQQAAAA&oh=00_AQXJmSWSrq9qDbvqDC0Dci876Cd0Cq9iFiKlNCqNaPajaw&oe=6B316BD3",
         "permalink": "https://www.instagram.com/p/DhQPYttzskk/",
         "publishedAt": "2026-12-22T14:13:46+00:00",
         "type": "video"
       },
       {
         "caption": "Sabe aquele aparelho que estraga e ninguém consegue consertar? Quando a vida útil de um produto é reduzida de propósito, para forçar você a comprar outro, tem um nome difícil: obsolescência programada. 🤯 \n\nO [PL 805/2024], aprovado pela Câmara, quer acabar com isso e garantir que você possa consertar o que é seu. \n\nEle altera o Código de Defesa do Consumidor para assegurar o direito ao reparo e proibir práticas de obsolescência programada. \n\nO que muda: \n🔧 Fabricantes e importadores precisam oferecer peças por pelo menos 5 anos, contados da entrada do produto no mercado. \n📖 Também têm que fornecer informações e manuais necessários ao conserto e manter uma plataforma digital com oficinas independentes cadastradas. \n🚫 São consideradas práticas abusivas a redução de funcionalidades ou a aplicação de alertas de erro que limitem a utilização normal do produto, por causa de conserto realizado com peças usadas ou de terceiros. \n\n✅ A empresa não pode recusar o reparo só porque o conserto anterior foi feito fora da rede autorizada. A exceção é quando esse serviço comprometer, de forma definitiva, a qualidade ou a segurança do produto. \n\nQuem descumprir pode pagar multa de R$ 10 mil a R$ 50 mil. \n\nAgora o texto segue para a sanção do presidente da República. \n\nSe receber o OK, vira lei e as regras passam a valer 180 dias depois. \n\nVocê já passou por isso? Conta pra gente nos comentários! 👇 \n\n#direitodoconsumidor #obsolescênciaprogramada #vidautildeprodutos #direitodereparo",
-        "comments": 51,
+        "comments": 52,
         "id": "4057332909549526702",
-        "likes": 791,
+        "likes": 797,
         "mediaAspect": 750,
         "mediaFingerprint": "138031a01a6812643730095609d6186a29e629e736cd14704c33c952399b394e",
-        "mediaUrl": "https://scontent-sjc6-1.cdninstagram.com/v/t51.71878-15/962681016_2436106633888810_8010162204878586689_n.png?stp=dst-webp_p1080x1080_sh2.08&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NzMzMjkwOTU0OTUyNjcwMg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXBBTlBpS2UifQ%3D%3D&_nc_ohc=Lopz-AgUjKwQ7kNvwGtbB55&_nc_oc=AdqBtG-8MitKpo64M1BfmQk2kziTCh7LaZjAB63pimA8xcOy0RpLxIXexSqFYV78sYY&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=NbvWKv0jIzZ42z8V5jpJ1g&_nc_ss=7b70f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQX0MUAQiPPxUyH6fNVTd78kxXp89xkTcVT82jajw9li3w&oe=6B3118EA",
+        "mediaUrl": "https://scontent-ord5-2.cdninstagram.com/v/t51.71878-15/962681016_2436106633888810_8010162204878586689_n.png?stp=dst-webp_p1080x1080_sh2.08&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NzMzMjkwOTU0OTUyNjcwMg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXBBTlBpS2UifQ%3D%3D&_nc_ohc=Lopz-AgUjKwQ7kNvwGl7viF&_nc_oc=AdqsMTmuNiDHdo8yRwqw2cmvSlPeyJhEeAR_rTouv8r4xMx_xt1i3FTRPRVAcfCLjOE&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=Tmi4rKpuk5lWSBO_eJzRrw&_nc_ss=7b70f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQXW36V-Td476e0EawRkPIWNFf5MEu6kyXorAoSvpv2jzA&oe=6B31512A",
         "permalink": "https://www.instagram.com/p/DhOisjZM56u/",
         "publishedAt": "2026-12-21T22:23:18+00:00",
         "type": "image"
@@ -278,10 +280,10 @@
         "caption": "2027 já vai começar com temas de grande interesse na pauta da Câmara! \n\n• Inteligência artificial: o [PL 2338/2023] estabelece regras para o desenvolvimento e o uso da IA no Brasil, abordando questões como direitos autorais, classificação de riscos, responsabilidade das empresas e incentivo à inovação. \n\n• Simples Nacional: o [PLP 108/2021] atualiza os limites de faturamento para o enquadramento de micro e pequenas empresas no regime simplificado de tributação. O relatório prevê aumentos graduais até 2029, chegando a R$ 560 mil para microempresas e R$ 7 milhões para empresas de pequeno porte. \n\n• Criminalização da misoginia: o [PL 896/2023] altera a Lei do Racismo e o Código Penal para punir crimes motivados pelo ódio ou preconceito contra mulheres. \n\n• Maioridade penal: a [PEC 32/2015] prevê a redução da maioridade penal de 18 para 16 anos, com cumprimento de pena em estabelecimentos separados dos adultos. \n\nA decisão de votar as propostas a partir de fevereiro foi tomada em reunião do presidente da Câmara, Hugo Motta, com os líderes partidários. \n\nArraste pro lado e veja o que disse @hugomottapb.\n\nContinue ligado nas redes da Câmara que a gente vai acompanhar tudo de perto. \n\n#misoginia #maioridadepenal #simplesnacional #inteliência artificia \n\nPropostas: \n\nRegulamentação da inteligência artificial (PL 2338/2023) \nAutor: senador Rodrigo Pacheco (PSD-MG) @rodrigopacheco\nRelator: deputado Aguinaldo Ribeiro (PP-PB) @depaguinaldoribeiro\n\nCriminalização da misoginia (PL 896/2023) \nAutora: senadora Ana Paula Lobato (PSB-MA) @ana_paulalobato\nRelatora: deputada Tabata Amaral (PSB-SP) @tabataamaralsp\n\nAtualização do Simples Nacional (PLP 108/2021) \nAutor: senador Jayme Campos (União-MT) \nRelator: deputado Jorge Goetten (Republicanos-SC) @jorgegoetten\n\nRedução da maioridade penal (PEC 32/2015) \nAutor: ex-deputado Gonzaga Patriota (PSB-PE) \nRelator: deputado Mendonça Filho (PL-PE) @mendoncafilhope",
         "comments": 88,
         "id": "4057263199636850877",
-        "likes": 325,
+        "likes": 329,
         "mediaAspect": 750,
         "mediaFingerprint": "d8ca21cb296fc90e22d33cd90d983a573a631b18378331212c8736ce362b298b",
-        "mediaUrl": "https://scontent-sjc6-1.cdninstagram.com/v/t51.71878-15/961424155_989135020946170_2699344502310746266_n.png?stp=dst-webp_sh2.08&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NzI2MjA2OTc4MTkxMjgzMg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0FhZy0ifQ%3D%3D&_nc_ohc=YsQEDz38OzAQ7kNvwEGGWl6&_nc_oc=AdrODu35FU2vLxbcGP7TrnCzToiPWEUJ2xZ0GzZulhpDGNUOTMk7MCQAOZMInY4ON5U&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=NbvWKv0jIzZ42z8V5jpJ1g&_nc_ss=7b70f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQUg-blrC9aCfgCOB8UCjnzklcNyOehxPx64-F3aKGl_6w&oe=6B30EB72",
+        "mediaUrl": "https://scontent-ord5-2.cdninstagram.com/v/t51.71878-15/961424155_989135020946170_2699344502310746266_n.png?stp=dst-webp_sh2.08&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NzI2MjA2OTc4MTkxMjgzMg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0FhZy0ifQ%3D%3D&_nc_ohc=YsQEDz38OzAQ7kNvwFLPpHu&_nc_oc=AdpNT7yBoJ-TZt1ILiZD50plz-xjjyFEHCDtSSrCeFdbX-4tYRvVyAmlJSea33k54qY&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=Tmi4rKpuk5lWSBO_eJzRrw&_nc_ss=7b70f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXsQnPtOqxzzIar0u1nuiWflZJD-tDulXynoViGprpe3g&oe=6B315BF2",
         "permalink": "https://www.instagram.com/p/DhOS2I-noi9/",
         "publishedAt": "2026-12-21T20:04:45+00:00",
         "type": "carousel"
@@ -290,10 +292,10 @@
         "caption": "📊 Quais temas estiveram entre os que mais mobilizaram o público nos canais da Câmara nesta semana? \n\nA proposta que susta os efeitos da Portaria 214 do Ibama sobre a criação de espécies silvestres nativas como animais de estimação liderou o ranking, com 10,6% do Índice de Participação. O debate girou em torno do papel dos criadores na preservação das espécies e do risco de aumento do tráfico de animais. \n\nEm seguida apareceu o piso salarial nacional dos farmacêuticos, projeto aprovado na Câmara e que agora vai ser analisado no Senado. O piso nacional estabelecido no texto é de R$ 6.500, atualizado anualmente com base no Índice Nacional de Preços ao Consumidor (INPC). \n\nO marco legal da inteligência artificial também se destacou, com opiniões divergentes sobre segurança e limites ao uso da tecnologia. \n\n📌 A lista também inclui propostas sobre: \n\nCrédito tributário para empresas compradoras de resíduos sólidos de catadores e cooperativas. Já aprovado na Câmara, o projeto seguiu para o Senado; e \n\nRegras para cobrança por custos de armazenamento de energia em baterias, tema que tramitou em regime de urgência, foi aprovado pelo Plenário e agora vai para a análise do Senado. \n\nO levantamento reúne dados de participação nos canais da Câmara entre 14 e 16 de dezembro de 2026. \n\n🔎 Quer saber mais sobre alguma dessas propostas? \n\n📱 Acesse o site da Câmara: camara.leg.br \n\n#AnimaisSilvestres #PisoFarmacêutico #InteligênciaArtificial #Reciclagem #ArmazenamentoDeEnergia",
         "comments": 31,
         "id": "4057052813816480186",
-        "likes": 54,
+        "likes": 55,
         "mediaAspect": 750,
         "mediaFingerprint": "975414ab76a356373c0372dbe318f2da2d2d31312d2d0d2d39312d2decec11f1",
-        "mediaUrl": "https://scontent-sjc3-1.cdninstagram.com/v/t51.71878-15/960637216_1205722278651522_2442645043244295756_n.png?stp=dst-webp_sh2.08&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NzA1MjgxMzgxNjQ4MDE4Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0FhZy0ifQ%3D%3D&_nc_ohc=ntmwDIIiZ4gQ7kNvwFNOI7m&_nc_oc=AdrMCP_GgozHx7CQ7Xo9bjEy-pyTJrqU-bVt1aqFx09yVHhGMCE7YbCv6UqWrSDimmg&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=NbvWKv0jIzZ42z8V5jpJ1g&_nc_ss=7b70f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQV7hufHcGUaHzXuFoDfviKQ8d-FIBhs5Vr7GhAndl8bDA&oe=6B3120FC",
+        "mediaUrl": "https://scontent-ord5-1.cdninstagram.com/v/t51.71878-15/960637216_1205722278651522_2442645043244295756_n.png?stp=dst-webp_sh2.08&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NzA1MjgxMzgxNjQ4MDE4Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0FhZy0ifQ%3D%3D&_nc_ohc=ntmwDIIiZ4gQ7kNvwHzeREe&_nc_oc=AdoilehXinlOY9yIagEBDiEi_OQgol8LuU2x53mZZ4V4-dj0u_El32uVyh5aBaazZNk&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=Tmi4rKpuk5lWSBO_eJzRrw&_nc_ss=7b70f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQWke0ss9jQgCmMxyWMXdIfrJDkLqZGB5wEeLw_pBjciBA&oe=6B31593C",
         "permalink": "https://www.instagram.com/p/DhNjAn6h8G6/",
         "publishedAt": "2026-12-21T13:06:47+00:00",
         "type": "image"
@@ -302,10 +304,10 @@
         "caption": "O atendimento a pessoas com transtornos mentais e seus familiares pode ficar mais acessível em todo o país.\nUm projeto aprovado pela Câmara dos Deputados propõe a criação, pelo poder público, de serviço telefônico gratuito e sigiloso para oferecer acolhimento, orientação e encaminhamento a essas pessoas [PL 2680/2024]. A ideia é ampliar o acesso ao suporte em saúde mental e fortalecer a rede de cuidados no Brasil.\n\nDe acordo com o texto, o custeio e a manutenção do serviço serão compartilhados entre a União, os estados, o Distrito Federal e os municípios que aderirem à iniciativa. O governo federal será responsável por definir as regras para o funcionamento do serviço.\n\n✅ A proposta segue para análise do Senado.\n\nAutor: ex-deputado Ossesio Silva\n\nRelator: Julio Cesar Ribeiro (Republicanos-DF) @juliocesarribeiro",
         "comments": 40,
         "id": "4055015143308003345",
-        "likes": 295,
+        "likes": 297,
         "mediaAspect": 750,
         "mediaFingerprint": "1380138029782e1a36da13c11ac7833e461c4e9692668b46431e231800da19e0",
-        "mediaUrl": "https://scontent-sjc3-1.cdninstagram.com/v/t51.71878-15/958136925_1965569627748569_5251961462350385541_n.png?stp=dst-webp_sh2.08&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NTAxNTE0MzMwODAwMzM0NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0FhZy0ifQ%3D%3D&_nc_ohc=hmA6vmIFhSkQ7kNvwGZRdQV&_nc_oc=Adqc4cNz3-mHRcvErGFcA8e8hIjvG3UwR-PxXCsOewB01dflAhEETkc8vv6TnlckrVE&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=NbvWKv0jIzZ42z8V5jpJ1g&_nc_ss=7b70f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQWyADVEOblCGhp5BBfJZn2EXPCAlxiwOfgudeNtXcfSJw&oe=6B30F91A",
+        "mediaUrl": "https://scontent-ord5-2.cdninstagram.com/v/t51.71878-15/958136925_1965569627748569_5251961462350385541_n.png?stp=dst-webp_sh2.08&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NTAxNTE0MzMwODAwMzM0NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0FhZy0ifQ%3D%3D&_nc_ohc=hmA6vmIFhSkQ7kNvwEj0eba&_nc_oc=AdoBNumD-66efp4-I_gLh50jxWY1ER8yoFbm5hdw5-6eo3LM3xUcf-cup1muwy3Fgv0&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=Tmi4rKpuk5lWSBO_eJzRrw&_nc_ss=7b70f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQXKKI7BSTpW1sW8WS0M2F06cXxEjl8D1OdpeUYiMbsPIA&oe=6B31699A",
         "permalink": "https://www.instagram.com/p/DhGTsnXtAgR/",
         "publishedAt": "2026-12-20T18:00:24+00:00",
         "type": "image"
@@ -317,13 +319,13 @@
         "likes": 93,
         "mediaAspect": 800,
         "mediaFingerprint": "13ab1ba725a315a315a38a23f027be832d23ed27e1a7b9e790e7e1c7232338e3",
-        "mediaUrl": "https://scontent-sjc3-1.cdninstagram.com/v/t39.99422-6/974235001_1778603410270073_5836479182656322099_n.png?stp=c0.45.1080.1350a_dst-jpg_e35_sh2.08_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NjI2NDMwOTM4NTgxNTM1OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDSjBHcTMtMUcifQ%3D%3D&_nc_ohc=Jr18wC-9QqUQ7kNvwE6tz6w&_nc_oc=AdpjNsr1y8Yrl0S7hSx47KocAz7aLkpPh09JA8sDgm2du2dWXKCLD62X_XdHCtQD7Y0&_nc_zt=14&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=NbvWKv0jIzZ42z8V5jpJ1g&_nc_ss=7b70f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQWqWWfi7VjDh1OUpqniIUA1KSoxNPMRA2AiJlfDS8PVKA&oe=6B311369",
+        "mediaUrl": "https://scontent-ord5-2.cdninstagram.com/v/t39.99422-6/974235001_1778603410270073_5836479182656322099_n.png?stp=c0.45.1080.1350a_dst-jpg_e35_sh2.08_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NjI2NDMwOTM4NTgxNTM1OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDSjBHcTMtMUcifQ%3D%3D&_nc_ohc=Jr18wC-9QqUQ7kNvwFUOkRW&_nc_oc=Adpfb0awbbT4qFPfJionzqCev8W0eOr0WrpRNYiVYV0dO4BlP0KOWD5jlB_vUhWznIM&_nc_zt=14&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=Tmi4rKpuk5lWSBO_eJzRrw&_nc_ss=7b70f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQVwHf27UKkRf9m7WoXcsagJm6rma9LqTpxBPsCvRX87Ag&oe=6B314BA9",
         "permalink": "https://www.instagram.com/p/DhKvuX8CWU_/",
         "publishedAt": "2026-12-20T11:00:08+00:00",
         "type": "image"
       }
     ],
-    "publicCheckedAt": "2026-12-23T02:33:13.754056+00:00",
+    "publicCheckedAt": "2026-12-23T09:12:01.831831+00:00",
     "publicCountChangedAt": "2026-12-22T16:56:12.924494+00:00",
     "publicFollowers": 415203,
     "source": "embed_observed"
@@ -339,40 +341,40 @@
         "permalink": "https://www.kwai.com/@camaradosdeputados/video/5196741130151785694",
         "publishedAt": "2026-12-22T19:54:33+00:00",
         "type": "video",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/23/03/BMjAyNjEyMjMwMzUyMjBfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTgzMzUwNDY3MF8yXzM=_b_Bcf5989ee5bbb3ab70705857338d1bccb.mp4?tag=1-1797993197-s-0-sylxnpplzx-b8dbe71762747b04"
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/23/03/BMjAyNjEyMjMwMzUyMjBfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTgzMzUwNDY3MF8yXzM=_b_Bcf5989ee5bbb3ab70705857338d1bccb.mp4?tag=1-1798017128-s-0-bbpw07ra3l-4c27e1558de6c531"
       },
       {
         "caption": "2027 já vai começar com temas de grande interesse na pauta da Câmara! Criminalização da misoginia: o [PL 896/2023] altera a Lei do Racismo e o Código Penal para punir crimes motivados pelo ódio ou preconceito contra mulheres. Maioridade penal: a [PEC 32/2015] prevê a redução da maioridade penal de 18 para 16 anos, com cumprimento de pena em estabelecimentos separados dos adultos. #camaradosdeputados #misoginia #maioridadepenal #2027",
         "id": "5224888629828603186",
         "mediaAspect": 562,
         "mediaFingerprint": "9259165910d991f91473b072bd22857ea57c357d329c296d3563e16ce31cc5af",
-        "mediaUrl": "https://p16-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzIyLzA0L0JNakF5TmpFeU1qSXdORE0yTWpKZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGd5T1RZM016azBPRjh5WHpNPV9vdXVfQjMwNzI3YmRiMjBhNzQ3MTAwMjk5NTUxZjIwZDYwZGIxLndlYnA.webp",
+        "mediaUrl": "https://p15-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzIyLzA0L0JNakF5TmpFeU1qSXdORE0yTWpKZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGd5T1RZM016azBPRjh5WHpNPV9vdXVfQjMwNzI3YmRiMjBhNzQ3MTAwMjk5NTUxZjIwZDYwZGIxLndlYnA.webp",
         "permalink": "https://www.kwai.com/@camaradosdeputados/video/5224888629828603186",
         "publishedAt": "2026-12-21T20:37:33+00:00",
         "type": "video",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/22/04/BMjAyNjEyMjIwNDM2MjJfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTgyOTY3Mzk0OF8yXzM=_b_B2d398b0ef1e22a0ce4a7d7033a0c5d55.mp4?tag=1-1797993197-s-0-8p4xsrwkyg-5391799e0377d167"
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/22/04/BMjAyNjEyMjIwNDM2MjJfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTgyOTY3Mzk0OF8yXzM=_b_B2d398b0ef1e22a0ce4a7d7033a0c5d55.mp4?tag=1-1798017128-s-0-wfjjw8d15n-93b4789e8847b12e"
       },
       {
         "caption": "2027 já vai começar com temas de grande interesse na pauta da Câmara! Simples Nacional: o [PLP 108/2021] atualiza os limites de faturamento para o enquadramento de micro e pequenas empresas no regime simplificado de tributação. O relatório prevê aumentos graduais até 2029, chegando a R$ 560 mil para microempresas e R$ 7 milhões para empresas de pequeno porte. #camaradosdeputados #simplesnacional #2027",
         "id": "5191674582934497114",
         "mediaAspect": 562,
         "mediaFingerprint": "9259125814d890f81c6d61653965854cb54c3478339c25e4386be14ce31ccde6",
-        "mediaUrl": "https://p16-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzIyLzA0L0JNakF5TmpFeU1qSXdORE13TVRoZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGd5T1RZMU5qZzFNVjh5WHpNPV9vdXVfQjkwN2IzZDYyN2IwMmIxYTRlMTdlNjhiNTJiYzQ1ZGFhLndlYnA.webp",
+        "mediaUrl": "https://p15-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzIyLzA0L0JNakF5TmpFeU1qSXdORE13TVRoZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGd5T1RZMU5qZzFNVjh5WHpNPV9vdXVfQjkwN2IzZDYyN2IwMmIxYTRlMTdlNjhiNTJiYzQ1ZGFhLndlYnA.webp",
         "permalink": "https://www.kwai.com/@camaradosdeputados/video/5191674582934497114",
         "publishedAt": "2026-12-21T20:31:06+00:00",
         "type": "video",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/22/04/BMjAyNjEyMjIwNDMwMThfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTgyOTY1Njg1MV8yXzM=_b_B8fe1eb0a5a9743e8ee2fd81d22975077.mp4?tag=1-1797993197-s-0-cnvv788la5-1fbdb4c89cc3ee96"
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/22/04/BMjAyNjEyMjIwNDMwMThfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTgyOTY1Njg1MV8yXzM=_b_B8fe1eb0a5a9743e8ee2fd81d22975077.mp4?tag=1-1798017128-s-0-68gunkmpty-082937e85cd2e99b"
       },
       {
         "caption": "2027 já vai começar com temas de grande interesse na pauta da Câmara! Inteligência artificial: o [PL 2338/2023] estabelece regras para o desenvolvimento e o uso da IA no Brasil, abordando questões como direitos autorais, classificação de riscos, responsabilidade das empresas e incentivo à inovação. #camaradosdeputados #inteligenciaartificial #2027",
         "id": "5253036124765063325",
         "mediaAspect": 562,
         "mediaFingerprint": "9259165813d893f810ed60c53a559b5432de30f935dc2d65316b21ece31c4de6",
-        "mediaUrl": "https://p15-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzIyLzA0L0JNakF5TmpFeU1qSXdOREkxTXpaZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGd5T1RZME16RXdObDh5WHpNPV9vdXVfQjFmZWEzMTcwNzA1YTA1NjdmYzM2NDQ3YzljOGU1OGM0LndlYnA.webp",
+        "mediaUrl": "https://p1-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzIyLzA0L0JNakF5TmpFeU1qSXdOREkxTXpaZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGd5T1RZME16RXdObDh5WHpNPV9vdXVfQjFmZWEzMTcwNzA1YTA1NjdmYzM2NDQ3YzljOGU1OGM0LndlYnA.webp",
         "permalink": "https://www.kwai.com/@camaradosdeputados/video/5253036124765063325",
         "publishedAt": "2026-12-21T20:27:01+00:00",
         "type": "video",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/22/04/BMjAyNjEyMjIwNDI1MzZfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTgyOTY0MzEwNl8yXzM=_b_Bffd0ed31fa94fb64a0e772d7bb04566a.mp4?tag=1-1797993197-s-0-cjrpkub086-393168c88ea93694"
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/22/04/BMjAyNjEyMjIwNDI1MzZfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTgyOTY0MzEwNl8yXzM=_b_Bffd0ed31fa94fb64a0e772d7bb04566a.mp4?tag=1-1798017128-s-0-vh7fu7zvcm-f7356e8b27d1f3e1"
       },
       {
         "caption": "O 13º caiu e você já tem mil planos pra gastar? E se eu te disser que dá pra entender a LDO e a LOA organizando as contas de casa? 👀 Dá o play! #camaradosdeputados #orçamento #contaspúblicas #ajustefiscal #DecimoTerceiro",
@@ -383,25 +385,25 @@
         "permalink": "https://www.kwai.com/@camaradosdeputados/video/5199837356178907433",
         "publishedAt": "2026-12-18T14:59:22+00:00",
         "type": "video",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/18/22/BMjAyNjEyMTgyMjQ3MzRfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTgxNjQzNDU1Nl8yXzM=_b_B6a021ed43d635604352cbeea27952924.mp4?tag=1-1797993197-s-0-vj6ftfa1y3-12f26a59a7c5eafa"
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/18/22/BMjAyNjEyMTgyMjQ3MzRfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTgxNjQzNDU1Nl8yXzM=_b_B6a021ed43d635604352cbeea27952924.mp4?tag=1-1798017128-s-0-ajmtbecy0n-ae4471487860ee17"
       },
       {
         "caption": "Deputados, avante! A nova formação da Câmara entra em ação em fevereiro de 2027! E aí, preparado pra acompanhar os próximos quatro anos?  #camaradosdeputados #vingadoresdoomsday #eleicoes2026 #vingadores",
         "id": "5220385030764320149",
         "mediaAspect": 562,
         "mediaFingerprint": "26397838209b68d764de64bc6870e4e1f1a525a7198f16071647468739533fc7",
-        "mediaUrl": "https://p1-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzE3LzIyL0JNakF5TmpFeU1UY3lNakU1TURCZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGd4TWpBeU9Ea3pORjh5WHpNPV9vdXVfQjI0NzQ1NTNkZGRlYWI3MTVmOWU2YTQxNDBiMDg5Y2M2LndlYnA.webp",
+        "mediaUrl": "https://p15-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzE3LzIyL0JNakF5TmpFeU1UY3lNakU1TURCZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGd4TWpBeU9Ea3pORjh5WHpNPV9vdXVfQjI0NzQ1NTNkZGRlYWI3MTVmOWU2YTQxNDBiMDg5Y2M2LndlYnA.webp",
         "permalink": "https://www.kwai.com/@camaradosdeputados/video/5220385030764320149",
         "publishedAt": "2026-12-17T14:21:49+00:00",
         "type": "video",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/17/22/BMjAyNjEyMTcyMjE5MDBfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTgxMjAyODkzNF8yXzM=_b_Be79aa52d910767c896f9ed178333f909.mp4?tag=1-1797993197-s-0-velawlennz-4f5b9b33785536e4"
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/17/22/BMjAyNjEyMTcyMjE5MDBfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTgxMjAyODkzNF8yXzM=_b_Be79aa52d910767c896f9ed178333f909.mp4?tag=1-1798017128-s-0-fxso6aealz-b87532cf2b5d3fe8"
       }
     ],
     "postsLimited": false,
-    "postsObservedAt": "2026-12-23T02:33:16.146131+00:00"
+    "postsObservedAt": "2026-12-23T09:12:07.348354+00:00"
   },
   "linkedin": {
-    "observedAt": "2026-12-23T02:33:16.146131+00:00",
+    "observedAt": "2026-12-23T09:12:07.348354+00:00",
     "posts": [
       {
         "caption": "📱⚖️Lei dos Mercados Digitais: o que muda para as big techs?\n\n👩🏻‍💻O Congresso aprovou neste mês o projeto conhecido como Lei dos Mercados Digitais, que seguiu para sanção presidencial. O texto busca ampliar a concorrência e a transparência no funcionamento das grandes plataformas digitais, combatendo práticas de abuso de poder econômico por meio do favorecimento de seus próprios produtos e serviços.\n\nEsse novo marco para a regulamentação das big techs no Brasil foi tema do Bora Entender, que contou com a participação dos consultores legislativos Cesar Mattos e André Freire Azevedo, além de Vitor Jardim Barbosa, chefe de gabinete no Tribunal do Conselho Administrativo de Defesa Econômica (Cade).\n\n🎥 Neste recorte, Vitor Jardim e André Azevedo comentam os desafios da regulamentação das plataformas digitais e as questões relacionadas ao poder de mercado dessas empresas.\n\n▶️ Assista ao programa completo no YouTube da Câmara: https://lnkd.in/d7WkR5pn",
@@ -535,7 +537,7 @@
       }
     ],
     "postsLimited": false,
-    "postsObservedAt": "2026-12-23T02:33:16.146131+00:00"
+    "postsObservedAt": "2026-12-23T09:12:07.348354+00:00"
   },
   "pinterest": {
     "posts": [
@@ -655,6 +657,7 @@
   },
   "postErrors": {
     "pinterest": "public_posts_unavailable:pinterest_public_posts_unavailable",
+    "tiktok": "public_posts_unavailable:HTTPError",
     "x": "timeline_unavailable_original_links_only"
   },
   "telegram": {
@@ -759,24 +762,24 @@
         "id": "4057947717405344639",
         "mediaAspect": 563,
         "mediaFingerprint": "014a035b235f03dfc3bf41df11bf097f01ff02ff017f01ff00bf01bf0f39b236",
-        "mediaUrl": "https://scontent-sjc6-1.cdninstagram.com/v/t51.71878-15/958151772_3102077663517910_8732464124671874336_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA1Nzk0NzcxNzQwNTM0NDYzOQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=oW4WBCcV9HUQ7kNvwEoiVV4&_nc_oc=AdrqzTmpx89kb9X4XI1bsdPI_rYQwBvLSAdb9gwpqd05HO8kQy0dInnc9iPLq3xF_c4&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=TCKhmPfeNV7HUZd0CiEp-w&_nc_ss=7b30f&_nc_ct=FQQlAhUKLDwVCBUKJQQAAAA&oh=00_AQXbM9oUcq3vpeu2WjCpJ6qOFeoH9XeZpAjryZlsY3rZxg&oe=6B311063",
+        "mediaUrl": "https://scontent-ord5-1.cdninstagram.com/v/t51.71878-15/958151772_3102077663517910_8732464124671874336_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA1Nzk0NzcxNzQwNTM0NDYzOQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=oW4WBCcV9HUQ7kNvwFG8_13&_nc_oc=Ado9XrJCEnjgDnqv3rfvn4bSjPigK4vtK1nXZfD3QptMBTX6gpue4O-1g-unrrlhizk&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=-l_0evx2yVSJpWd4icJUpw&_nc_ss=7b30f&_nc_ct=FQQlAhUKLDwVCBUKJQQAAAA&oh=00_AQVsjyRiUZNxG8K4PAeXrMO-EN5YyUvVNbQGpn86Ma0qaQ&oe=6B3148A3",
         "mediaUrls": [
-          "https://scontent-sjc6-1.cdninstagram.com/v/t51.71878-15/958151772_3102077663517910_8732464124671874336_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA1Nzk0NzcxNzQwNTM0NDYzOQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=oW4WBCcV9HUQ7kNvwEoiVV4&_nc_oc=AdrqzTmpx89kb9X4XI1bsdPI_rYQwBvLSAdb9gwpqd05HO8kQy0dInnc9iPLq3xF_c4&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=TCKhmPfeNV7HUZd0CiEp-w&_nc_ss=7b30f&_nc_ct=FQQlAhUKLDwVCBUKJQQAAAA&oh=00_AQXbM9oUcq3vpeu2WjCpJ6qOFeoH9XeZpAjryZlsY3rZxg&oe=6B311063"
+          "https://scontent-ord5-1.cdninstagram.com/v/t51.71878-15/958151772_3102077663517910_8732464124671874336_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA1Nzk0NzcxNzQwNTM0NDYzOQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=oW4WBCcV9HUQ7kNvwFG8_13&_nc_oc=Ado9XrJCEnjgDnqv3rfvn4bSjPigK4vtK1nXZfD3QptMBTX6gpue4O-1g-unrrlhizk&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=-l_0evx2yVSJpWd4icJUpw&_nc_ss=7b30f&_nc_ct=FQQlAhUKLDwVCBUKJQQAAAA&oh=00_AQVsjyRiUZNxG8K4PAeXrMO-EN5YyUvVNbQGpn86Ma0qaQ&oe=6B3148A3"
         ],
         "permalink": "https://www.threads.com/@camaradosdeputados/post/DhQufL1DYN_",
         "publishedAt": "2026-12-22T18:45:37+00:00",
         "type": "video",
-        "videoUrl": "https://scontent-sjc6-1.cdninstagram.com/o1/v/t16/f2/m84/AQO1gaUHdh7H_8lHcVs5-DjCxvVyj1zt6KWd6e_zyFzmqNhkTDmciU54t8FiDxdjrcgxUJGMmpmYk0kaFxhvDmHQE1rud1cArgBWC_g.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ohc=Q6A843RMz1sQ7kNvwEt_yb7&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy43MjAuZGFzaF9iYXNlbGluZV8xX3YxIiwieHB2X2Fzc2V0X2lkIjoxNzk5ODMwODkxMjExOTEyNiwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMTY0LCJkdXJhdGlvbl9zIjo5MywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=3f9005d99ff6739&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9GNTBENzZBODFCMTU0MUJCQkYxQjVENDI5MDNCNjY1RV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0EyNTNDMDkxREU3MTQ2M0NBNEIzNTU5RjZEQTBDMjBCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACas9Z2Uu9f4PxUCKAJDMywXQFdzU_fO2RcYEmRhc2hfYmFzZWxpbmVfMV92MREAdeoHZeieAQA&_nc_gid=TCKhmPfeNV7HUZd0CiEp-w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlAhUKAA&_nc_enc=U3JZvDfktTejTfUFo56L3LJwB-_neA6hkh7IYNaQS-6JNt0XqQGihQWeOUOMJ-aZ9jBNYQ-I_A8HeD3bo1Nv8ffVMrc-fOrj0XSWyRl_yXl2kYlF0ZfG0MsSeGo&oh=00_AQUxOA2a_-XcdVAdxk9MnDlBs74BySebtQpruy8xIXsJ4w&oe=6B2D2B7D"
+        "videoUrl": "https://scontent-ord5-2.cdninstagram.com/o1/v/t16/f2/m84/AQO1gaUHdh7H_8lHcVs5-DjCxvVyj1zt6KWd6e_zyFzmqNhkTDmciU54t8FiDxdjrcgxUJGMmpmYk0kaFxhvDmHQE1rud1cArgBWC_g.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_ohc=Q6A843RMz1sQ7kNvwHlXgta&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy43MjAuZGFzaF9iYXNlbGluZV8xX3YxIiwieHB2X2Fzc2V0X2lkIjoxNzk5ODMwODkxMjExOTEyNiwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMTY0LCJkdXJhdGlvbl9zIjo5MywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=3f9005d99ff6739&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9GNTBENzZBODFCMTU0MUJCQkYxQjVENDI5MDNCNjY1RV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0EyNTNDMDkxREU3MTQ2M0NBNEIzNTU5RjZEQTBDMjBCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACas9Z2Uu9f4PxUCKAJDMywXQFdzU_fO2RcYEmRhc2hfYmFzZWxpbmVfMV92MREAdeoHZeieAQA&_nc_gid=-l_0evx2yVSJpWd4icJUpw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlAhUKAA&_nc_enc=U4bmZhx-GnnCleUs_zMMHGT6_KuSxVHShC9ga3MTdpoLIajFjce0PytFyiDiddOY99aIqlijz6Osnnn1C0Mz2pCp50hG5oeNCFcaZtB88bS2PzvtCTDa2AZDYjE&oh=00_AQXhwqpny-p3yHugEKr6Q5wkWKjXp-LJh_-dVBFSLy4kRg&oe=6B2D63BD"
       }
     ],
     "postsLimited": false,
-    "postsObservedAt": "2026-12-23T02:33:16.146131+00:00"
+    "postsObservedAt": "2026-12-23T09:12:07.348354+00:00"
   },
   "tiktok": {
     "change24h": 0,
     "followers": 156900,
     "handle": "@camaradosdeputados",
-    "observedAt": "2026-12-23T02:33:13.754056+00:00",
+    "observedAt": "2026-12-23T09:12:01.831831+00:00",
     "posts": [
       {
         "caption": "Vamos conversar com o seu deputado eleito? Afinal, esse é um relacionamento que vai durar no mínimo 4 anos! #camaradosdeputados #politica #eleicoes2026 #2027 ",
@@ -1004,6 +1007,6 @@
     "change24h": null,
     "followers": 1510000,
     "handle": "@camaradosdeputadosoficial",
-    "observedAt": "2026-12-23T02:33:13.754056+00:00"
+    "observedAt": "2026-12-23T09:12:01.831831+00:00"
   }
 }
