@@ -1,41 +1,6 @@
 {
   "samples": [
     {
-      "collectedAt": "2026-12-17T15:25:06.299923+00:00",
-      "followers": 410931,
-      "network": "instagram"
-    },
-    {
-      "collectedAt": "2026-12-17T15:25:06.299923+00:00",
-      "followers": 1085365,
-      "network": "x"
-    },
-    {
-      "collectedAt": "2026-12-17T15:25:06.299923+00:00",
-      "followers": 1510000,
-      "network": "youtube"
-    },
-    {
-      "collectedAt": "2026-12-17T15:25:06.299923+00:00",
-      "followers": 156100,
-      "network": "tiktok"
-    },
-    {
-      "collectedAt": "2026-12-17T15:25:06.299923+00:00",
-      "followers": 666363,
-      "network": "facebook"
-    },
-    {
-      "collectedAt": "2026-12-17T16:31:53.980623+00:00",
-      "followers": 1510000,
-      "network": "youtube"
-    },
-    {
-      "collectedAt": "2026-12-17T16:31:53.980623+00:00",
-      "followers": 156100,
-      "network": "tiktok"
-    },
-    {
       "collectedAt": "2026-12-17T20:01:53.770275+00:00",
       "followers": 1510000,
       "network": "youtube"
@@ -653,6 +618,31 @@
     {
       "collectedAt": "2026-12-24T08:58:29.121984+00:00",
       "followers": 666196,
+      "network": "facebook"
+    },
+    {
+      "collectedAt": "2026-12-24T16:36:55.092541+00:00",
+      "followers": 415577,
+      "network": "instagram"
+    },
+    {
+      "collectedAt": "2026-12-24T16:36:55.092541+00:00",
+      "followers": 1085281,
+      "network": "x"
+    },
+    {
+      "collectedAt": "2026-12-24T16:36:55.092541+00:00",
+      "followers": 1510000,
+      "network": "youtube"
+    },
+    {
+      "collectedAt": "2026-12-24T16:36:55.092541+00:00",
+      "followers": 156900,
+      "network": "tiktok"
+    },
+    {
+      "collectedAt": "2026-12-24T16:36:55.092541+00:00",
+      "followers": 666195,
       "network": "facebook"
     }
   ],
