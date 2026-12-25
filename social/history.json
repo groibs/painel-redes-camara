@@ -1,61 +1,6 @@
 {
   "samples": [
     {
-      "collectedAt": "2026-12-18T09:49:31.311655+00:00",
-      "followers": 1085369,
-      "network": "x"
-    },
-    {
-      "collectedAt": "2026-12-18T09:49:31.311655+00:00",
-      "followers": 1510000,
-      "network": "youtube"
-    },
-    {
-      "collectedAt": "2026-12-18T09:49:31.311655+00:00",
-      "followers": 156600,
-      "network": "tiktok"
-    },
-    {
-      "collectedAt": "2026-12-18T09:49:31.311655+00:00",
-      "followers": 666342,
-      "network": "facebook"
-    },
-    {
-      "collectedAt": "2026-12-18T16:13:51.891406+00:00",
-      "followers": 412873,
-      "network": "instagram"
-    },
-    {
-      "collectedAt": "2026-12-18T16:13:51.891406+00:00",
-      "followers": 1510000,
-      "network": "youtube"
-    },
-    {
-      "collectedAt": "2026-12-18T16:13:51.891406+00:00",
-      "followers": 156600,
-      "network": "tiktok"
-    },
-    {
-      "collectedAt": "2026-12-18T16:13:51.891406+00:00",
-      "followers": 666356,
-      "network": "facebook"
-    },
-    {
-      "collectedAt": "2026-12-18T16:21:37.959767+00:00",
-      "followers": 1510000,
-      "network": "youtube"
-    },
-    {
-      "collectedAt": "2026-12-18T16:21:37.959767+00:00",
-      "followers": 156600,
-      "network": "tiktok"
-    },
-    {
-      "collectedAt": "2026-12-18T16:21:37.959767+00:00",
-      "followers": 666356,
-      "network": "facebook"
-    },
-    {
       "collectedAt": "2026-12-18T20:50:47.988471+00:00",
       "followers": 1510000,
       "network": "youtube"
@@ -659,6 +604,26 @@
       "collectedAt": "2026-12-25T09:10:17.585343+00:00",
       "followers": 156900,
       "network": "tiktok"
+    },
+    {
+      "collectedAt": "2026-12-25T16:40:06.745787+00:00",
+      "followers": 415807,
+      "network": "instagram"
+    },
+    {
+      "collectedAt": "2026-12-25T16:40:06.745787+00:00",
+      "followers": 1510000,
+      "network": "youtube"
+    },
+    {
+      "collectedAt": "2026-12-25T16:40:06.745787+00:00",
+      "followers": 156900,
+      "network": "tiktok"
+    },
+    {
+      "collectedAt": "2026-12-25T16:40:06.745787+00:00",
+      "followers": 666154,
+      "network": "facebook"
     }
   ],
   "schemaVersion": 1
