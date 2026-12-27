@@ -1,36 +1,6 @@
 {
   "samples": [
     {
-      "collectedAt": "2026-12-19T23:10:02.055194+00:00",
-      "followers": 1510000,
-      "network": "youtube"
-    },
-    {
-      "collectedAt": "2026-12-19T23:10:02.055194+00:00",
-      "followers": 156600,
-      "network": "tiktok"
-    },
-    {
-      "collectedAt": "2026-12-19T23:10:02.055194+00:00",
-      "followers": 666304,
-      "network": "facebook"
-    },
-    {
-      "collectedAt": "2026-12-20T01:59:07.664552+00:00",
-      "followers": 1510000,
-      "network": "youtube"
-    },
-    {
-      "collectedAt": "2026-12-20T01:59:07.664552+00:00",
-      "followers": 156600,
-      "network": "tiktok"
-    },
-    {
-      "collectedAt": "2026-12-20T01:59:07.664552+00:00",
-      "followers": 666304,
-      "network": "facebook"
-    },
-    {
       "collectedAt": "2026-12-20T08:20:41.938345+00:00",
       "followers": 1510000,
       "network": "youtube"
@@ -634,6 +604,16 @@
       "collectedAt": "2026-12-26T23:08:46.945383+00:00",
       "followers": 666106,
       "network": "facebook"
+    },
+    {
+      "collectedAt": "2026-12-27T02:39:48.881118+00:00",
+      "followers": 1510000,
+      "network": "youtube"
+    },
+    {
+      "collectedAt": "2026-12-27T02:39:48.881118+00:00",
+      "followers": 156900,
+      "network": "tiktok"
     }
   ],
   "schemaVersion": 1
