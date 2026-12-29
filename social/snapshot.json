@@ -231,24 +231,24 @@
       }
     ],
     "postsLimited": false,
-    "postsObservedAt": "2026-12-28T20:48:42.356490+00:00"
+    "postsObservedAt": "2026-12-29T03:02:41.019838+00:00"
   },
-  "collectedAt": "2026-12-28T20:48:38.986913+00:00",
+  "collectedAt": "2026-12-29T03:02:38.513203+00:00",
   "errors": {},
   "facebook": {
-    "change24h": 1,
-    "followers": 666106,
+    "change24h": null,
+    "followers": 666130,
     "handle": "@camaradeputados",
-    "observedAt": "2026-12-28T20:48:38.986913+00:00",
+    "observedAt": "2026-12-29T03:02:38.513203+00:00",
     "posts": [
       {
         "caption": "Nova lei estabelece idade máxima de 35 anos para ingresso nas polícias e nos corpos de bombeiros militares e de 40 anos para oficiais médicos, de saúde e outras especializações. A nova lei considera a idade na data de publicação do edital de concurso [Lei 15.598/2026]. https://cd.leg.br/x3Pu9ARlAB",
         "id": "1642865177876935",
         "mediaAspect": 1896,
         "mediaFingerprint": "249fe43dc4ffc3fec3e0e681717571bb3e9926df8c5bcc5cf2587c622fcf3b1b",
-        "mediaUrl": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.99422-6/983722091_1189921713774939_5212940936361968287_n.png?stp=dst-jpg_tt6&cstp=mx768x405&ctp=s768x405&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=niGJdcETgFkQ7kNvwHrwtqU&_nc_oc=AdrFU884T1ZGEWAzWTucr8XoFagMs1LT1tCvUOZEjN59i4NiKX5bVOr6t7EWTAfOZrw&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=ifoQPeVLWZyQN3C1Z1pfMQ&_nc_ss=7b30f&oh=00_AQZTrPILb1kvi5VNM1bgtGnY2AKcqkR06A-IxOyg6WcakQ&oe=6B38AB1E",
+        "mediaUrl": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.99422-6/983722091_1189921713774939_5212940936361968287_n.png?stp=dst-jpg_tt6&cstp=mx768x405&ctp=s768x405&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=niGJdcETgFkQ7kNvwHeKwqP&_nc_oc=AdoUVxjhhLRk_t4TS8Xz_W0c_5Mje9eg8HeHn8UJXga4sTiDV57rGjH4KqsQQfx0OXs&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=puq5rrM2S-yPjB3zxyCG8g&_nc_ss=7b30f&oh=00_AQYVBwu6p3lY7NT64TggBlK7I3fFpPNH4nqXm9Dhq4os2w&oe=6B38E35E",
         "mediaUrls": [
-          "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.99422-6/983722091_1189921713774939_5212940936361968287_n.png?stp=dst-jpg_tt6&cstp=mx768x405&ctp=s768x405&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=niGJdcETgFkQ7kNvwHrwtqU&_nc_oc=AdrFU884T1ZGEWAzWTucr8XoFagMs1LT1tCvUOZEjN59i4NiKX5bVOr6t7EWTAfOZrw&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=ifoQPeVLWZyQN3C1Z1pfMQ&_nc_ss=7b30f&oh=00_AQZTrPILb1kvi5VNM1bgtGnY2AKcqkR06A-IxOyg6WcakQ&oe=6B38AB1E"
+          "https://scontent-iad6-1.xx.fbcdn.net/v/t39.99422-6/983722091_1189921713774939_5212940936361968287_n.png?stp=dst-jpg_tt6&cstp=mx768x405&ctp=s768x405&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=niGJdcETgFkQ7kNvwHeKwqP&_nc_oc=AdoUVxjhhLRk_t4TS8Xz_W0c_5Mje9eg8HeHn8UJXga4sTiDV57rGjH4KqsQQfx0OXs&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=puq5rrM2S-yPjB3zxyCG8g&_nc_ss=7b30f&oh=00_AQYVBwu6p3lY7NT64TggBlK7I3fFpPNH4nqXm9Dhq4os2w&oe=6B38E35E"
         ],
         "permalink": "https://www.facebook.com/camaradeputados/posts/pfbid03Sn2EcWLdS6DSouwG31jCfP3DEnT5wmJBk2NzqmemWDH7M4vtWuqukXJkML9uhWTl",
         "publishedAt": "2026-12-28T19:01:34+00:00",
@@ -257,89 +257,89 @@
       }
     ],
     "postsLimited": false,
-    "postsObservedAt": "2026-12-28T20:48:42.356490+00:00"
+    "postsObservedAt": "2026-12-29T03:02:41.019838+00:00"
   },
   "instagram": {
     "change24h": null,
     "followers": 416457,
-    "followersObservedAt": "2026-12-28T20:48:38.986913+00:00",
+    "followersObservedAt": "2026-12-29T03:02:38.513203+00:00",
     "handle": "@camaradosdeputados",
-    "observedAt": "2026-12-28T20:48:38.986913+00:00",
+    "observedAt": "2026-12-29T03:02:38.513203+00:00",
     "posts": [
       {
+        "caption": "Os diplomas do presidente e do vice-presidente chegaram ao Senado para serem digitalizados, registrados e publicados no Diário do Congresso Nacional.\n\nMais uma etapa dos preparativos para a posse presidencial, que será dia 5 de janeiro.",
+        "comments": 183,
+        "id": "4062394992842481271",
+        "likes": 3202,
+        "mediaAspect": 562,
+        "mediaFingerprint": "03c00f1f7c0ff0cd03f90f996e03efd97c1ff3e11e9c82d8c0817e40673c3b3f",
+        "mediaUrl": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/972858311_18664088398025992_4388569331321092382_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA2MjM5NDk5Mjg0MjQ4MTI3MTE4NjY0MDg4Mzk1MDI1OTky.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuIUFiQ1FwQU5XZm9XIn0%3D&_nc_ohc=23Wv9o4M1bsQ7kNvwFA2cKQ&_nc_oc=AdrxSVLc7mGvoAJQ3zq16SlLc33s6PFHbQYcOkww9wPYYbsFXyC8FPh9CeX-uh3aIM8&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=agZKd7c27YM4q8DKD56IbQ&_nc_ss=7b30f&_nc_ct=FQQlBhUKLDwVCBUEJQQAAAA&oh=00_AQbjtI3bxyHt_HIFufXUETf3CMOrsQtyvIhd-sri9ljquw&oe=6B391102",
+        "permalink": "https://www.instagram.com/p/Dhghrj1s553/",
+        "publishedAt": "2026-12-28T22:00:56+00:00",
+        "type": "video"
+      },
+      {
         "caption": "O presidente da Câmara, @hugomottapb, classificou como “injustificados e condenáveis” os ataques militares dos Estados Unidos a Cuba. Na madrugada de 28 de dezembro, caças F-35 dispararam contra o porto de Havana e instalações militares cubanas.\n\nA operação militar ocorre meses depois de ações dos Estados Unidos que incluem o bloqueio do envio de petróleo a Cuba.\n\nEm nota, o presidente da Câmara ressaltou que o ataque desrespeita tratados internacionais e fere os princípios da Carta das Nações Unidas para a preservação da paz. Ele afirmou que as controvérsias entre países devem ser resolvidas pelo diálogo.\n\n#cuba #EUA #camaradosdeputados",
-        "comments": 2477,
+        "comments": 3353,
         "id": "4062259892809602357",
-        "likes": 871,
+        "likes": 1271,
         "mediaAspect": 750,
         "mediaFingerprint": "8374031f258384e32bb32a23264b31433443258331832d9329a3200f98fe69e1",
-        "mediaUrl": "https://scontent-sjc6-1.cdninstagram.com/v/t51.71878-15/958137680_1690536362748879_602638626054052489_n.png?stp=dst-webp_sh2.08&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MjI1OTg5MjgwOTYwMjM1Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0FhZy0ifQ%3D%3D&_nc_ohc=gCkUiy1zGoIQ7kNvwG0yy7F&_nc_oc=AdoSJX9cW8T-oZ1vJOlxe3VpfgVAOnjjMG9dQdRwV19g2WqbcnL2uuTss9ZCdrwJIDw&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=j6t77-s3jOZgmVXSZNdoag&_nc_ss=7b70f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQbYlPxNn-n92KTsjSLmOTRt2Rr79g4DGbZZMdd4dPnQrQ&oe=6B38942E",
+        "mediaUrl": "https://scontent-iad6-1.cdninstagram.com/v/t51.71878-15/958137680_1690536362748879_602638626054052489_n.png?stp=dst-webp_sh2.08&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MjI1OTg5MjgwOTYwMjM1Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0FhZy0ifQ%3D%3D&_nc_ohc=gCkUiy1zGoIQ7kNvwFXCs7p&_nc_oc=Ado-GeHy4_AdDADEMVPrd-Tixg9wXgIHIhASQQtmjuh8yBKfJ0dVJWvZi2tjfEQA3ME&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=agZKd7c27YM4q8DKD56IbQ&_nc_ss=7b30f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQZfBk5R968jva9Yhe2MX-PlfRPE0hqWp_MSRzVtTh0Nrw&oe=6B3904AE",
         "permalink": "https://www.instagram.com/p/DhgC9mIO5U1/",
         "publishedAt": "2026-12-28T17:32:20+00:00",
         "type": "image"
       },
       {
         "caption": "Falta pouco! A posse presidencial acontece no Congresso Nacional em 5 de janeiro. Para tudo correr bem, a gente simulou tudo no domingo, 27/12. Senado e Câmara vão transmitir ao vivo e cobrir a cerimônia pelas redes sociais, YouTube, TV, rádio e sites oficiais",
-        "comments": 595,
+        "comments": 602,
         "id": "4061459749563922443",
-        "likes": 4780,
+        "likes": 4854,
         "mediaAspect": 562,
         "mediaFingerprint": "6ac9a3613b115b128702270e23730fa13dc472c822c0cb6b4beec8d14cd44c6d",
-        "mediaUrl": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/957871519_18663618499025992_4015973768299254105_n.jpg?stp=dst-jpg_e35_p1080x1080_sh2.08_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MTQ1OTc0OTU2MzkyMjQ0MzE4NjYzNjE4NDk2MDI1OTky.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEyMDYuc2RyLnZpZGVvX3VzZXJfc2VsZWN0ZWRfdGh1bWJuYWlsLkMzLiFBYkNRcEFOVWF1eSJ9&_nc_ohc=iX1spCapEpQQ7kNvwEhB1Q9&_nc_oc=AdrnrZn3ySi0FopBVk3VMfIWUY2XUpG-HEAHLTMoksp6RkwxbGY52fNsUiWwk3isnyY&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=j6t77-s3jOZgmVXSZNdoag&_nc_ss=7b70f&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQa8B6pUCobk-KZpR-ezgUp-2DsR8XFJ6HcHQVA6KY590A&oe=6B38AEE7",
+        "mediaUrl": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/957871519_18663618499025992_4015973768299254105_n.jpg?stp=dst-jpg_e35_p1080x1080_sh2.08_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MTQ1OTc0OTU2MzkyMjQ0MzE4NjYzNjE4NDk2MDI1OTky.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEyMDYuc2RyLnZpZGVvX3VzZXJfc2VsZWN0ZWRfdGh1bWJuYWlsLkMzLiFBYkNRcEFOVWF1eSJ9&_nc_ohc=iX1spCapEpQQ7kNvwFJ6zzc&_nc_oc=Adq-mGvXYDnkt59Tzdwwx_ZmhKabSXQvWThqn1Ae6CIDrRMhf5hGEHjFX49SVog2fqM&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=agZKd7c27YM4q8DKD56IbQ&_nc_ss=7b30f&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQYql8W7_7QU6OJGDzoin0SLAToPQHVEYAmPFcUSIT5MoA&oe=6B38E727",
         "permalink": "https://www.instagram.com/p/DhdNB-qTfgL/",
         "publishedAt": "2026-12-27T15:04:39+00:00",
         "type": "video"
       },
       {
         "caption": "✊ Nada sobre nós sem nós! Em reunião na Câmara, representantes da sociedade civil, estudantes e especialistas defenderam mais escuta, participação e protagonismo dos jovens nas decisões que impactam suas vidas. 🎭⚽📚\n\nEles participaram do debate “Cultura, Comunicação e Esporte: caminhos para a participação e o pertencimento\nda juventude no Brasil”. A iniciativa faz parte de uma pesquisa conduzida pelo Centro de Estudos e Debates Estratégicos (Cedes) da Câmara sobre diretrizes e temas para a implementação do Plano Nacional de Juventude. O objetivo é contribuir para o aprimoramento das políticas públicas voltadas às novas gerações.\n\n💬 Na sua opinião, como os jovens podem participar mais das decisões que impactam suas vidas? Conte nos comentários!\n\n#Juventude #ParticipaçãoSocial #Esporte #Cultura #ProtagonismoJuvenil",
-        "comments": 21,
+        "comments": 22,
         "id": "4061337845562753396",
-        "likes": 155,
+        "likes": 159,
         "mediaAspect": 750,
         "mediaFingerprint": "00020980270333570d43ad4e299620970627373f1e3b099b518e66ab26671c0c",
-        "mediaUrl": "https://scontent-sjc3-1.cdninstagram.com/v/t51.71878-15/957892439_2113713542615626_8846788873332919902_n.png?stp=dst-webp_sh2.08&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA1ODYzNjk5MTU2NzEyNTE2NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0FhZy0ifQ%3D%3D&_nc_ohc=85PQhU6WkOwQ7kNvwFzHc8N&_nc_oc=AdpOScILAQqprfkj8LrpFdsZ83Ua6gi0axoxxFD9ly50_93_RxR_YkwDxn8mPEX86e4&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=j6t77-s3jOZgmVXSZNdoag&_nc_ss=7b70f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQaGUlJBQ--gZ6oTOcayB9cUTfBw7urYFNwus5bxxYbAlw&oe=6B3886D4",
+        "mediaUrl": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/957892439_2113713542615626_8846788873332919902_n.png?stp=dst-webp_sh2.08&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA1ODYzNjk5MTU2NzEyNTE2NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0FhZy0ifQ%3D%3D&_nc_ohc=85PQhU6WkOwQ7kNvwF3Jhrv&_nc_oc=AdqzjqHNnK7Ea6NohTTiVrG04cy1oqkAR_tHiQUUCk2v1ZVQGtqIov3rHqy7F8uCKOM&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=agZKd7c27YM4q8DKD56IbQ&_nc_ss=7b30f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQaC3Icdsf_mwkQLXvIEtmsmMQNpR1SNDSLwrA5UEwtQbA&oe=6B38F754",
         "permalink": "https://www.instagram.com/p/DhcxUCtnkF0/",
         "publishedAt": "2026-12-27T11:00:34+00:00",
         "type": "carousel"
       },
       {
         "caption": "Parar, pensar e olhar para si mesmo. Esta é a proposta do Dia Nacional do Autocuidado.\n\nA lei 15.571/26 nasceu na Câmara e definiu o dia 24 de julho como data para campanhas de conscientização e palestras sobre o tema. Os profissionais de saúde também foram lembrados e devem receber treinamentos.\n\nA intenção é incentivar as pessoas a adotarem hábitos saudáveis para prevenir problemas de saúde e ajudar a identificar sinais de doenças de forma precoce, quando é mais fácil tratar.\n\nA lógica é contribuir para que as pessoas vivam mais e vivam melhor.\n\n#saude #autocuidado #camaradosdeputados",
-        "comments": 27,
+        "comments": 28,
         "id": "4058587982608189430",
-        "likes": 141,
+        "likes": 145,
         "mediaAspect": 750,
         "mediaFingerprint": "d0240d242d251d04d3a4c6c4169346929dcc98cd58825b0b1e237e37de47cfa7",
-        "mediaUrl": "https://scontent-sjc6-1.cdninstagram.com/v/t51.71878-15/968260779_3713527092161526_6814320415804902662_n.png?stp=dst-webp_sh2.08&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA1ODU4Nzk4MjYwODE4OTQzMA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0FhZy0ifQ%3D%3D&_nc_ohc=xdblkYrCOx8Q7kNvwEFAXG1&_nc_oc=Adoz_Fu-VLZcgfzh_A_RjWMh38Y9fAxGLLBAQy2h3-vlRq3A8cKiIBzOdK_YmHybBbw&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=j6t77-s3jOZgmVXSZNdoag&_nc_ss=7b70f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQa9apALf68YtHesIelqiIkvt2GIzRbP7Pz5H101C2ZPyw&oe=6B389B98",
+        "mediaUrl": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/968260779_3713527092161526_6814320415804902662_n.png?stp=dst-webp_sh2.08&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA1ODU4Nzk4MjYwODE4OTQzMA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0FhZy0ifQ%3D%3D&_nc_ohc=xdblkYrCOx8Q7kNvwF-Od3e&_nc_oc=Adr0ca2s7U9BJnvNKWILGQfAj5PymaUQI4hpEREHzos_oqoDTZM1nu8RC_L7L2zVXzQ&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=agZKd7c27YM4q8DKD56IbQ&_nc_ss=7b30f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQZuhvBpzrxg06NmLYRMs_SKPIqEt3MS6U6RL9C2fFFxdw&oe=6B390C18",
         "permalink": "https://www.instagram.com/p/DhTAERRB8f2/",
         "publishedAt": "2026-12-26T11:00:19+00:00",
         "type": "image"
       },
       {
         "caption": "O Congresso Nacional guarda um bosque de memórias! 🏛️🌳\n\nNo novo episódio do Câmara do Tempo, voltamos a outubro de 1988 para conhecer o Bosque dos Constituintes: uma grande área verde a poucos metros da Praça dos Três Poderes, atrás do Panteão da Pátria.\n\nNa véspera da promulgação da Constituição Cidadã, representantes da sociedade civil e parlamentares plantaram mudas em homenagem à Assembleia Constituinte e ao Artigo 225, que trouxe para a Constituição um capítulo inteiro sobre a proteção do meio ambiente.\n\nE o mais especial: parte das árvores plantadas pelos constituintes continua viva até hoje. Entre elas está o pau-ferro plantado pelo presidente da Constituinte, deputado Ulysses Guimarães.\n\nDécadas depois, uma parceria entre a Câmara, o GDF e outras instituições ajudou a recuperar o espaço. Com o projeto Abrace o Bosque, estudantes e cidadãos plantam novas mudas nas bordas do parque, formando um cinturão verde de proteção ao bosque original.\n\nDá o play para conhecer os detalhes dessa história! 🎬\n\n#CâmaraDosDeputados #BosqueDosConstituintes #Constituição #MeioAmbiente",
-        "comments": 17,
+        "comments": 18,
         "id": "4059888410784297188",
-        "likes": 123,
+        "likes": 126,
         "mediaAspect": 563,
         "mediaFingerprint": "00800e0410e340f985961a1bc4f8e5e04a0dc0fe10e01af43bb00540c0002000",
-        "mediaUrl": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/958174460_18362763688174424_1861539196520454385_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA1OTg4ODQxMDc4NDI5NzE4ODE4MzYyNzYzNjg1MTc0NDI0.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYwMC5zZHIudmlkZW9fZGVmYXVsdF9jb3Zlcl9mcmFtZS5DMy4hQWJDUXQ3a0hYb1cifQ%3D%3D&_nc_ohc=duW6eIsdsegQ7kNvwF_9lqG&_nc_oc=AdpAHWBarpu1KdbTbEF0fCGxCG4sXhSestUk34odfxfZXtH3lcgVvQxMIAOO6s71-UI&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=j6t77-s3jOZgmVXSZNdoag&_nc_ss=7b70f&_nc_ct=FQQlBhUKLDwVCBUEJQQAAAA&oh=00_AQaEydu4CZ6cTNvxstwmVCf4hiTFBPs8Rw63gBcM9Ijc5w&oe=6B38898A",
+        "mediaUrl": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/958174460_18362763688174424_1861539196520454385_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA1OTg4ODQxMDc4NDI5NzE4ODE4MzYyNzYzNjg1MTc0NDI0.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYwMC5zZHIudmlkZW9fZGVmYXVsdF9jb3Zlcl9mcmFtZS5DMy4hQWJDUXQ3a0hYb1cifQ%3D%3D&_nc_ohc=duW6eIsdsegQ7kNvwGYWNx1&_nc_oc=Ado_OCY8XhQjuBWpihfKYrJgzcsK0n5AAHGeGHSatUs1lUnpl9nPkyRLvcRvzrMAnPU&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=agZKd7c27YM4q8DKD56IbQ&_nc_ss=7b30f&_nc_ct=FQQlBhUKLDwVCBUEJQQAAAA&oh=00_AQbPJfENBvpoZHktSMz5IjCzoUnF5-qW5LN95Gf7Zrt6Sg&oe=6B38FA0A",
         "permalink": "https://www.instagram.com/p/DhXnv_YhfDk/",
         "publishedAt": "2026-12-25T11:00:10+00:00",
         "type": "video"
-      },
-      {
-        "caption": "O que a Câmara dos Deputados aprovou em 2026?\n\nForam 336 propostas aprovadas em Plenário em 2026, a maior marca em três décadas. Neste dump, reunimos algumas das principais aprovações que marcaram o trabalho legislativo ao longo do ano.\n\nOlha só alguns dos temas:\n\n● Fim da escala 6x1\n\n● PEC da Segurança Pública\n\n● Combate à violência contra mulheres\n\n● Novo piso salarial dos professores\n\n ● Desenrola Brasil 3.0\n\n● Mudanças no MEI\n\n● Ajuste fiscal\n\n● Novas regras no Código de Trânsito Brasileiro\n\n● Novas regras comerciais para as \"Big Techs\"\n\n● Política Nacional de Minerais Críticos e Estratégicos\n\n● Fim da \"taxa das blusinhas\"\n\n● Mais proteção social pelo Sistema Único de Assistência Social (SUAS)\n\n● Acordo Mercosul-União Europeia\n\nArraste para o lado, relembre e conte pra gente: qual dessas conquistas faz mais diferença na sua vida?\n\n#CamaraDosDeputados #Retrospectiva2026 #Dump2026 #fimdaescala6x1 #direitos",
-        "comments": 31,
-        "id": "4059374751538272085",
-        "likes": 120,
-        "mediaAspect": 750,
-        "mediaFingerprint": "322212734d9f15aba569246b3237898b224b2a442a411b200918c0c338603818",
-        "mediaUrl": "https://scontent-sjc3-1.cdninstagram.com/v/t51.71878-15/958936125_1841002117203393_9195040401346293886_n.png?stp=dst-webp_sh2.08&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA1ODY2Mzk4NzE2NDc1MjgyMw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0FhZy0ifQ%3D%3D&_nc_ohc=4HPDoVXUrmEQ7kNvwEgQHAb&_nc_oc=Adq9DOuFpSn13ojndm2viR4E47impwdwwslrzRkiOPwNbRyExWAjovEiQYwzXXLfJTQ&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=j6t77-s3jOZgmVXSZNdoag&_nc_ss=7b70f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQZGvbUYG5dfIF4yNpaK1ePceYEdFoXHOJwtuvQSVx_SQQ&oe=6B389CBC",
-        "permalink": "https://www.instagram.com/p/DhVy9Q7oNdV/",
-        "publishedAt": "2026-12-24T18:00:22+00:00",
-        "type": "carousel"
       }
     ],
-    "publicCheckedAt": "2026-12-28T20:48:38.986913+00:00",
+    "publicCheckedAt": "2026-12-29T03:02:38.513203+00:00",
     "publicCountChangedAt": "2026-12-28T20:08:35.099800+00:00",
     "publicFollowers": 416457,
     "source": "embed_observed"
@@ -351,44 +351,44 @@
         "id": "5237836476416444644",
         "mediaAspect": 562,
         "mediaFingerprint": "30b071b0c3b485fb1cfbcf6b6ff15c03945fc3add8ad4a6f036f0e7f83fc1f70",
-        "mediaUrl": "https://p16-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzI5LzA0L0JNakF5TmpFeU1qa3dOREU0TVROZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGcxTnpneU5qYzVOVjh5WHpNPV9vdXVfQjU5YzVmNTkxMmYwZDBlNGZkZjNmOGFiNzRkNzBlMWU4LndlYnA.webp",
+        "mediaUrl": "https://p1-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzI5LzA0L0JNakF5TmpFeU1qa3dOREU0TVROZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGcxTnpneU5qYzVOVjh5WHpNPV9vdXVfQjU5YzVmNTkxMmYwZDBlNGZkZjNmOGFiNzRkNzBlMWU4LndlYnA.webp",
         "permalink": "https://www.kwai.com/@camaradosdeputados/video/5237836476416444644",
         "publishedAt": "2026-12-28T20:19:06+00:00",
         "type": "video",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/29/04/BMjAyNjEyMjkwNDE4MTNfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTg1NzgyNjc5NV8yXzM=_b_Bc3c19edf11f2b73a4d0c9e5dc08b4f06.mp4?tag=1-1798490923-s-0-7zw6rz6ehu-04189c8dc8ae5b31"
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/29/04/BMjAyNjEyMjkwNDE4MTNfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTg1NzgyNjc5NV8yXzM=_b_Bc3c19edf11f2b73a4d0c9e5dc08b4f06.mp4?tag=1-1798513362-s-0-kbrtapay6e-a6145cb8e059f858"
       },
       {
         "caption": "Vai visitar o Congresso pela primeira vez? Então, seja cool e faça fotos que valorizem um cenário fora do óbvio. Confere essa dica que nosso menino do vídeo fez. #camaradosdeputados #congressonacional #fotos #aesthetic",
         "id": "5217851752893332999",
         "mediaAspect": 562,
         "mediaFingerprint": "9ad31ad01ad31ad30a8b4e0b36db3ad3fad3fad13a93371b8b9f3b9134993981",
-        "mediaUrl": "https://p15-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzI0LzA0L0JNakF5TmpFeU1qUXdOREF6TURsZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGd6TnpVeU9EVTRORjh5WHpNPV9vdXVfQmFjNTczNDkxMmMyZGJkNzEyZGIxNDAxYTUzYTE4YzU3LndlYnA.webp",
+        "mediaUrl": "https://p16-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzI0LzA0L0JNakF5TmpFeU1qUXdOREF6TURsZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGd6TnpVeU9EVTRORjh5WHpNPV9vdXVfQmFjNTczNDkxMmMyZGJkNzEyZGIxNDAxYTUzYTE4YzU3LndlYnA.webp",
         "permalink": "https://www.kwai.com/@camaradosdeputados/video/5217851752893332999",
         "publishedAt": "2026-12-23T20:12:08+00:00",
         "type": "video",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/24/04/BMjAyNjEyMjQwNDAzMDlfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTgzNzUyODU4NF8yXzM=_b_Bf76c9c9f4c91ba7c643d2c35946416bd.mp4?tag=1-1798490923-s-0-neeemeh1ne-14197b1a16fa7b70"
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/24/04/BMjAyNjEyMjQwNDAzMDlfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTgzNzUyODU4NF8yXzM=_b_Bf76c9c9f4c91ba7c643d2c35946416bd.mp4?tag=1-1798513362-s-0-euoynxp23d-502db992336da1b1"
       },
       {
         "caption": "Vamos conversar com o seu deputado eleito? Afinal, esse é um relacionamento que vai durar no mínimo 4 anos! #camaradosdeputados #politica #eleicoes2026 #2027",
         "id": "5196741130151785694",
         "mediaAspect": 562,
         "mediaFingerprint": "0007817f9b3598d7e976a9d298c794e615570b0e30e6e1a2c6a037a03ff241e6",
-        "mediaUrl": "https://p15-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzIzLzAzL0JNakF5TmpFeU1qTXdNelV5TWpCZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGd6TXpVd05EWTNNRjh5WHpNPV9vdXVfQjZjNWFlZjY4Yzk2N2E4NjgxZGE4MDYxYTVlOTNhZjg1LndlYnA.webp",
+        "mediaUrl": "https://p16-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzIzLzAzL0JNakF5TmpFeU1qTXdNelV5TWpCZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGd6TXpVd05EWTNNRjh5WHpNPV9vdXVfQjZjNWFlZjY4Yzk2N2E4NjgxZGE4MDYxYTVlOTNhZjg1LndlYnA.webp",
         "permalink": "https://www.kwai.com/@camaradosdeputados/video/5196741130151785694",
         "publishedAt": "2026-12-22T19:54:33+00:00",
         "type": "video",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/23/03/BMjAyNjEyMjMwMzUyMjBfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTgzMzUwNDY3MF8yXzM=_b_Bcf5989ee5bbb3ab70705857338d1bccb.mp4?tag=1-1798490923-s-0-t52usl2mkr-38a61d9eb2009023"
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/23/03/BMjAyNjEyMjMwMzUyMjBfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTgzMzUwNDY3MF8yXzM=_b_Bcf5989ee5bbb3ab70705857338d1bccb.mp4?tag=1-1798513362-s-0-ooai9sxxaw-676f83183980f8b2"
       },
       {
         "caption": "2027 já vai começar com temas de grande interesse na pauta da Câmara! Criminalização da misoginia: o [PL 896/2023] altera a Lei do Racismo e o Código Penal para punir crimes motivados pelo ódio ou preconceito contra mulheres. Maioridade penal: a [PEC 32/2015] prevê a redução da maioridade penal de 18 para 16 anos, com cumprimento de pena em estabelecimentos separados dos adultos. #camaradosdeputados #misoginia #maioridadepenal #2027",
         "id": "5224888629828603186",
         "mediaAspect": 562,
         "mediaFingerprint": "9259165910d991f91473b072bd22857ea57c357d329c296d3563e16ce31cc5af",
-        "mediaUrl": "https://p1-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzIyLzA0L0JNakF5TmpFeU1qSXdORE0yTWpKZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGd5T1RZM016azBPRjh5WHpNPV9vdXVfQjMwNzI3YmRiMjBhNzQ3MTAwMjk5NTUxZjIwZDYwZGIxLndlYnA.webp",
+        "mediaUrl": "https://p15-kimg.kwai.net/kimg/EKzM1y8qmQEKAnMzEg1waG90by1vdmVyc2VhGoMBdXBpYy8yMDI2LzEyLzIyLzA0L0JNakF5TmpFeU1qSXdORE0yTWpKZk1UVXdNREF4TnpBd016UXpORGM0WHpFMU1ERXhNVGd5T1RZM016azBPRjh5WHpNPV9vdXVfQjMwNzI3YmRiMjBhNzQ3MTAwMjk5NTUxZjIwZDYwZGIxLndlYnA.webp",
         "permalink": "https://www.kwai.com/@camaradosdeputados/video/5224888629828603186",
         "publishedAt": "2026-12-21T20:37:33+00:00",
         "type": "video",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/22/04/BMjAyNjEyMjIwNDM2MjJfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTgyOTY3Mzk0OF8yXzM=_b_B2d398b0ef1e22a0ce4a7d7033a0c5d55.mp4?tag=1-1798490923-s-0-dpmg5azkgf-9d9ef0531fd7af90"
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/22/04/BMjAyNjEyMjIwNDM2MjJfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTgyOTY3Mzk0OF8yXzM=_b_B2d398b0ef1e22a0ce4a7d7033a0c5d55.mp4?tag=1-1798513362-s-0-j84n7nkosl-44fc89aef3b5c8f4"
       },
       {
         "caption": "2027 já vai começar com temas de grande interesse na pauta da Câmara! Simples Nacional: o [PLP 108/2021] atualiza os limites de faturamento para o enquadramento de micro e pequenas empresas no regime simplificado de tributação. O relatório prevê aumentos graduais até 2029, chegando a R$ 560 mil para microempresas e R$ 7 milhões para empresas de pequeno porte. #camaradosdeputados #simplesnacional #2027",
@@ -399,7 +399,7 @@
         "permalink": "https://www.kwai.com/@camaradosdeputados/video/5191674582934497114",
         "publishedAt": "2026-12-21T20:31:06+00:00",
         "type": "video",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/22/04/BMjAyNjEyMjIwNDMwMThfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTgyOTY1Njg1MV8yXzM=_b_B8fe1eb0a5a9743e8ee2fd81d22975077.mp4?tag=1-1798490923-s-0-6d1qagfnwp-df2d8130340101d7"
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/22/04/BMjAyNjEyMjIwNDMwMThfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTgyOTY1Njg1MV8yXzM=_b_B8fe1eb0a5a9743e8ee2fd81d22975077.mp4?tag=1-1798513362-s-0-fmjl2pxsmb-c632fe524cb52cb6"
       },
       {
         "caption": "2027 já vai começar com temas de grande interesse na pauta da Câmara! Inteligência artificial: o [PL 2338/2023] estabelece regras para o desenvolvimento e o uso da IA no Brasil, abordando questões como direitos autorais, classificação de riscos, responsabilidade das empresas e incentivo à inovação. #camaradosdeputados #inteligenciaartificial #2027",
@@ -410,14 +410,14 @@
         "permalink": "https://www.kwai.com/@camaradosdeputados/video/5253036124765063325",
         "publishedAt": "2026-12-21T20:27:01+00:00",
         "type": "video",
-        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/22/04/BMjAyNjEyMjIwNDI1MzZfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTgyOTY0MzEwNl8yXzM=_b_Bffd0ed31fa94fb64a0e772d7bb04566a.mp4?tag=1-1798490923-s-0-70tcyovwhk-6703fb5ef0a31a2f"
+        "videoUrl": "https://aws-br-cdn.kwai.net/upic/2026/12/22/04/BMjAyNjEyMjIwNDI1MzZfMTUwMDAxNzAwMzQzNDc4XzE1MDExMTgyOTY0MzEwNl8yXzM=_b_Bffd0ed31fa94fb64a0e772d7bb04566a.mp4?tag=1-1798513362-s-0-w5g1uaq832-1a6a4e23e7c3ec4e"
       }
     ],
     "postsLimited": false,
-    "postsObservedAt": "2026-12-28T20:48:42.356490+00:00"
+    "postsObservedAt": "2026-12-29T03:02:41.019838+00:00"
   },
   "linkedin": {
-    "observedAt": "2026-12-28T20:48:42.356490+00:00",
+    "observedAt": "2026-12-29T03:02:41.019838+00:00",
     "posts": [
       {
         "caption": "📊 Dívida pública brasileira: quais são as perspectivas para os próximos dez anos?\n\nUm novo estudo da Consultoria de Orçamento e Fiscalização Financeira da Câmara dos Deputados (Conof) projeta o cenário fiscal brasileiro até 2036 e aponta desafios para o equilíbrio das contas públicas.\n\nSegundo as projeções, a dívida bruta poderá ultrapassar 100% do PIB, enquanto o crescimento das despesas obrigatórias tende a reduzir o espaço disponível para investimentos e outras despesas.\n\n🎥 No vídeo, o consultor de orçamento Dayson Almeida explica os principais alertas da pesquisa, analisa os efeitos das medidas fiscais recentes e apresenta simulações de reformas estruturais que poderiam contribuir para estabilizar a dívida pública.\n\nO estudo “Projeções fiscais e orçamentárias para o decênio 2027–2036” foi elaborado pelos consultores de orçamento Dayson Almeida e Paulo Bijos.\n\n📖 Leia o estudo completo: https://lnkd.in/dvXCpRDc",
@@ -547,12 +547,11 @@
       }
     ],
     "postsLimited": false,
-    "postsObservedAt": "2026-12-28T20:48:42.356490+00:00"
+    "postsObservedAt": "2026-12-29T03:02:41.019838+00:00"
   },
   "pinterest": null,
   "postErrors": {
     "pinterest": "public_posts_unavailable:pinterest_public_posts_unavailable",
-    "tiktok": "public_posts_unavailable:HTTPError",
     "x": "timeline_unavailable_original_links_only"
   },
   "telegram": null,
@@ -563,9 +562,9 @@
         "id": "4062304652976605233",
         "mediaAspect": 1896,
         "mediaFingerprint": "249fe43dc4ffc3fec3e0e691717571bb3e9926df8c5bcc5cf2587c622f8f3b1b",
-        "mediaUrl": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/983076884_17998996212119126_5088786925694681243_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MjMwNDY1Mjk3NjYwNTIzMw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNzY4LnNkci5yZWd1bGFyX3Bob3RvLkMzLiFBYkNRdmtyczlnRyJ9&_nc_ohc=YaWm2AeGhg0Q7kNvwGY1D1X&_nc_oc=Ado-7bAyB-IiMuTdlcyb7wwd9cCE3ct-CZI3eMmpIO8P6TY2iHCN_Q3aKaYoI9XHzkY&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=-N7_qC0vFNpDFUpC6urU6g&_nc_ss=7b30f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQafn42e4xomeefW4G-eID6MnFnVcpwoHw0fNuupoGtL5g&oe=6B38A001",
+        "mediaUrl": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/983076884_17998996212119126_5088786925694681243_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MjMwNDY1Mjk3NjYwNTIzMw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNzY4LnNkci5yZWd1bGFyX3Bob3RvLkMzLiFBYkNRdmtyczlnRyJ9&_nc_ohc=YaWm2AeGhg0Q7kNvwHGbWT_&_nc_oc=Adoh3nZH_V321TvaOWEtfvGqyFxVWNXbs68h5FdFvy4mqqoDp2L-a3fl1PJHcWIhTgM&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=aXWyP0C_VsqTM6QHPYdsDQ&_nc_ss=7b30f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQa0uH4nYb7gqbyeCi5OmMF6VDdtGImLPVNw_4g-WFMWKQ&oe=6B391081",
         "mediaUrls": [
-          "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/983076884_17998996212119126_5088786925694681243_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MjMwNDY1Mjk3NjYwNTIzMw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNzY4LnNkci5yZWd1bGFyX3Bob3RvLkMzLiFBYkNRdmtyczlnRyJ9&_nc_ohc=YaWm2AeGhg0Q7kNvwGY1D1X&_nc_oc=Ado-7bAyB-IiMuTdlcyb7wwd9cCE3ct-CZI3eMmpIO8P6TY2iHCN_Q3aKaYoI9XHzkY&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=-N7_qC0vFNpDFUpC6urU6g&_nc_ss=7b30f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQafn42e4xomeefW4G-eID6MnFnVcpwoHw0fNuupoGtL5g&oe=6B38A001"
+          "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/983076884_17998996212119126_5088786925694681243_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MjMwNDY1Mjk3NjYwNTIzMw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNzY4LnNkci5yZWd1bGFyX3Bob3RvLkMzLiFBYkNRdmtyczlnRyJ9&_nc_ohc=YaWm2AeGhg0Q7kNvwHGbWT_&_nc_oc=Adoh3nZH_V321TvaOWEtfvGqyFxVWNXbs68h5FdFvy4mqqoDp2L-a3fl1PJHcWIhTgM&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=aXWyP0C_VsqTM6QHPYdsDQ&_nc_ss=7b30f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQa0uH4nYb7gqbyeCi5OmMF6VDdtGImLPVNw_4g-WFMWKQ&oe=6B391081"
         ],
         "permalink": "https://www.threads.com/@camaradosdeputados/post/DhgNI8SFkgx",
         "publishedAt": "2026-12-28T19:01:13+00:00",
@@ -577,9 +576,9 @@
         "id": "4062303750916041619",
         "mediaAspect": 1624,
         "mediaFingerprint": "024804e804e84c682068066858ec107a885dc4f924da9cfa64f12cf01cf1dcf1",
-        "mediaUrl": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/985047396_17998995759119126_7506664534392443667_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MjMwMzc1MDkxNjA0MTYxOQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNzY4LnNkci5yZWd1bGFyX3Bob3RvLkMzLiFBYkNRdmtyczlnRyJ9&_nc_ohc=ZLQqymUdYFsQ7kNvwEj9_qk&_nc_oc=AdoND6KredyGVbc9qkp0ZA4kPwIjHfCz3qyUG3TCvfqZcj87FRW6bmrkNCCVRL_xr80&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=-N7_qC0vFNpDFUpC6urU6g&_nc_ss=7b30f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQZ6hBUzwlmTqZi-ey7GfR2-VHP4EsVii7IdFlQ1yKvNuw&oe=6B38B4CD",
+        "mediaUrl": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/985047396_17998995759119126_7506664534392443667_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MjMwMzc1MDkxNjA0MTYxOQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNzY4LnNkci5yZWd1bGFyX3Bob3RvLkMzLiFBYkNRdmtyczlnRyJ9&_nc_ohc=ZLQqymUdYFsQ7kNvwEAyTtb&_nc_oc=AdoJi2iijStDYCWW-Gxhdm8KytLdCrxamRwig6DMolNv-YEvSQ_NuwuyAxle-FVOzmQ&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=aXWyP0C_VsqTM6QHPYdsDQ&_nc_ss=7b30f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQZy2WKwDmL780s2BPI7U6RUZIN7p9tH9004iFmicQmCnA&oe=6B38ED0D",
         "mediaUrls": [
-          "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/985047396_17998995759119126_7506664534392443667_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MjMwMzc1MDkxNjA0MTYxOQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNzY4LnNkci5yZWd1bGFyX3Bob3RvLkMzLiFBYkNRdmtyczlnRyJ9&_nc_ohc=ZLQqymUdYFsQ7kNvwEj9_qk&_nc_oc=AdoND6KredyGVbc9qkp0ZA4kPwIjHfCz3qyUG3TCvfqZcj87FRW6bmrkNCCVRL_xr80&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=-N7_qC0vFNpDFUpC6urU6g&_nc_ss=7b30f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQZ6hBUzwlmTqZi-ey7GfR2-VHP4EsVii7IdFlQ1yKvNuw&oe=6B38B4CD"
+          "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/985047396_17998995759119126_7506664534392443667_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MjMwMzc1MDkxNjA0MTYxOQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNzY4LnNkci5yZWd1bGFyX3Bob3RvLkMzLiFBYkNRdmtyczlnRyJ9&_nc_ohc=ZLQqymUdYFsQ7kNvwEAyTtb&_nc_oc=AdoJi2iijStDYCWW-Gxhdm8KytLdCrxamRwig6DMolNv-YEvSQ_NuwuyAxle-FVOzmQ&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=aXWyP0C_VsqTM6QHPYdsDQ&_nc_ss=7b30f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQZy2WKwDmL780s2BPI7U6RUZIN7p9tH9004iFmicQmCnA&oe=6B38ED0D"
         ],
         "permalink": "https://www.threads.com/@camaradosdeputados/post/DhgM70LFmuT",
         "publishedAt": "2026-12-28T18:59:25+00:00",
@@ -591,9 +590,9 @@
         "id": "4062266724254623259",
         "mediaAspect": 750,
         "mediaFingerprint": "d364031f258384a32bb32a03264b31433443258321832db321a3200f91fe61c1",
-        "mediaUrl": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/970781011_17998990065119126_172510763290896443_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MjI2NjcyNDI1NDYyMzI1OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=-zpfQJvOYjsQ7kNvwFf-UFm&_nc_oc=AdoOoCTnkD5i25HJh-rHIyGYNCdcFvWuCktgUtdfMufoBfhrSeeuDou4o1RgPDZ2Nl8&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=-N7_qC0vFNpDFUpC6urU6g&_nc_ss=7b30f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQbI7i1QlmsTR8fP9eJ1j_6vuCkca5NU4vUJyLEdIDljVg&oe=6B3887C3",
+        "mediaUrl": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/970781011_17998990065119126_172510763290896443_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MjI2NjcyNDI1NDYyMzI1OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=-zpfQJvOYjsQ7kNvwEXXR_Y&_nc_oc=Adp0VNLo2qLrNhqgW8ZNxt8m3qjfOznofqL-2bFfpqkKZCbwKrTnDP6vGGMciaXQx0I&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=aXWyP0C_VsqTM6QHPYdsDQ&_nc_ss=7b30f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQajXa8QtRG07eCaSjcMPY4tJ3iNjbZkJTyOdYotk-FWKg&oe=6B38F843",
         "mediaUrls": [
-          "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/970781011_17998990065119126_172510763290896443_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MjI2NjcyNDI1NDYyMzI1OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=-zpfQJvOYjsQ7kNvwFf-UFm&_nc_oc=AdoOoCTnkD5i25HJh-rHIyGYNCdcFvWuCktgUtdfMufoBfhrSeeuDou4o1RgPDZ2Nl8&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=-N7_qC0vFNpDFUpC6urU6g&_nc_ss=7b30f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQbI7i1QlmsTR8fP9eJ1j_6vuCkca5NU4vUJyLEdIDljVg&oe=6B3887C3"
+          "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/970781011_17998990065119126_172510763290896443_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MjI2NjcyNDI1NDYyMzI1OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=-zpfQJvOYjsQ7kNvwEXXR_Y&_nc_oc=Adp0VNLo2qLrNhqgW8ZNxt8m3qjfOznofqL-2bFfpqkKZCbwKrTnDP6vGGMciaXQx0I&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=aXWyP0C_VsqTM6QHPYdsDQ&_nc_ss=7b30f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQajXa8QtRG07eCaSjcMPY4tJ3iNjbZkJTyOdYotk-FWKg&oe=6B38F843"
         ],
         "permalink": "https://www.threads.com/@camaradosdeputados/post/DhgEhAaFiYb",
         "publishedAt": "2026-12-28T17:45:51+00:00",
@@ -605,9 +604,9 @@
         "id": "4062238248747298436",
         "mediaAspect": 1624,
         "mediaFingerprint": "ff3b06df046884ea097204740cf470f48cb23c2ee866b47cb46d2cd92dd0c5d0",
-        "mediaUrl": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/987816392_17998986168119126_2213645371829317335_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MjIzODI0ODc0NzI5ODQzNg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNzY4LnNkci5yZWd1bGFyX3Bob3RvLkMzLiFBYkNRdmtyczlnRyJ9&_nc_ohc=XzZOpOFd8csQ7kNvwElRguZ&_nc_oc=AdoPBGQzME84FLuCcf8-UN39sQPhFSeWBL-RE-6ardJE997dt4x4rXM1BrKVNZCT-iM&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=-N7_qC0vFNpDFUpC6urU6g&_nc_ss=7b30f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQZuYKK2mMZV44HzsU27mdEKvWkNzAPfWe6WgVH7qcqGEA&oe=6B3896F7",
+        "mediaUrl": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/987816392_17998986168119126_2213645371829317335_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MjIzODI0ODc0NzI5ODQzNg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNzY4LnNkci5yZWd1bGFyX3Bob3RvLkMzLiFBYkNRdmtyczlnRyJ9&_nc_ohc=XzZOpOFd8csQ7kNvwEvuaSX&_nc_oc=Adp-zVMQB6cr399j-ya60gdT0Et8ljZ9aAnvXt08b_QpCuUSEz3fV7tnVar5waq27Qo&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=aXWyP0C_VsqTM6QHPYdsDQ&_nc_ss=7b30f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQaVuGxcBk4XR5AfxyNi7xE0ml4-OAaLn0DB5xFjO3vGuA&oe=6B390777",
         "mediaUrls": [
-          "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/987816392_17998986168119126_2213645371829317335_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MjIzODI0ODc0NzI5ODQzNg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNzY4LnNkci5yZWd1bGFyX3Bob3RvLkMzLiFBYkNRdmtyczlnRyJ9&_nc_ohc=XzZOpOFd8csQ7kNvwElRguZ&_nc_oc=AdoPBGQzME84FLuCcf8-UN39sQPhFSeWBL-RE-6ardJE997dt4x4rXM1BrKVNZCT-iM&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=-N7_qC0vFNpDFUpC6urU6g&_nc_ss=7b30f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQZuYKK2mMZV44HzsU27mdEKvWkNzAPfWe6WgVH7qcqGEA&oe=6B3896F7"
+          "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/987816392_17998986168119126_2213645371829317335_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MjIzODI0ODc0NzI5ODQzNg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNzY4LnNkci5yZWd1bGFyX3Bob3RvLkMzLiFBYkNRdmtyczlnRyJ9&_nc_ohc=XzZOpOFd8csQ7kNvwEvuaSX&_nc_oc=Adp-zVMQB6cr399j-ya60gdT0Et8ljZ9aAnvXt08b_QpCuUSEz3fV7tnVar5waq27Qo&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=aXWyP0C_VsqTM6QHPYdsDQ&_nc_ss=7b30f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQaVuGxcBk4XR5AfxyNi7xE0ml4-OAaLn0DB5xFjO3vGuA&oe=6B390777"
         ],
         "permalink": "https://www.threads.com/@camaradosdeputados/post/Dhf-Cohlm6E",
         "publishedAt": "2026-12-28T16:49:17+00:00",
@@ -616,20 +615,20 @@
       }
     ],
     "postsLimited": false,
-    "postsObservedAt": "2026-12-28T20:48:42.356490+00:00"
+    "postsObservedAt": "2026-12-29T03:02:41.019838+00:00"
   },
   "tiktok": {
-    "change24h": -100,
+    "change24h": null,
     "followers": 156800,
     "handle": "@camaradosdeputados",
-    "observedAt": "2026-12-28T20:48:38.986913+00:00",
+    "observedAt": "2026-12-29T03:02:38.513203+00:00",
     "posts": [
       {
         "caption": "Brasília tem praia? Calma, bebê! A Câmara ganhou uma nova maquete do Congresso Nacional, cheia de detalhes e curiosidades arquitetônicas! Ela tá no Salão Verde! Bora dar um confere? #CâmaraDosDeputados #Brasília #CongressoNacional #maquete #curiosidade",
         "id": "7724431847215713556",
         "mediaAspect": 562,
         "mediaFingerprint": "30b071b0c3b485fe1cf3c7726ff974079c3df8e1fd2d3b2307670f7f03fc1f60",
-        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oI39LfDgQIKL4ixDWYWElGeCZQE04sAeAAkLhr~tplv-tiktokx-origin.image?dr=9636&x-expires=1798660800&x-signature=KY66eckYKDATQwl5DRQwfx6fw68%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oI39LfDgQIKL4ixDWYWElGeCZQE04sAeAAkLhr~tplv-tiktokx-origin.image?dr=9636&x-expires=1798686000&x-signature=UrucB8UlLpwPgStKWlWLUPPpkLw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7724431847215713556",
         "publishedAt": null,
         "type": "video"
@@ -639,7 +638,7 @@
         "id": "7722592220360264966",
         "mediaAspect": 562,
         "mediaFingerprint": "18f539f4315c3174310e3bc63fd53d34176456e629c66b9f6a4ff3f2f7f2f27c",
-        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ocIOs1JCUAhObwITy5IAgiiAMKBZtlBY9f4UMu~tplv-tiktokx-origin.image?dr=9636&x-expires=1798660800&x-signature=I4f3bMk%2F3r%2B7wopkRbH1iSTGWXM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ocIOs1JCUAhObwITy5IAgiiAMKBZtlBY9f4UMu~tplv-tiktokx-origin.image?dr=9636&x-expires=1798686000&x-signature=Rg4b2QHaNV5G%2BwRjiCUTKwDCix0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7722592220360264966",
         "publishedAt": null,
         "type": "video"
@@ -649,7 +648,7 @@
         "id": "7722585713748839700",
         "mediaAspect": 750,
         "mediaFingerprint": "322212734d9f15aba569246b323789cb224b2a442a411b200918c0c338603818",
-        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-i-photomode-sg/7829c1c2c344401694236e90637e9fb1~tplv-photomode-image.jpeg?dr=9616&x-expires=1798660800&x-signature=fdxVG9VV%2B%2FvtHh8S6lg63BEZAXY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-i-photomode-sg/7829c1c2c344401694236e90637e9fb1~tplv-photomode-image.jpeg?dr=9616&x-expires=1798686000&x-signature=WSMB%2FVAutgwjA6kHxbG9RMoiLI0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7722585713748839700",
         "publishedAt": null,
         "type": "video"
@@ -659,7 +658,7 @@
         "id": "7722218333155773697",
         "mediaAspect": 562,
         "mediaFingerprint": "000200f7db351ad548f588d7bcf19cfb4136870e9cc6f132f3d033d83ff281e6",
-        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oExVBPgKfAQfaTZnCDRrTYBAqEBcFE7X4tQQOt~tplv-tiktokx-origin.image?dr=9636&x-expires=1798660800&x-signature=7He1PJC3mzZw%2FtqSMbonsEpknuQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oExVBPgKfAQfaTZnCDRrTYBAqEBcFE7X4tQQOt~tplv-tiktokx-origin.image?dr=9636&x-expires=1798686000&x-signature=iPBubICiDHu3JWWz%2B467AI9Hr6g%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7722218333155773697",
         "publishedAt": null,
         "type": "video"
@@ -669,7 +668,7 @@
         "id": "7721858752554487092",
         "mediaAspect": 562,
         "mediaFingerprint": "9259165990d991f91477b072bd22857ea57c357d329c296d3563e1ece31c4daf",
-        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oAaIH0pEbVITAsBApzijsziMjmBMkk0FYPIBy~tplv-tiktokx-origin.image?dr=9636&x-expires=1798660800&x-signature=rLB%2FsabZT5niTr0pEovQ%2FoNJ4GI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oAaIH0pEbVITAsBApzijsziMjmBMkk0FYPIBy~tplv-tiktokx-origin.image?dr=9636&x-expires=1798686000&x-signature=tQna7GJKZhXW%2BGLGlQTdymrwwMI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7721858752554487092",
         "publishedAt": null,
         "type": "video"
@@ -679,7 +678,7 @@
         "id": "7721857110685912326",
         "mediaAspect": 562,
         "mediaFingerprint": "925912581678947814e564e52965896c396c3478339e25e53c6be1ec631c0dee",
-        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o0CYjHaJwpL2MiiPVMWBy7nBoArIEXI8MIBAm~tplv-tiktokx-origin.image?dr=9636&x-expires=1798660800&x-signature=jFW4aqc3bilJJgclKz%2FlM%2F7j2BM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o0CYjHaJwpL2MiiPVMWBy7nBoArIEXI8MIBAm~tplv-tiktokx-origin.image?dr=9636&x-expires=1798686000&x-signature=Iid%2BecLftwAUjxl01c7c%2B7wJNVI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7721857110685912326",
         "publishedAt": null,
         "type": "video"
@@ -689,7 +688,7 @@
         "id": "7721855430984600884",
         "mediaAspect": 562,
         "mediaFingerprint": "925b165811d891f810ed60657a559b4530dc30f835df2d65316be1ece39cc8ee",
-        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o8iGHaqIPmLyiAgihBBzKAYllBVKpAi6EDB9I~tplv-tiktokx-origin.image?dr=9636&x-expires=1798660800&x-signature=MghHk5tQsNl5bGQu9gDXzEBWvAM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o8iGHaqIPmLyiAgihBBzKAYllBVKpAi6EDB9I~tplv-tiktokx-origin.image?dr=9636&x-expires=1798686000&x-signature=lu82v%2BxoU%2BeePBj04vlmB3rAUpQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7721855430984600884",
         "publishedAt": null,
         "type": "video"
@@ -699,7 +698,7 @@
         "id": "7720661155525463348",
         "mediaAspect": 749,
         "mediaFingerprint": "13933bac2d312d3724cc24d936d32d9b2ebb509b0a59095c15b733313a643ce7",
-        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-i-photomode-sg/735fe507904b4d69aa0d51e6e5a20d38~tplv-photomode-image.jpeg?dr=9616&x-expires=1798660800&x-signature=%2F7zMciCzun8ReNxQTv2wMFDb2l8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-i-photomode-sg/735fe507904b4d69aa0d51e6e5a20d38~tplv-photomode-image.jpeg?dr=9616&x-expires=1798686000&x-signature=UHwoW1tkyghCJl6xpq4GTvinTQ0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7720661155525463348",
         "publishedAt": null,
         "type": "video"
@@ -709,7 +708,7 @@
         "id": "7720655527436406017",
         "mediaAspect": 562,
         "mediaFingerprint": "81cf66b618d0e0b7703a1279705b344f676623173616b61616169e36da73d057",
-        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ocBS4QeQDkezoCjCAEfuAJDHjFr5PWDIYi0jBK~tplv-tiktokx-origin.image?dr=9636&x-expires=1798660800&x-signature=cUAcgNTP71VU9CiaSgdfUZMdSKI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ocBS4QeQDkezoCjCAEfuAJDHjFr5PWDIYi0jBK~tplv-tiktokx-origin.image?dr=9636&x-expires=1798686000&x-signature=sDgXi65VKgdgcgHB36Ut075rGhg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7720655527436406017",
         "publishedAt": null,
         "type": "video"
@@ -719,20 +718,20 @@
         "id": "7720277123902016820",
         "mediaAspect": 562,
         "mediaFingerprint": "2639383820db68df305e24ba287024e5c0ef3ca70dcf13070247668739733e47",
-        "mediaUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ogbIBf65Ei5cIz7WyBrgiBzjIgRfAHlR0BHqTp~tplv-tiktokx-origin.image?dr=9636&x-expires=1798660800&x-signature=lrbR%2BQfP6yAQPR5xc9tfQMchT84%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "mediaUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ogbIBf65Ei5cIz7WyBrgiBzjIgRfAHlR0BHqTp~tplv-tiktokx-origin.image?dr=9636&x-expires=1798686000&x-signature=qpfl8Jes8WWHfhSnP3vFw3%2Fn5jg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
         "permalink": "https://www.tiktok.com/@camaradosdeputados/video/7720277123902016820",
         "publishedAt": null,
         "type": "video"
       }
     ],
     "postsLimited": false,
-    "postsObservedAt": "2026-12-28T20:08:39.236001+00:00"
+    "postsObservedAt": "2026-12-29T03:02:41.019838+00:00"
   },
   "x": {
     "change24h": null,
-    "followers": 1085274,
+    "followers": 1085272,
     "handle": "@camaradeputados",
-    "observedAt": "2026-12-28T20:48:38.986913+00:00",
+    "observedAt": "2026-12-29T03:02:38.513203+00:00",
     "posts": [
       {
         "caption": "Avança na Câmara plano para melhorar o transporte na Amazônia Legal. Estudo deve integrar estradas, rios, portos e aeroportos. Aprovado em comissão, com relatoria de @capalbertoneto (PL-AM), o [PL 3548/2026] segue em análise: https://t.co/uhBqDzTSOq https://t.co/fGaAT2Zhoe",
@@ -870,6 +869,6 @@
     "change24h": null,
     "followers": 1510000,
     "handle": "@camaradosdeputadosoficial",
-    "observedAt": "2026-12-28T20:48:38.986913+00:00"
+    "observedAt": "2026-12-29T03:02:38.513203+00:00"
   }
 }
